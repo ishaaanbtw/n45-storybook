@@ -1,0 +1,17 @@
+# N45 Design System
+
+> React Native design system for Cypherock's crypto wallet apps (dark only). Components, tokens and 751 icons, documented in Storybook.
+
+Rules for agents: import only from `@n45/design-system`; use `colors.*`, `spacing[*]`, `radius.*` tokens, never raw hex; all text through `<Text variant>`; one primary Button per screen; screens are dark (`colors.background.base`).
+
+## Machine-readable
+- [Component manifest](https://ishaaanbtw.github.io/n45-storybook/manifests/components.json): every component with description, props and stories
+- [Docs manifest](https://ishaaanbtw.github.io/n45-storybook/manifests/docs.json): introduction and foundations pages
+- [Story index](https://ishaaanbtw.github.io/n45-storybook/index.json): every story id
+
+## Docs
+- [Introduction](https://ishaaanbtw.github.io/n45-storybook/?path=/docs/introduction--docs)
+- [Colors](https://ishaaanbtw.github.io/n45-storybook/?path=/docs/foundations-colors--docs)
+- [Typography](https://ishaaanbtw.github.io/n45-storybook/?path=/docs/foundations-typography--docs)
+- [Spacing, radius & sizes](https://ishaaanbtw.github.io/n45-storybook/?path=/docs/foundations-spacing-radius-sizes--docs)
+- [Icons](https://ishaaanbtw.github.io/n45-storybook/?path=/docs/icons-gallery--docs)

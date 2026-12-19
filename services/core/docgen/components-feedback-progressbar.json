@@ -1,0 +1,279 @@
+{
+  "components": {
+    "components-feedback-progressbar": {
+      "id": "components-feedback-progressbar",
+      "path": "./src/components/ProgressBar/ProgressBar.stories.tsx",
+      "name": "ProgressBar",
+      "description": "Thin progress indicator. Two modes: a segmented step indicator for multi-step flows\n(`steps` + `currentStep`, as in Figma), or a continuous bar (`value` 0–1).\nCompleted steps are dark blue, the current step bright blue, or red in the error state.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProgressBar",
+        "exportName": "ProgressBar",
+        "filePath": "src/components/ProgressBar/ProgressBar.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Progress from 0 to 1, when `steps` is not set.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+              }
+            ]
+          },
+          "steps": {
+            "name": "steps",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of segments for a step indicator.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+              }
+            ]
+          },
+          "currentStep": {
+            "name": "currentStep",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Current step, starting at 1.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "`error` turns the current step or fill red.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+              }
+            ]
+          },
+          "animated": {
+            "name": "animated",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Animate value changes.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessibility label, e.g. \"Setup progress\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/ProgressBar/ProgressBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Progress from 0 to 1, when `steps` is not set.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "steps": {
+          "name": "steps",
+          "description": "Number of segments for a step indicator.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "currentStep": {
+          "name": "currentStep",
+          "description": "Current step, starting at 1.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "`error` turns the current step or fill red.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "animated": {
+          "name": "animated",
+          "description": "Animate value changes.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "Accessibility label, e.g. \"Setup progress\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

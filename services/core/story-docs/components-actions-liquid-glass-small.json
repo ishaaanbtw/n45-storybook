@@ -1,0 +1,60 @@
+{
+  "components": {
+    "components-actions-liquid-glass-small": {
+      "id": "components-actions-liquid-glass-small",
+      "name": "LiquidGlassSmall",
+      "path": "./src/components/LiquidGlassSmall/LiquidGlassSmall.stories.tsx",
+      "import": "import { Group, LiquidGlassSmall, Showcase, Specimen } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-actions-liquid-glass-small--playground": {
+          "id": "components-actions-liquid-glass-small--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <LiquidGlassSmall icon=\"check\" accessibilityLabel=\"Done\" onPress={fn()} />\n);",
+          "template": [
+            "const Playground = () => (\n  <LiquidGlassSmall",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"check\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": " accessibilityLabel=\"Done\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": " onPress={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "accessibilityLabel",
+                "onPress"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-actions-liquid-glass-small--overview": {
+          "id": "components-actions-liquid-glass-small--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Icons\">\n      <Specimen label=\"Confirm\"><LiquidGlassSmall icon=\"check\" accessibilityLabel=\"Done\" onPress={() => {}} /></Specimen>\n      <Specimen label=\"Close\"><LiquidGlassSmall icon=\"close\" accessibilityLabel=\"Close\" onPress={() => {}} /></Specimen>\n      <Specimen label=\"Add\"><LiquidGlassSmall icon=\"add\" accessibilityLabel=\"Add\" onPress={() => {}} /></Specimen>\n    </Group>\n    <Group title=\"States\">\n      <Specimen label=\"Pressed\"><LiquidGlassSmall icon=\"check\" forceState=\"pressed\" accessibilityLabel=\"Done\" onPress={() => {}} /></Specimen>\n      <Specimen label=\"Disabled\"><LiquidGlassSmall icon=\"check\" disabled accessibilityLabel=\"Done\" onPress={() => {}} /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Icons\">\n      <Specimen label=\"Confirm\"><LiquidGlassSmall icon=\"check\" accessibilityLabel=\"Done\" onPress={() => {}} /></Specimen>\n      <Specimen label=\"Close\"><LiquidGlassSmall icon=\"close\" accessibilityLabel=\"Close\" onPress={() => {}} /></Specimen>\n      <Specimen label=\"Add\"><LiquidGlassSmall icon=\"add\" accessibilityLabel=\"Add\" onPress={() => {}} /></Specimen>\n    </Group>\n    <Group title=\"States\">\n      <Specimen label=\"Pressed\"><LiquidGlassSmall icon=\"check\" forceState=\"pressed\" accessibilityLabel=\"Done\" onPress={() => {}} /></Specimen>\n      <Specimen label=\"Disabled\"><LiquidGlassSmall icon=\"check\" disabled accessibilityLabel=\"Done\" onPress={() => {}} /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

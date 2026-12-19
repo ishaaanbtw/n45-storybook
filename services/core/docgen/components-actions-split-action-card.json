@@ -1,0 +1,317 @@
+{
+  "components": {
+    "components-actions-split-action-card": {
+      "id": "components-actions-split-action-card",
+      "path": "./src/components/SplitActionCard/SplitActionCard.stories.tsx",
+      "name": "SplitActionCard",
+      "description": "Two side-by-side actions in one dashed card, split by a vertical divider.\nUsed for \"Add Wallet / Recover Wallet\" on Manage Wallets.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SplitActionCard",
+        "exportName": "SplitActionCard",
+        "filePath": "src/components/SplitActionCard/SplitActionCard.tsx",
+        "props": {
+          "leftTitle": {
+            "name": "leftTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Left title, including its glyph.",
+            "defaultValue": {
+              "value": "'+ Add Wallet'"
+            },
+            "parent": {
+              "name": "SplitActionCardProps",
+              "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitActionCardProps",
+                "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+              }
+            ]
+          },
+          "leftSubtitle": {
+            "name": "leftSubtitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Left helper line.",
+            "defaultValue": {
+              "value": "'Create or add wallet'"
+            },
+            "parent": {
+              "name": "SplitActionCardProps",
+              "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitActionCardProps",
+                "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+              }
+            ]
+          },
+          "rightTitle": {
+            "name": "rightTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Right title, including its glyph.",
+            "defaultValue": {
+              "value": "'↻ Recover Wallet'"
+            },
+            "parent": {
+              "name": "SplitActionCardProps",
+              "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitActionCardProps",
+                "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+              }
+            ]
+          },
+          "rightSubtitle": {
+            "name": "rightSubtitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Right helper line.",
+            "defaultValue": {
+              "value": "'Fetch existing wallets'"
+            },
+            "parent": {
+              "name": "SplitActionCardProps",
+              "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitActionCardProps",
+                "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+              }
+            ]
+          },
+          "onPressLeft": {
+            "name": "onPressLeft",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when the left half is pressed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitActionCardProps",
+              "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitActionCardProps",
+                "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+              }
+            ]
+          },
+          "onPressRight": {
+            "name": "onPressRight",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when the right half is pressed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitActionCardProps",
+              "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitActionCardProps",
+                "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+              }
+            ]
+          },
+          "forceState": {
+            "name": "forceState",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"hover\" | \"pressed\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"pressed\""
+                }
+              ]
+            },
+            "description": "Pin both halves' visual state for docs and tests.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitActionCardProps",
+              "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitActionCardProps",
+                "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SplitActionCardProps",
+              "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SplitActionCardProps",
+                "fileName": "src/components/SplitActionCard/SplitActionCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "leftTitle": {
+          "name": "leftTitle",
+          "description": "Left title, including its glyph.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'+ Add Wallet'"
+            }
+          }
+        },
+        "leftSubtitle": {
+          "name": "leftSubtitle",
+          "description": "Left helper line.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Create or add wallet'"
+            }
+          }
+        },
+        "rightTitle": {
+          "name": "rightTitle",
+          "description": "Right title, including its glyph.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'↻ Recover Wallet'"
+            }
+          }
+        },
+        "rightSubtitle": {
+          "name": "rightSubtitle",
+          "description": "Right helper line.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Fetch existing wallets'"
+            }
+          }
+        },
+        "onPressLeft": {
+          "name": "onPressLeft",
+          "description": "Called when the left half is pressed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onPressRight": {
+          "name": "onPressRight",
+          "description": "Called when the right half is pressed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "forceState": {
+          "name": "forceState",
+          "description": "Pin both halves' visual state for docs and tests.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"hover\" | \"pressed\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "hover",
+              "pressed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"hover\" | \"pressed\""
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

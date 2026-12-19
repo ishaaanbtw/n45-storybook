@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-content-divider": {
+      "id": "components-content-divider",
+      "name": "Divider",
+      "path": "./src/components/Divider/Divider.stories.tsx",
+      "import": "import { Divider, Group, Showcase, Specimen, Text } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "components-content-divider--playground": {
+          "id": "components-content-divider--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => <View style={{ width: 320, height: 64, justifyContent: 'center', alignItems: 'center', flexDirection: args.orientation === 'vertical' ? 'row' : 'column' }}>\n  <Divider orientation=\"horizontal\" />\n</View>;",
+          "template": [
+            "const Playground = (args) => <View style={{ width: 320, height: 64, justifyContent: 'center', alignItems: 'center', flexDirection: args.orientation === 'vertical' ? 'row' : 'column' }}>\n  <Divider",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": " orientation=\"horizontal\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "orientation"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</View>;"
+          ]
+        },
+        "components-content-divider--overview": {
+          "id": "components-content-divider--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase width={320}>\n    <Group direction=\"column\" gap={40}>\n      <Specimen label=\"Horizontal\" style={{ alignItems: 'stretch' }}>\n        <View style={{ gap: 14 }}>\n          <Text variant=\"bodySmMedium\">Network</Text>\n          <Divider />\n          <Text variant=\"bodySmMedium\">Bitcoin</Text>\n        </View>\n      </Specimen>\n      <Specimen label=\"Vertical\" style={{ alignItems: 'stretch' }}>\n        <View style={{ flexDirection: 'row', height: 56, alignItems: 'center' }}>\n          <Text variant=\"bodySmMedium\" color={colors.text.secondary} align=\"center\" style={{ flex: 1 }}>Send</Text>\n          <Divider orientation=\"vertical\" style={{ marginVertical: 12 }} />\n          <Text variant=\"bodySmMedium\" color={colors.text.secondary} align=\"center\" style={{ flex: 1 }}>Receive</Text>\n        </View>\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase width={320}>\n    <Group direction=\"column\" gap={40}>\n      <Specimen label=\"Horizontal\" style={{ alignItems: 'stretch' }}>\n        <View style={{ gap: 14 }}>\n          <Text variant=\"bodySmMedium\">Network</Text>\n          <Divider />\n          <Text variant=\"bodySmMedium\">Bitcoin</Text>\n        </View>\n      </Specimen>\n      <Specimen label=\"Vertical\" style={{ alignItems: 'stretch' }}>\n        <View style={{ flexDirection: 'row', height: 56, alignItems: 'center' }}>\n          <Text variant=\"bodySmMedium\" color={colors.text.secondary} align=\"center\" style={{ flex: 1 }}>Send</Text>\n          <Divider orientation=\"vertical\" style={{ marginVertical: 12 }} />\n          <Text variant=\"bodySmMedium\" color={colors.text.secondary} align=\"center\" style={{ flex: 1 }}>Receive</Text>\n        </View>\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

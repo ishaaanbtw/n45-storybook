@@ -1,0 +1,144 @@
+{
+  "components": {
+    "components-hardware-card-visualization": {
+      "id": "components-hardware-card-visualization",
+      "path": "./src/components/CardVisualization/CardVisualization.stories.tsx",
+      "name": "CardVisualization",
+      "description": "The card-tap illustration: an X0 card with a status halo. Shown while the app waits for,\nreads, fails to read, or has finished reading an X0 card.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CardVisualization",
+        "exportName": "CardVisualization",
+        "filePath": "src/components/CardVisualization/CardVisualization.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"active\" | \"finished\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"active\""
+                },
+                {
+                  "value": "\"finished\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "Tap progress: waiting, reading, error or finished.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "CardVisualizationProps",
+              "fileName": "src/components/CardVisualization/CardVisualization.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardVisualizationProps",
+                "fileName": "src/components/CardVisualization/CardVisualization.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Screen-reader label. Defaults to a sentence for the state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardVisualizationProps",
+              "fileName": "src/components/CardVisualization/CardVisualization.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardVisualizationProps",
+                "fileName": "src/components/CardVisualization/CardVisualization.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardVisualizationProps",
+              "fileName": "src/components/CardVisualization/CardVisualization.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardVisualizationProps",
+                "fileName": "src/components/CardVisualization/CardVisualization.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "Tap progress: waiting, reading, error or finished.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"active\" | \"finished\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "active",
+              "finished",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"active\" | \"finished\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "Screen-reader label. Defaults to a sentence for the state.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

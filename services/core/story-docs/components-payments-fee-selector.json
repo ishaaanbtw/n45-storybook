@@ -1,0 +1,107 @@
+{
+  "components": {
+    "components-payments-fee-selector": {
+      "id": "components-payments-fee-selector",
+      "name": "FeeSelector",
+      "path": "./src/components/FeeSelector/FeeSelector.stories.tsx",
+      "import": "import { FeeSelector, Group, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-payments-fee-selector--playground": {
+          "id": "components-payments-fee-selector--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <FeeSelector\n    value=\"standard\"\n    onChange={fn()}\n    onSliderChange={fn()}\n    label=\"Network fee\"\n    estimatedFee={fees.standard[0]}\n    fiatEquivalent={fees.standard[1]}\n    estimatedTime={fees.standard[2]}\n    showAlert\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <FeeSelector",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"standard\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSliderChange",
+              "text": "\n    onSliderChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Network fee\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "estimatedFee",
+              "text": "\n    estimatedFee={fees.standard[0]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fiatEquivalent",
+              "text": "\n    fiatEquivalent={fees.standard[1]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "estimatedTime",
+              "text": "\n    estimatedTime={fees.standard[2]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showAlert",
+              "text": "\n    showAlert",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "onSliderChange",
+                "label",
+                "estimatedFee",
+                "fiatEquivalent",
+                "estimatedTime",
+                "showAlert"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `fees` could not be resolved statically."
+        },
+        "components-payments-fee-selector--overview": {
+          "id": "components-payments-fee-selector--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group direction=\"column\" gap={48}>\n      {(['standard', 'fast', 'custom'] as FeeLevel[]).map((l) => (\n        <Specimen key={l} label={l === 'standard' ? 'Standard (recommended)' : l === 'fast' ? 'Fast' : 'Custom'} style={{ alignItems: 'stretch' }}>\n          <FeeSelector value={l} onChange={fn()} sliderValue={l === 'custom' ? 0.62 : undefined} label=\"Network fee\" estimatedFee={fees[l][0]} fiatEquivalent={fees[l][1]} estimatedTime={fees[l][2]} />\n        </Specimen>\n      ))}\n      <Specimen label=\"Alert off (estimated time still shown)\" style={{ alignItems: 'stretch' }}>\n        <FeeSelector value=\"standard\" onChange={fn()} label=\"Network fee\" estimatedFee={fees.standard[0]} fiatEquivalent={fees.standard[1]} estimatedTime={fees.standard[2]} showAlert={false} />\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group direction=\"column\" gap={48}>\n      {(['standard', 'fast', 'custom'] as FeeLevel[]).map((l) => (\n        <Specimen key={l} label={l === 'standard' ? 'Standard (recommended)' : l === 'fast' ? 'Fast' : 'Custom'} style={{ alignItems: 'stretch' }}>\n          <FeeSelector value={l} onChange={fn()} sliderValue={l === 'custom' ? 0.62 : undefined} label=\"Network fee\" estimatedFee={fees[l][0]} fiatEquivalent={fees[l][1]} estimatedTime={fees[l][2]} />\n        </Specimen>\n      ))}\n      <Specimen label=\"Alert off (estimated time still shown)\" style={{ alignItems: 'stretch' }}>\n        <FeeSelector value=\"standard\" onChange={fn()} label=\"Network fee\" estimatedFee={fees.standard[0]} fiatEquivalent={fees.standard[1]} estimatedTime={fees.standard[2]} showAlert={false} />\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ],
+          "warning": "Incomplete snippet: `fees` could not be resolved statically."
+        },
+        "components-payments-fee-selector--interactive": {
+          "id": "components-payments-fee-selector--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = function Render() {\n  const [level, setLevel] = useState<FeeLevel>('standard');\n  const [pos, setPos] = useState<number | undefined>(undefined);\n  return (\n    <FeeSelector\n      value={level}\n      sliderValue={level === 'custom' ? pos : undefined}\n      onChange={setLevel}\n      onSliderChange={setPos}\n      label=\"Network fee\"\n      estimatedFee={fees[level][0]}\n      fiatEquivalent={fees[level][1]}\n      estimatedTime={fees[level][2]}\n    />\n  );\n};",
+          "template": [
+            "const Interactive = function Render() {\n  const [level, setLevel] = useState<FeeLevel>('standard');\n  const [pos, setPos] = useState<number | undefined>(undefined);\n  return (\n    <FeeSelector\n      value={level}\n      sliderValue={level === 'custom' ? pos : undefined}\n      onChange={setLevel}\n      onSliderChange={setPos}\n      label=\"Network fee\"\n      estimatedFee={fees[level][0]}\n      fiatEquivalent={fees[level][1]}\n      estimatedTime={fees[level][2]}\n    />\n  );\n};"
+          ],
+          "description": "Tap a preset or drag the slider.",
+          "warning": "Incomplete snippet: `fees` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

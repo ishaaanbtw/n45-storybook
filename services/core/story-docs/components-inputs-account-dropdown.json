@@ -1,0 +1,61 @@
+{
+  "components": {
+    "components-inputs-account-dropdown": {
+      "id": "components-inputs-account-dropdown",
+      "name": "AccountDropdown",
+      "path": "./src/components/AccountDropdown/AccountDropdown.stories.tsx",
+      "import": "import { AccountDropdown, Group, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport ethLogo from '../../assets/AccountDropdown/ethereum-logo@3x.png';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-inputs-account-dropdown--playground": {
+          "id": "components-inputs-account-dropdown--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <AccountDropdown\n    accounts={[\n      { id: 'eth1', name: 'Ethereum 1', address: '0x71C7…976F', amount: '1.204 ETH', fiatAmount: '$4,212.40', logo: ethLogo },\n      { id: 'eth2', name: 'Ethereum 2', address: '0x3fA9…02bE', amount: '0.315 ETH', fiatAmount: '$1,102.18', logo: ethLogo },\n      { id: 'eth3', name: 'Ethereum 3', address: '0xB4e1…7c3D', amount: '0.031 ETH', fiatAmount: '$108.47', logo: ethLogo },\n    ]}\n    onChange={fn()}\n    onOpenChange={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <AccountDropdown",
+            {
+              "kind": "attr",
+              "arg": "accounts",
+              "text": "\n    accounts={[\n      { id: 'eth1', name: 'Ethereum 1', address: '0x71C7…976F', amount: '1.204 ETH', fiatAmount: '$4,212.40', logo: ethLogo },\n      { id: 'eth2', name: 'Ethereum 2', address: '0x3fA9…02bE', amount: '0.315 ETH', fiatAmount: '$1,102.18', logo: ethLogo },\n      { id: 'eth3', name: 'Ethereum 3', address: '0xB4e1…7c3D', amount: '0.031 ETH', fiatAmount: '$108.47', logo: ethLogo },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onOpenChange",
+              "text": "\n    onOpenChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accounts",
+                "onChange",
+                "onOpenChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Tap the trigger to open the list and pick an account."
+        },
+        "components-inputs-account-dropdown--overview": {
+          "id": "components-inputs-account-dropdown--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Trigger\" gap={48}>\n      <Specimen label=\"Empty\" style={{ width: W, alignItems: 'stretch' }}><AccountDropdown accounts={accounts} /></Specimen>\n      <Specimen label=\"Selected\" style={{ width: W, alignItems: 'stretch' }}><AccountDropdown accounts={accounts} value=\"eth2\" /></Specimen>\n    </Group>\n    <Group title=\"Menu\">\n      <Specimen label=\"Open\" style={{ width: W, alignItems: 'stretch' }}><AccountDropdown accounts={accounts} value=\"eth1\" open /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Trigger\" gap={48}>\n      <Specimen label=\"Empty\" style={{ width: W, alignItems: 'stretch' }}><AccountDropdown accounts={accounts} /></Specimen>\n      <Specimen label=\"Selected\" style={{ width: W, alignItems: 'stretch' }}><AccountDropdown accounts={accounts} value=\"eth2\" /></Specimen>\n    </Group>\n    <Group title=\"Menu\">\n      <Specimen label=\"Open\" style={{ width: W, alignItems: 'stretch' }}><AccountDropdown accounts={accounts} value=\"eth1\" open /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

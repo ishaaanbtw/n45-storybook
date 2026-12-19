@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "docs": {
+    "introduction--docs": {
+      "id": "introduction--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/introduction--docs.json#/components/introduction--docs/docs/introduction--docs"
+      },
+      "title": "Introduction",
+      "summary": "# N45 Design System N45 is the design system behind Cypherock's apps: dark, precise and ca..."
+    },
+    "for-ai-agents--docs": {
+      "id": "for-ai-agents--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/for-ai-agents--docs.json#/components/for-ai-agents--docs/docs/for-ai-agents--docs"
+      },
+      "title": "For AI agents",
+      "summary": "# For AI agents N45 is built to be read by agents as well as people. Point your agent at o..."
+    }
+  }
+}

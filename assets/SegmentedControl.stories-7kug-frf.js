@@ -1,0 +1,15 @@
+import{n as e,o as t}from"./rolldown-runtime-CRPlNszT.js";import{F as n,It as r,Lt as i,P as a,Rt as o,w as s}from"./iframe-DJWm_V9f.js";import{c,u as l}from"./Text-C9EFN7nF.js";import{a as u,i as d,r as f,t as p}from"./Showcase-Co7HmXDs.js";import{n as m,t as h}from"./Segment-C1FqXc61.js";function g(){return(g=e((()=>{m()})))()}var _,v,y;function b(){return(b=e((()=>{_=t(r()),n(),l(),g(),v=s(),y=({segments:e,value:t,defaultValue:n,onChange:r,style:i})=>{let o=e.map(e=>typeof e==`string`?{value:e,label:e}:e),[s,l]=_.useState(n??o[0]?.value),u=t??s;return v.jsx(a,{accessibilityRole:`tablist`,style:[{flexDirection:`row`,alignItems:`center`,gap:2,padding:3,height:40,borderRadius:10,backgroundColor:c.surface.well,borderWidth:1,borderColor:c.surface.well,alignSelf:`stretch`},i],children:o.map(e=>v.jsx(h,{label:e.label,selected:e.value===u,style:{flex:1},onPress:()=>{t===void 0&&l(e.value),r?.(e.value)}},e.value))})}})))()}var x,S,C,w,T,E;function D(){return(D=e((()=>{i(),r(),n(),b(),u(),x=s(),o(),{fn:S}=__STORYBOOK_MODULE_TEST__,C={title:`Components/Selection/Segmented Control`,component:y,parameters:{design:{type:`figma`,url:`https://www.figma.com/design/7mnDEkJxliYQyZPZDOIWXc/N45-Design-System?node-id=879-10525`},docs:{description:{component:"Equal-width segments for switching between 2–4 views of the same content. For filters that can combine, use Filter Chip.\n\n```tsx\n<SegmentedControl segments={['Tokens', 'Trending', 'Watchlist']} value={tab} onChange={setTab} />\n```"}}},args:{segments:[`Tokens`,`Trending`,`Watchlist`],onChange:S()},decorators:[e=>x.jsx(a,{style:{width:343},children:x.jsx(e,{})})]},w={},T={parameters:{controls:{disable:!0}},render:()=>x.jsx(f,{children:x.jsxs(p,{title:`Segments`,direction:`column`,gap:24,children:[x.jsx(d,{label:`Three`,style:{alignItems:`stretch`},children:x.jsx(y,{segments:[`Tokens`,`Trending`,`Watchlist`]})}),x.jsx(d,{label:`Two`,style:{alignItems:`stretch`},children:x.jsx(y,{segments:[`Buy`,`Sell`],defaultValue:`Sell`})})]})})},E=[`Playground`,`Overview`],w.parameters={...w.parameters,docs:{...w.parameters?.docs,source:{originalSource:`{}`,...w.parameters?.docs?.source}}},T.parameters={...T.parameters,docs:{...T.parameters?.docs,source:{originalSource:`{
+  parameters: { controls: { disable: true } },
+  render: () => (
+    <Showcase>
+      <Group title="Segments" direction="column" gap={24}>
+        <Specimen label="Three" style={{ alignItems: 'stretch' }}>
+          <SegmentedControl segments={['Tokens', 'Trending', 'Watchlist']} />
+        </Specimen>
+        <Specimen label="Two" style={{ alignItems: 'stretch' }}>
+          <SegmentedControl segments={['Buy', 'Sell']} defaultValue="Sell" />
+        </Specimen>
+      </Group>
+    </Showcase>
+  ),
+}`,...T.parameters?.docs?.source}}}})))()}D();export{T as Overview,w as Playground,E as __namedExportsOrder,C as default};

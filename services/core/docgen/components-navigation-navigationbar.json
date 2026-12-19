@@ -1,0 +1,237 @@
+{
+  "components": {
+    "components-navigation-navigationbar": {
+      "id": "components-navigation-navigationbar",
+      "path": "./src/components/NavigationBar/NavigationBar.stories.tsx",
+      "name": "NavigationBar",
+      "description": "Primary bottom navigation: a floating glass pill with 3–5 tabs. The active tab gets a pill\nhighlight and a filled icon. Works controlled (`activeIndex` + `onChange`) or uncontrolled.\nThe bar fills its container's width (up to 375pt) and shares it equally between the tabs.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NavigationBar",
+        "exportName": "NavigationBar",
+        "filePath": "src/components/NavigationBar/NavigationBar.tsx",
+        "props": {
+          "tabs": {
+            "name": "tabs",
+            "required": false,
+            "type": {
+              "name": "NavigationBarTab[]",
+              "element": {
+                "name": "NavigationBarTab"
+              }
+            },
+            "description": "Tabs, 3 to 5.",
+            "defaultValue": {
+              "value": "defaultNavigationTabs.slice(0, 4)"
+            },
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "activeIndex": {
+            "name": "activeIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Selected tab index (controlled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "defaultActiveIndex": {
+            "name": "defaultActiveIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Initial tab when uncontrolled.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(index: number) => void"
+            },
+            "description": "Called with the index of the picked tab.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "showLabels": {
+            "name": "showLabels",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show labels under the icons.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavigationBarProps",
+              "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavigationBarProps",
+                "fileName": "src/components/NavigationBar/NavigationBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tabs": {
+          "name": "tabs",
+          "description": "Tabs, 3 to 5.",
+          "type": {
+            "required": false,
+            "raw": "NavigationBarTab[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NavigationBarTab"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "NavigationBarTab[]"
+            },
+            "defaultValue": {
+              "summary": "defaultNavigationTabs.slice(0, 4)"
+            }
+          }
+        },
+        "activeIndex": {
+          "name": "activeIndex",
+          "description": "Selected tab index (controlled).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultActiveIndex": {
+          "name": "defaultActiveIndex",
+          "description": "Initial tab when uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called with the index of the picked tab.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(index: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(index: number) => void"
+            }
+          }
+        },
+        "showLabels": {
+          "name": "showLabels",
+          "description": "Show labels under the icons.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-hardware-card-art-chip": {
+      "id": "components-hardware-card-art-chip",
+      "name": "CardArtChip",
+      "path": "./src/components/CardArtChip/CardArtChip.stories.tsx",
+      "import": "import { CardArtChip, CardArtContactless, Group, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "components-hardware-card-art-chip--playground": {
+          "id": "components-hardware-card-art-chip--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <CardArtChip width={56} />;",
+          "template": [
+            "const Playground = () => <CardArtChip",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={56}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hardware-card-art-chip--overview": {
+          "id": "components-hardware-card-art-chip--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Sizes\">\n      <Specimen label=\"40\"><CardFace><CardArtChip width={40} /></CardFace></Specimen>\n      <Specimen label=\"56\"><CardFace><CardArtChip width={56} /></CardFace></Specimen>\n      <Specimen label=\"80\"><CardFace><CardArtChip width={80} /></CardFace></Specimen>\n    </Group>\n    <Group title=\"On a card\">\n      <View style={{ width: 320, height: 200, borderRadius: 16, backgroundColor: colors.icon.onDark, padding: 24, justifyContent: 'center' }}>\n        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>\n          <CardArtChip />\n          <CardArtContactless color={colors.surface.ground} />\n        </View>\n      </View>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Sizes\">\n      <Specimen label=\"40\"><CardFace><CardArtChip width={40} /></CardFace></Specimen>\n      <Specimen label=\"56\"><CardFace><CardArtChip width={56} /></CardFace></Specimen>\n      <Specimen label=\"80\"><CardFace><CardArtChip width={80} /></CardFace></Specimen>\n    </Group>\n    <Group title=\"On a card\">\n      <View style={{ width: 320, height: 200, borderRadius: 16, backgroundColor: colors.icon.onDark, padding: 24, justifyContent: 'center' }}>\n        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>\n          <CardArtChip />\n          <CardArtContactless color={colors.surface.ground} />\n        </View>\n      </View>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

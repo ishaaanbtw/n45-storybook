@@ -1,0 +1,127 @@
+{
+  "components": {
+    "components-utilities-homeindicator": {
+      "id": "components-utilities-homeindicator",
+      "path": "./src/components/HomeIndicator/HomeIndicator.stories.tsx",
+      "name": "HomeIndicator",
+      "description": "iOS home indicator (393×34): a 144×5 bar over a dark fade.\nFor mockups and Storybook screens; on device the OS draws it.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeIndicator",
+        "exportName": "HomeIndicator",
+        "filePath": "src/components/HomeIndicator/HomeIndicator.tsx",
+        "props": {
+          "showFade": {
+            "name": "showFade",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the dark fade behind the bar.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "HomeIndicatorProps",
+              "fileName": "src/components/HomeIndicator/HomeIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeIndicatorProps",
+                "fileName": "src/components/HomeIndicator/HomeIndicator.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Bar colour.",
+            "defaultValue": {
+              "value": "\"#e5e5e5\""
+            },
+            "parent": {
+              "name": "HomeIndicatorProps",
+              "fileName": "src/components/HomeIndicator/HomeIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeIndicatorProps",
+                "fileName": "src/components/HomeIndicator/HomeIndicator.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HomeIndicatorProps",
+              "fileName": "src/components/HomeIndicator/HomeIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "HomeIndicatorProps",
+                "fileName": "src/components/HomeIndicator/HomeIndicator.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "showFade": {
+          "name": "showFade",
+          "description": "Show the dark fade behind the bar.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Bar colour.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"#e5e5e5\""
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

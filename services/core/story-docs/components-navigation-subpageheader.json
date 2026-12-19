@@ -1,0 +1,74 @@
+{
+  "components": {
+    "components-navigation-subpageheader": {
+      "id": "components-navigation-subpageheader",
+      "name": "SubPageHeader",
+      "path": "./src/components/SubPageHeader/SubPageHeader.stories.tsx",
+      "import": "import { Group, Phone, Showcase, Specimen, SubPageHeader } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-navigation-subpageheader--playground": {
+          "id": "components-navigation-subpageheader--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <SubPageHeader\n    title=\"Select wallet\"\n    showBack\n    showClose\n    onBack={fn()}\n    onClose={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <SubPageHeader",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Select wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showBack",
+              "text": "\n    showBack",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBack",
+              "text": "\n    onBack={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "showBack",
+                "showClose",
+                "onBack",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-navigation-subpageheader--overview": {
+          "id": "components-navigation-subpageheader--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Buttons\" direction=\"column\" gap={32}>\n      <Specimen label=\"Back and close\" style={{ alignItems: 'stretch' }}><SubPageHeader title=\"Send Bitcoin\" /></Specimen>\n      <Specimen label=\"Back only\" style={{ alignItems: 'stretch' }}><SubPageHeader title=\"Security\" showClose={false} /></Specimen>\n      <Specimen label=\"Close only\" style={{ alignItems: 'stretch' }}><SubPageHeader title=\"Recovery phrase\" showBack={false} /></Specimen>\n    </Group>\n    <Group title=\"Padding\" direction=\"column\" gap={32}>\n      <Specimen label=\"inset (20pt sides)\" style={{ alignItems: 'stretch' }}><SubPageHeader title=\"Send Bitcoin\" inset /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Buttons\" direction=\"column\" gap={32}>\n      <Specimen label=\"Back and close\" style={{ alignItems: 'stretch' }}><SubPageHeader title=\"Send Bitcoin\" /></Specimen>\n      <Specimen label=\"Back only\" style={{ alignItems: 'stretch' }}><SubPageHeader title=\"Security\" showClose={false} /></Specimen>\n      <Specimen label=\"Close only\" style={{ alignItems: 'stretch' }}><SubPageHeader title=\"Recovery phrase\" showBack={false} /></Specimen>\n    </Group>\n    <Group title=\"Padding\" direction=\"column\" gap={32}>\n      <Specimen label=\"inset (20pt sides)\" style={{ alignItems: 'stretch' }}><SubPageHeader title=\"Send Bitcoin\" inset /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

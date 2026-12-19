@@ -1,0 +1,81 @@
+{
+  "components": {
+    "components-inputs-dropdown-menu-item": {
+      "id": "components-inputs-dropdown-menu-item",
+      "name": "DropdownMenuItem",
+      "path": "./src/components/Dropdown/DropdownMenuItem.stories.tsx",
+      "import": "import { DropdownMenuItem, Group, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-inputs-dropdown-menu-item--playground": {
+          "id": "components-inputs-dropdown-menu-item--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <DropdownMenuItem\n    badgeLabel=\"1\"\n    label=\"Main Wallet\"\n    supportingText=\"₹12,450\"\n    trailingLabel=\"+2.4%\"\n    trailingTone=\"positive\"\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <DropdownMenuItem",
+            {
+              "kind": "attr",
+              "arg": "badgeLabel",
+              "text": "\n    badgeLabel=\"1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Main Wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "supportingText",
+              "text": "\n    supportingText=\"₹12,450\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trailingLabel",
+              "text": "\n    trailingLabel=\"+2.4%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trailingTone",
+              "text": "\n    trailingTone=\"positive\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "badgeLabel",
+                "label",
+                "supportingText",
+                "trailingLabel",
+                "trailingTone",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-inputs-dropdown-menu-item--overview": {
+          "id": "components-inputs-dropdown-menu-item--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\" gap={32}>\n      <Item label=\"Default\"><DropdownMenuItem {...row} /></Item>\n      <Item label=\"Selected\"><DropdownMenuItem {...row} selected /></Item>\n      <Item label=\"Hover\"><DropdownMenuItem {...row} forceState=\"hover\" /></Item>\n      <Item label=\"Pressed\"><DropdownMenuItem {...row} forceState=\"pressed\" /></Item>\n    </Group>\n    <Group title=\"Trailing value\" gap={32}>\n      <Item label=\"Negative\"><DropdownMenuItem badgeLabel=\"3\" label=\"Business Wallet\" supportingText=\"₹84,000\" trailingLabel=\"-1.2%\" trailingTone=\"negative\" /></Item>\n      <Item label=\"Inside a menu\"><DropdownMenuItem {...row} appearance=\"menu\" selected /></Item>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\" gap={32}>\n      <Item label=\"Default\"><DropdownMenuItem {...row} /></Item>\n      <Item label=\"Selected\"><DropdownMenuItem {...row} selected /></Item>\n      <Item label=\"Hover\"><DropdownMenuItem {...row} forceState=\"hover\" /></Item>\n      <Item label=\"Pressed\"><DropdownMenuItem {...row} forceState=\"pressed\" /></Item>\n    </Group>\n    <Group title=\"Trailing value\" gap={32}>\n      <Item label=\"Negative\"><DropdownMenuItem badgeLabel=\"3\" label=\"Business Wallet\" supportingText=\"₹84,000\" trailingLabel=\"-1.2%\" trailingTone=\"negative\" /></Item>\n      <Item label=\"Inside a menu\"><DropdownMenuItem {...row} appearance=\"menu\" selected /></Item>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

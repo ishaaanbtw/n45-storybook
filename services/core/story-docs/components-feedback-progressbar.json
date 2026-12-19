@@ -1,0 +1,108 @@
+{
+  "components": {
+    "components-feedback-progressbar": {
+      "id": "components-feedback-progressbar",
+      "name": "ProgressBar",
+      "path": "./src/components/ProgressBar/ProgressBar.stories.tsx",
+      "import": "import { Button, Group, ProgressBar, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "components-feedback-progressbar--playground": {
+          "id": "components-feedback-progressbar--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <ProgressBar\n    value={0.4}\n    state=\"default\"\n    animated\n    accessibilityLabel=\"Sync progress\"\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <ProgressBar",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "animated",
+              "text": "\n    animated",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Sync progress\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "state",
+                "animated",
+                "accessibilityLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-feedback-progressbar--overview": {
+          "id": "components-feedback-progressbar--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Steps\" direction=\"column\" gap={28}>\n      <Specimen label=\"Step 1 of 4\" style={full}><ProgressBar steps={4} currentStep={1} /></Specimen>\n      <Specimen label=\"Step 3 of 4\" style={full}><ProgressBar steps={4} currentStep={3} /></Specimen>\n      <Specimen label=\"Error on step 3\" style={full}><ProgressBar steps={4} currentStep={3} state=\"error\" /></Specimen>\n    </Group>\n    <Group title=\"Continuous\" direction=\"column\" gap={28}>\n      <Specimen label=\"60%\" style={full}><ProgressBar value={0.6} /></Specimen>\n      <Specimen label=\"Error\" style={full}><ProgressBar value={0.7} state=\"error\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Steps\" direction=\"column\" gap={28}>\n      <Specimen label=\"Step 1 of 4\" style={full}><ProgressBar steps={4} currentStep={1} /></Specimen>\n      <Specimen label=\"Step 3 of 4\" style={full}><ProgressBar steps={4} currentStep={3} /></Specimen>\n      <Specimen label=\"Error on step 3\" style={full}><ProgressBar steps={4} currentStep={3} state=\"error\" /></Specimen>\n    </Group>\n    <Group title=\"Continuous\" direction=\"column\" gap={28}>\n      <Specimen label=\"60%\" style={full}><ProgressBar value={0.6} /></Specimen>\n      <Specimen label=\"Error\" style={full}><ProgressBar value={0.7} state=\"error\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-feedback-progressbar--animated": {
+          "id": "components-feedback-progressbar--animated",
+          "name": "Animated",
+          "snippet": "const Animated = () => {\n  const [v, setV] = useState(0);\n  const [run, setRun] = useState(0);\n  useEffect(() => {\n    setV(0);\n    const t = setInterval(() => setV((x) => (x >= 1 ? 1 : +(x + 0.1).toFixed(2))), 400);\n    return () => clearInterval(t);\n  }, [run]);\n  return (\n    <View style={{ gap: 24 }}>\n      <Specimen label={`Syncing ${Math.round(v * 100)}%`} style={{ alignItems: 'stretch' }}>\n        <ProgressBar\n          state=\"default\"\n          animated\n          accessibilityLabel=\"Sync progress\"\n          value={v}\n        />\n      </Specimen>\n      <View style={{ alignItems: 'flex-start' }}>\n        <Button label=\"Restart\" type=\"secondary\" shape=\"pill\" size=\"small\" onPress={() => setRun((r) => r + 1)} />\n      </View>\n    </View>\n  );\n};",
+          "template": [
+            "const Animated = () => {\n  const [v, setV] = useState(0);\n  const [run, setRun] = useState(0);\n  useEffect(() => {\n    setV(0);\n    const t = setInterval(() => setV((x) => (x >= 1 ? 1 : +(x + 0.1).toFixed(2))), 400);\n    return () => clearInterval(t);\n  }, [run]);\n  return (\n    <View style={{ gap: 24 }}>\n      <Specimen label={`Syncing ${Math.round(v * 100)}%`} style={{ alignItems: 'stretch' }}>\n        <ProgressBar",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n          state=\"default\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "animated",
+              "text": "\n          animated",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n          accessibilityLabel=\"Sync progress\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "state",
+                "animated",
+                "accessibilityLabel"
+              ],
+              "separator": "\n          ",
+              "text": "",
+              "space": "\n          "
+            },
+            "\n          value={v}\n        />\n      </Specimen>\n      <View style={{ alignItems: 'flex-start' }}>\n        <Button label=\"Restart\" type=\"secondary\" shape=\"pill\" size=\"small\" onPress={() => setRun((r) => r + 1)} />\n      </View>\n    </View>\n  );\n};"
+          ],
+          "description": "Fills over time; press Restart to run again."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

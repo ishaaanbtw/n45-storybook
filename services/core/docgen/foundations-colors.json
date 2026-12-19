@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-colors": {
+      "id": "foundations-colors",
+      "path": "./src/foundations/Colors.stories.tsx",
+      "name": "Colors",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/foundations/Colors.stories.tsx: (7:0)\n> 7 | const meta = {\n    | ^\n\n./src/foundations/Colors.stories.tsx:\nimport type { Meta, StoryObj } from '@storybook/react-native-web-vite';\nimport React from 'react';\nimport { View } from 'react-native';\nimport { colors, componentTokens, palette } from '../tokens';\nimport { SwatchGroup } from './Swatch';\n\nconst meta = {\n  title: 'Foundations/Colors',\n  parameters: {\n    layout: 'padded',\n    controls: { disable: true },\n    docs: { description: { component:\n      'Colours come in three layers, mirroring the Figma variable collections:\\n\\n' +\n      '1. **Palette** (`palette`): raw greys (\"Lumen\" scale), system and crypto colours. Don\\'t use these directly in components.\\n' +\n      '2. **Semantic** (`colors`): what a colour is *for* — `colors.text.secondary`, `colors.border.default`, `colors.status.danger`. Use these.\\n' +\n      '3. **Component** (`componentTokens`): per-component decisions — `componentTokens.button.primary.background`.\\n\\n' +\n      '```tsx\\nimport { colors } from \\'@n45/design-system\\';\\n<View style={{ backgroundColor: colors.background.surface }} />\\n```\\n\\nN45 is dark-only for now (single \"Dark\" mode in Figma).' } },\n  },\n} satisfies Meta;\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const Palette: Story = { render: () => <View>{Object.entries(palette).map(([k, v]) => <SwatchGroup key={k} title={k} path={`palette.${k}`} tokens={v} />)}</View> };\nexport const Semantic: Story = { render: () => <View>{Object.entries(colors).map(([k, v]) => <SwatchGroup key={k} title={k} path={`colors.${k}`} tokens={v} />)}</View> };\nconst colorOnly = (o: Record<string, unknown>): Record<string, unknown> => {\n  const out: Record<string, unknown> = {};\n  for (const [k, v] of Object.entries(o)) {\n    if (typeof v === 'object' && v) { const c = colorOnly(v as Record<string, unknown>); if (Object.keys(c).length) out[k] = c; }\n    else if (typeof v === 'string' && v.startsWith('#')) out[k] = v;\n  }\n  return out;\n};\nexport const Component: Story = { render: () => <View>{Object.entries(componentTokens).map(([k, v]) => { const c = colorOnly(v as Record<string, unknown>); return Object.keys(c).length ? <SwatchGroup key={k} title={k} path={`componentTokens.${k}`} tokens={c} /> : null; })}</View> };\n"
+      }
+    }
+  }
+}

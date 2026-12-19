@@ -1,0 +1,3253 @@
+{
+  "components": {
+    "icons-gallery": {
+      "id": "icons-gallery",
+      "path": "./src/icons/IconGallery.stories.tsx",
+      "name": "Gallery",
+      "description": "An icon from the N45 icon library (751 icons, fill and unfilled).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Icon",
+        "exportName": "Icon",
+        "filePath": "src/components/Icon/index.ts",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"ad_circle\" | \"ad_circle_off\" | \"ad_rectangle\" | \"ad_rectangle_off\" | \"add\" | \"add_circle\" | \"add_circle_dash\" | \"add_square\" | \"ai\" | \"air_condition\" | \"air_condition_open\" | \"airplay\" | \"airpods\" | \"airpods_2\" | \"alarm_1\" | \"alarm_2\" | \"album\" | \"album_2\" | \"alert\" | \"alert_diamond\" | \"alert_octagon\" | \"align_arrow_down\" | \"align_arrow_left\" | \"align_arrow_right\" | \"align_arrow_up\" | \"anniversary\" | \"announcement\" | \"archive\" | \"arrow_down\" | \"arrow_down_circle\" | \"arrow_left\" | \"arrow_left_circle\" | \"arrow_left_down\" | \"arrow_left_down_circle\" | \"arrow_left_up\" | \"arrow_left_up_circle\" | \"arrow_right\" | \"arrow_right_circle\" | \"arrow_right_down\" | \"arrow_right_down_circle\" | \"arrow_right_up\" | \"arrow_right_up_circle\" | \"arrow_to_down\" | \"arrow_to_left\" | \"arrow_to_right\" | \"arrow_to_up\" | \"arrow_up\" | \"arrow_up_circle\" | \"arrows_down\" | \"arrows_left\" | \"arrows_right\" | \"arrows_up\" | \"aspect_ratio\" | \"attachment\" | \"attachment_2\" | \"attachment_3\" | \"auction\" | \"audio_tape\" | \"award\" | \"back\" | \"back_2\" | \"bank_card\" | \"barcode\" | \"barcode_scan\" | \"base_station\" | \"base_station_2\" | \"basket\" | \"basket_2\" | \"battery\" | \"battery_1\" | \"battery_2\" | \"battery_3\" | \"battery_4\" | \"battery_automotive\" | \"battery_charging\" | \"battery_low\" | \"battery_v2\" | \"bell_ringing\" | \"bill\" | \"bill_2\" | \"bluetooth\" | \"bluetooth_off\" | \"box\" | \"box_2\" | \"box_3\" | \"box_4\" | \"briefcase\" | \"briefcase_2\" | \"broom\" | \"brush\" | \"brush_3\" | \"brush_3_ai\" | \"bubble\" | \"bulb\" | \"bulb_2\" | \"bulb_2_ai\" | \"bulb_ai\" | \"button\" | \"calendar\" | \"calendar_2\" | \"calendar_3\" | \"calendar_add\" | \"calendar_day\" | \"calendar_month\" | \"calendar_time_add\" | \"calendar_week\" | \"calendar_x\" | \"camcorder\" | \"camcorder_2\" | \"camcorder_3\" | \"camcorder_ai\" | \"camcorder_off\" | \"camera\" | \"camera_2\" | \"camera_2_ai\" | \"camera_2_off\" | \"camera_rotate\" | \"candle\" | \"candles\" | \"card_pay\" | \"card_refund\" | \"cardboard_vr\" | \"cash\" | \"cash_2\" | \"ceiling_lamp\" | \"celebrate\" | \"cellphone\" | \"cellphone_2\" | \"cellphone_2_ai\" | \"cellphone_2_horizontal\" | \"cellphone_vibration\" | \"certificate\" | \"chart_bar\" | \"chart_bar_2\" | \"chart_decrease\" | \"chart_horizontal\" | \"chart_horizontal_2\" | \"chart_line\" | \"chart_pie\" | \"chart_pie_2\" | \"chart_pie_3\" | \"chart_vertical\" | \"chart_vertical_2\" | \"chat_1\" | \"chat_1_ai\" | \"chat_2\" | \"chat_2_ai\" | \"chat_3\" | \"chat_3_ai\" | \"chat_4\" | \"chat_4_ai\" | \"check\" | \"check_2\" | \"check_circle\" | \"check_circle_dash\" | \"checkbox\" | \"checks\" | \"chines_knot\" | \"chip\" | \"choice\" | \"christmas_ball\" | \"circle_dash\" | \"clapperboard\" | \"classify\" | \"classify_2\" | \"classify_2_ai\" | \"classify_3\" | \"classify_3_ai\" | \"classify_add\" | \"classify_add_2\" | \"classify_ai\" | \"clipboard\" | \"close\" | \"close_circle\" | \"close_circle_dash\" | \"close_medium\" | \"close_small\" | \"close_square\" | \"coin\" | \"coin_2\" | \"coin_3\" | \"comment\" | \"comment_2\" | \"computer\" | \"computer_camera\" | \"computer_camera_off\" | \"copper_coin\" | \"copy\" | \"copy_2\" | \"copy_3\" | \"copyright\" | \"corner_down_left\" | \"corner_down_right\" | \"corner_up_left\" | \"corner_up_right\" | \"counter_2\" | \"coupon\" | \"cross\" | \"crutch\" | \"cube\" | \"cube_3d\" | \"currency_baht\" | \"currency_baht_2\" | \"currency_cny\" | \"currency_cny_2\" | \"currency_dollar\" | \"currency_dollar_2\" | \"currency_euro\" | \"currency_euro_2\" | \"currency_lira\" | \"currency_lira_2\" | \"currency_nigeria\" | \"currency_nigeria_2\" | \"currency_pound\" | \"currency_pound_2\" | \"currency_rubel\" | \"currency_rubel_2\" | \"currency_rupee\" | \"currency_rupee_2\" | \"currency_shekel\" | \"currency_shekel_2\" | \"currency_won\" | \"currency_won_2\" | \"danmaku\" | \"danmaku_off\" | \"danmaku_on\" | \"dashboard\" | \"dashboard_2\" | \"dashboard_3\" | \"dashboard_4\" | \"delete\" | \"delete_2\" | \"delete_3\" | \"delete_back\" | \"desk_lamp\" | \"desk_lamp_2\" | \"device\" | \"diamond_2\" | \"direction_arrow\" | \"direction_dot\" | \"disc\" | \"display\" | \"doc\" | \"document\" | \"document_2\" | \"document_3\" | \"documents\" | \"door\" | \"dot_circle\" | \"dot_grid\" | \"dots\" | \"dots_vertical\" | \"down\" | \"down_small\" | \"download\" | \"download_2\" | \"download_3\" | \"drone\" | \"dropdown\" | \"empty_box\" | \"enter_door\" | \"entrance\" | \"escalator_down\" | \"escalator_up\" | \"exchange_baht\" | \"exchange_cny\" | \"exchange_dollar\" | \"exchange_euro\" | \"exit\" | \"exit_door\" | \"expand_player\" | \"external_link\" | \"eye\" | \"eye_close\" | \"faceid\" | \"fast_forward\" | \"fast_rewind\" | \"fault\" | \"fax\" | \"file\" | \"file_ai\" | \"file_certificate\" | \"file_check\" | \"file_code\" | \"file_download\" | \"file_export\" | \"file_forbid\" | \"file_import\" | \"file_info\" | \"file_locked\" | \"file_more\" | \"file_music\" | \"file_new\" | \"file_search\" | \"file_security\" | \"file_star\" | \"file_unknown\" | \"file_upload\" | \"file_warning\" | \"file_zip\" | \"film\" | \"filter\" | \"filter_2\" | \"filter_3\" | \"finger_love\" | \"finger_press\" | \"finger_rock\" | \"finger_swipe\" | \"finger_tap\" | \"finger_victory\" | \"fingerprint\" | \"fingerprint_2\" | \"fire\" | \"flag_1\" | \"flag_2\" | \"flag_3\" | \"flag_4\" | \"flame\" | \"flash\" | \"flash_circle\" | \"flashlight\" | \"folder\" | \"folder_2\" | \"folder_3\" | \"folder_check\" | \"folder_delete\" | \"folder_download\" | \"folder_forbid\" | \"folder_info\" | \"folder_locked\" | \"folder_locked_2\" | \"folder_minus\" | \"folder_more\" | \"folder_open\" | \"folder_open_2\" | \"folder_security\" | \"folder_star\" | \"folder_upload\" | \"folder_warning\" | \"folder_zip\" | \"folders\" | \"forbid_circle\" | \"forward\" | \"forward_2\" | \"fridge\" | \"fullscreen\" | \"fullscreen_2\" | \"fullscreen_exit\" | \"fullscreen_exit_2\" | \"game_1\" | \"game_2\" | \"gesture_unlock\" | \"ghost\" | \"gift\" | \"gift_2\" | \"gift_card\" | \"glove\" | \"gradienter\" | \"grid\" | \"grid_2\" | \"guitar\" | \"hand\" | \"hand_finger\" | \"hand_finger_2\" | \"hand_grab\" | \"hand_two_fingers\" | \"hands_clapping\" | \"headphone\" | \"headphone_2\" | \"heartbeat\" | \"hexagons\" | \"hexagons_2\" | \"high_voltage_power\" | \"history\" | \"history_2\" | \"history_anticlockwise\" | \"home_1\" | \"home_2\" | \"home_3\" | \"home_4\" | \"home_5\" | \"home_6\" | \"home_7\" | \"home_wifi\" | \"homepod\" | \"homepod_mini\" | \"horn\" | \"horn_2\" | \"imac\" | \"inbox\" | \"inbox_2\" | \"information\" | \"instrument\" | \"inventory\" | \"invite\" | \"key_1\" | \"key_2\" | \"key_3\" | \"key_4\" | \"keyboard\" | \"keyboard_2\" | \"keyhole\" | \"ladder\" | \"lantern\" | \"lantern_2\" | \"laptop\" | \"laptop_2\" | \"large_arrow_down\" | \"large_arrow_left\" | \"large_arrow_right\" | \"large_arrow_up\" | \"laurel_wreath\" | \"left\" | \"left_small\" | \"light\" | \"link\" | \"link_2\" | \"link_3\" | \"live\" | \"live_photo\" | \"loading\" | \"loading_2\" | \"loading_3\" | \"loading_4\" | \"location\" | \"location_2\" | \"location_3\" | \"lock\" | \"logo\" | \"luggage\" | \"mail\" | \"mail_ai\" | \"mail_open\" | \"mail_send\" | \"mailbox\" | \"map\" | \"map_pin\" | \"markdown\" | \"medal\" | \"message_1\" | \"message_1_ai\" | \"message_2\" | \"message_2_ai\" | \"message_3\" | \"message_3_ai\" | \"message_4\" | \"message_4_ai\" | \"mic\" | \"mic_2\" | \"mic_ai\" | \"mic_off\" | \"microphone\" | \"microscope\" | \"midi\" | \"mind_map\" | \"minimize\" | \"miniplayer\" | \"minus_circle\" | \"minus_circle_dash\" | \"minus_square\" | \"monitor\" | \"more_1\" | \"more_2\" | \"more_3\" | \"more_4\" | \"mouse\" | \"move\" | \"movie\" | \"multiselect\" | \"music\" | \"music_2\" | \"music_2_ai\" | \"music_3\" | \"navigation\" | \"new_folder\" | \"newdot\" | \"news\" | \"news_2\" | \"notification\" | \"notification_newdot\" | \"notification_off\" | \"open_door\" | \"package\" | \"package_2\" | \"pad\" | \"palette_3\" | \"panoramas\" | \"paper\" | \"paper_2\" | \"passport\" | \"paste\" | \"pause\" | \"pause_circle\" | \"pdf\" | \"phone\" | \"phone_add\" | \"phone_block\" | \"phone_call\" | \"phone_incoming\" | \"phone_off\" | \"phone_outgoing\" | \"phone_success\" | \"photo_album\" | \"photo_album_2\" | \"pic\" | \"pic_2\" | \"pic_ai\" | \"pig_money\" | \"pin\" | \"pin_2\" | \"play\" | \"play_circle\" | \"playlist\" | \"playlist_2\" | \"plugin\" | \"plugin_2\" | \"plus\" | \"polygon\" | \"power\" | \"ppt\" | \"presentation_1\" | \"presentation_2\" | \"presentation_3\" | \"print\" | \"process\" | \"profile\" | \"projector\" | \"projector_screen\" | \"pumpkin_lantern\" | \"qrcode\" | \"qrcode_2\" | \"quarter_circle_dash\" | \"question\" | \"question_2\" | \"radar\" | \"radar_2\" | \"radio\" | \"radiobox\" | \"receive_money\" | \"record_mail\" | \"recycle\" | \"red_packet\" | \"red_packet_open\" | \"refresh_1\" | \"refresh_2\" | \"refresh_3\" | \"refresh_4\" | \"refresh_4_ai\" | \"refresh_anticlockwise_1\" | \"refund_cny\" | \"refund_dollar\" | \"registered\" | \"remote\" | \"remote_control\" | \"repeat\" | \"repeat_one\" | \"report\" | \"report_forms\" | \"restore\" | \"rewind_backward_10\" | \"rewind_backward_15\" | \"rewind_backward_30\" | \"rewind_backward_5\" | \"rewind_backward_square_10\" | \"rewind_backward_square_15\" | \"rewind_backward_square_30\" | \"rewind_backward_square_5\" | \"rewind_forward_10\" | \"rewind_forward_15\" | \"rewind_forward_30\" | \"rewind_forward_5\" | \"rewind_forward_square_10\" | \"rewind_forward_square_15\" | \"rewind_forward_square_30\" | \"rewind_forward_square_5\" | \"right\" | \"right_small\" | \"rotate_to_horizontal\" | \"rotate_to_vertical\" | \"router_modem\" | \"rss\" | \"rss_2\" | \"safe_alert\" | \"safe_box\" | \"safe_flash\" | \"safe_lock\" | \"safe_shield\" | \"safe_shield_2\" | \"safety_certificate\" | \"sale\" | \"sandglass\" | \"sandglass_2\" | \"save\" | \"save_2\" | \"scan\" | \"scan_2\" | \"schedule\" | \"scrollable_list\" | \"seal\" | \"search\" | \"search_2\" | \"search_2_ai\" | \"search_2_none\" | \"search_3\" | \"search_3_ai\" | \"search_ai\" | \"search_none\" | \"selector_horizontal\" | \"selector_vertical\" | \"semicircle_dash\" | \"send\" | \"send_plane\" | \"server\" | \"server_2\" | \"service\" | \"settings_1\" | \"settings_2\" | \"settings_3\" | \"settings_4\" | \"settings_5\" | \"settings_6\" | \"settings_7\" | \"share_2\" | \"share_3\" | \"share_forward\" | \"shield\" | \"shopping_bag_1\" | \"shopping_bag_2\" | \"shopping_bag_3\" | \"shopping_cart_1\" | \"shopping_cart_2\" | \"shower\" | \"shuffle\" | \"shuffle_2\" | \"signal\" | \"skip_forward\" | \"skip_previous\" | \"sleep\" | \"sofa\" | \"solar_panel\" | \"sound_line\" | \"speaker\" | \"square_arrow_down\" | \"square_arrow_left\" | \"square_arrow_right\" | \"square_arrow_up\" | \"stock\" | \"stop\" | \"stop_circle\" | \"stopwatch\" | \"stopwatch_2\" | \"stopwatch_2_off\" | \"storage\" | \"suitcase\" | \"suitcase_2\" | \"switch\" | \"t_shirt\" | \"tag\" | \"tag_2\" | \"tag_chevron\" | \"target\" | \"task\" | \"task_2\" | \"telescope\" | \"telescope_2\" | \"three_circles\" | \"three_quarters_circle_dash\" | \"thumb_down\" | \"thumb_down_2\" | \"thumb_up\" | \"thumb_up_2\" | \"ticket\" | \"time\" | \"time_duration\" | \"timeline\" | \"to_do\" | \"toggle_left\" | \"toggle_left_2\" | \"toggle_right\" | \"toggle_right_2\" | \"tool\" | \"tower_crane\" | \"transfer\" | \"transfer_2\" | \"transfer_3\" | \"transfer_4\" | \"transfer_horizontal\" | \"transfer_vertical\" | \"transformation\" | \"trending_down\" | \"trending_up\" | \"trophy\" | \"tv_1\" | \"tv_2\" | \"unarchive\" | \"unlink\" | \"unlink_2\" | \"unlock\" | \"up\" | \"up_small\" | \"upload\" | \"upload_2\" | \"upload_3\" | \"usb\" | \"usb_flash_disk\" | \"user_forbid\" | \"user_heart\" | \"user_hide\" | \"user_info\" | \"user_lock\" | \"user_pin\" | \"user_question\" | \"user_remove\" | \"user_remove_2\" | \"user_search\" | \"user_security\" | \"user_setting\" | \"user_star\" | \"user_visible\" | \"user_warning\" | \"user_x\" | \"version\" | \"video\" | \"video_ai\" | \"video_camera\" | \"video_camera_2\" | \"vip_1\" | \"vip_2\" | \"vip_3\" | \"vip_4\" | \"vison_pro\" | \"voice\" | \"voice_2\" | \"volume\" | \"volume_mute\" | \"volume_off\" | \"wallet\" | \"wallet_2\" | \"wallet_3\" | \"wallet_4\" | \"wallet_5\" | \"warning\" | \"wash_machine\" | \"watch\" | \"watch_2\" | \"wifi\" | \"wifi_off\" | \"xls\" | \"yuanbao\" | \"zoom_in\" | \"zoom_out\"",
+              "value": [
+                {
+                  "value": "\"ad_circle\""
+                },
+                {
+                  "value": "\"ad_circle_off\""
+                },
+                {
+                  "value": "\"ad_rectangle\""
+                },
+                {
+                  "value": "\"ad_rectangle_off\""
+                },
+                {
+                  "value": "\"add\""
+                },
+                {
+                  "value": "\"add_circle\""
+                },
+                {
+                  "value": "\"add_circle_dash\""
+                },
+                {
+                  "value": "\"add_square\""
+                },
+                {
+                  "value": "\"ai\""
+                },
+                {
+                  "value": "\"air_condition\""
+                },
+                {
+                  "value": "\"air_condition_open\""
+                },
+                {
+                  "value": "\"airplay\""
+                },
+                {
+                  "value": "\"airpods\""
+                },
+                {
+                  "value": "\"airpods_2\""
+                },
+                {
+                  "value": "\"alarm_1\""
+                },
+                {
+                  "value": "\"alarm_2\""
+                },
+                {
+                  "value": "\"album\""
+                },
+                {
+                  "value": "\"album_2\""
+                },
+                {
+                  "value": "\"alert\""
+                },
+                {
+                  "value": "\"alert_diamond\""
+                },
+                {
+                  "value": "\"alert_octagon\""
+                },
+                {
+                  "value": "\"align_arrow_down\""
+                },
+                {
+                  "value": "\"align_arrow_left\""
+                },
+                {
+                  "value": "\"align_arrow_right\""
+                },
+                {
+                  "value": "\"align_arrow_up\""
+                },
+                {
+                  "value": "\"anniversary\""
+                },
+                {
+                  "value": "\"announcement\""
+                },
+                {
+                  "value": "\"archive\""
+                },
+                {
+                  "value": "\"arrow_down\""
+                },
+                {
+                  "value": "\"arrow_down_circle\""
+                },
+                {
+                  "value": "\"arrow_left\""
+                },
+                {
+                  "value": "\"arrow_left_circle\""
+                },
+                {
+                  "value": "\"arrow_left_down\""
+                },
+                {
+                  "value": "\"arrow_left_down_circle\""
+                },
+                {
+                  "value": "\"arrow_left_up\""
+                },
+                {
+                  "value": "\"arrow_left_up_circle\""
+                },
+                {
+                  "value": "\"arrow_right\""
+                },
+                {
+                  "value": "\"arrow_right_circle\""
+                },
+                {
+                  "value": "\"arrow_right_down\""
+                },
+                {
+                  "value": "\"arrow_right_down_circle\""
+                },
+                {
+                  "value": "\"arrow_right_up\""
+                },
+                {
+                  "value": "\"arrow_right_up_circle\""
+                },
+                {
+                  "value": "\"arrow_to_down\""
+                },
+                {
+                  "value": "\"arrow_to_left\""
+                },
+                {
+                  "value": "\"arrow_to_right\""
+                },
+                {
+                  "value": "\"arrow_to_up\""
+                },
+                {
+                  "value": "\"arrow_up\""
+                },
+                {
+                  "value": "\"arrow_up_circle\""
+                },
+                {
+                  "value": "\"arrows_down\""
+                },
+                {
+                  "value": "\"arrows_left\""
+                },
+                {
+                  "value": "\"arrows_right\""
+                },
+                {
+                  "value": "\"arrows_up\""
+                },
+                {
+                  "value": "\"aspect_ratio\""
+                },
+                {
+                  "value": "\"attachment\""
+                },
+                {
+                  "value": "\"attachment_2\""
+                },
+                {
+                  "value": "\"attachment_3\""
+                },
+                {
+                  "value": "\"auction\""
+                },
+                {
+                  "value": "\"audio_tape\""
+                },
+                {
+                  "value": "\"award\""
+                },
+                {
+                  "value": "\"back\""
+                },
+                {
+                  "value": "\"back_2\""
+                },
+                {
+                  "value": "\"bank_card\""
+                },
+                {
+                  "value": "\"barcode\""
+                },
+                {
+                  "value": "\"barcode_scan\""
+                },
+                {
+                  "value": "\"base_station\""
+                },
+                {
+                  "value": "\"base_station_2\""
+                },
+                {
+                  "value": "\"basket\""
+                },
+                {
+                  "value": "\"basket_2\""
+                },
+                {
+                  "value": "\"battery\""
+                },
+                {
+                  "value": "\"battery_1\""
+                },
+                {
+                  "value": "\"battery_2\""
+                },
+                {
+                  "value": "\"battery_3\""
+                },
+                {
+                  "value": "\"battery_4\""
+                },
+                {
+                  "value": "\"battery_automotive\""
+                },
+                {
+                  "value": "\"battery_charging\""
+                },
+                {
+                  "value": "\"battery_low\""
+                },
+                {
+                  "value": "\"battery_v2\""
+                },
+                {
+                  "value": "\"bell_ringing\""
+                },
+                {
+                  "value": "\"bill\""
+                },
+                {
+                  "value": "\"bill_2\""
+                },
+                {
+                  "value": "\"bluetooth\""
+                },
+                {
+                  "value": "\"bluetooth_off\""
+                },
+                {
+                  "value": "\"box\""
+                },
+                {
+                  "value": "\"box_2\""
+                },
+                {
+                  "value": "\"box_3\""
+                },
+                {
+                  "value": "\"box_4\""
+                },
+                {
+                  "value": "\"briefcase\""
+                },
+                {
+                  "value": "\"briefcase_2\""
+                },
+                {
+                  "value": "\"broom\""
+                },
+                {
+                  "value": "\"brush\""
+                },
+                {
+                  "value": "\"brush_3\""
+                },
+                {
+                  "value": "\"brush_3_ai\""
+                },
+                {
+                  "value": "\"bubble\""
+                },
+                {
+                  "value": "\"bulb\""
+                },
+                {
+                  "value": "\"bulb_2\""
+                },
+                {
+                  "value": "\"bulb_2_ai\""
+                },
+                {
+                  "value": "\"bulb_ai\""
+                },
+                {
+                  "value": "\"button\""
+                },
+                {
+                  "value": "\"calendar\""
+                },
+                {
+                  "value": "\"calendar_2\""
+                },
+                {
+                  "value": "\"calendar_3\""
+                },
+                {
+                  "value": "\"calendar_add\""
+                },
+                {
+                  "value": "\"calendar_day\""
+                },
+                {
+                  "value": "\"calendar_month\""
+                },
+                {
+                  "value": "\"calendar_time_add\""
+                },
+                {
+                  "value": "\"calendar_week\""
+                },
+                {
+                  "value": "\"calendar_x\""
+                },
+                {
+                  "value": "\"camcorder\""
+                },
+                {
+                  "value": "\"camcorder_2\""
+                },
+                {
+                  "value": "\"camcorder_3\""
+                },
+                {
+                  "value": "\"camcorder_ai\""
+                },
+                {
+                  "value": "\"camcorder_off\""
+                },
+                {
+                  "value": "\"camera\""
+                },
+                {
+                  "value": "\"camera_2\""
+                },
+                {
+                  "value": "\"camera_2_ai\""
+                },
+                {
+                  "value": "\"camera_2_off\""
+                },
+                {
+                  "value": "\"camera_rotate\""
+                },
+                {
+                  "value": "\"candle\""
+                },
+                {
+                  "value": "\"candles\""
+                },
+                {
+                  "value": "\"card_pay\""
+                },
+                {
+                  "value": "\"card_refund\""
+                },
+                {
+                  "value": "\"cardboard_vr\""
+                },
+                {
+                  "value": "\"cash\""
+                },
+                {
+                  "value": "\"cash_2\""
+                },
+                {
+                  "value": "\"ceiling_lamp\""
+                },
+                {
+                  "value": "\"celebrate\""
+                },
+                {
+                  "value": "\"cellphone\""
+                },
+                {
+                  "value": "\"cellphone_2\""
+                },
+                {
+                  "value": "\"cellphone_2_ai\""
+                },
+                {
+                  "value": "\"cellphone_2_horizontal\""
+                },
+                {
+                  "value": "\"cellphone_vibration\""
+                },
+                {
+                  "value": "\"certificate\""
+                },
+                {
+                  "value": "\"chart_bar\""
+                },
+                {
+                  "value": "\"chart_bar_2\""
+                },
+                {
+                  "value": "\"chart_decrease\""
+                },
+                {
+                  "value": "\"chart_horizontal\""
+                },
+                {
+                  "value": "\"chart_horizontal_2\""
+                },
+                {
+                  "value": "\"chart_line\""
+                },
+                {
+                  "value": "\"chart_pie\""
+                },
+                {
+                  "value": "\"chart_pie_2\""
+                },
+                {
+                  "value": "\"chart_pie_3\""
+                },
+                {
+                  "value": "\"chart_vertical\""
+                },
+                {
+                  "value": "\"chart_vertical_2\""
+                },
+                {
+                  "value": "\"chat_1\""
+                },
+                {
+                  "value": "\"chat_1_ai\""
+                },
+                {
+                  "value": "\"chat_2\""
+                },
+                {
+                  "value": "\"chat_2_ai\""
+                },
+                {
+                  "value": "\"chat_3\""
+                },
+                {
+                  "value": "\"chat_3_ai\""
+                },
+                {
+                  "value": "\"chat_4\""
+                },
+                {
+                  "value": "\"chat_4_ai\""
+                },
+                {
+                  "value": "\"check\""
+                },
+                {
+                  "value": "\"check_2\""
+                },
+                {
+                  "value": "\"check_circle\""
+                },
+                {
+                  "value": "\"check_circle_dash\""
+                },
+                {
+                  "value": "\"checkbox\""
+                },
+                {
+                  "value": "\"checks\""
+                },
+                {
+                  "value": "\"chines_knot\""
+                },
+                {
+                  "value": "\"chip\""
+                },
+                {
+                  "value": "\"choice\""
+                },
+                {
+                  "value": "\"christmas_ball\""
+                },
+                {
+                  "value": "\"circle_dash\""
+                },
+                {
+                  "value": "\"clapperboard\""
+                },
+                {
+                  "value": "\"classify\""
+                },
+                {
+                  "value": "\"classify_2\""
+                },
+                {
+                  "value": "\"classify_2_ai\""
+                },
+                {
+                  "value": "\"classify_3\""
+                },
+                {
+                  "value": "\"classify_3_ai\""
+                },
+                {
+                  "value": "\"classify_add\""
+                },
+                {
+                  "value": "\"classify_add_2\""
+                },
+                {
+                  "value": "\"classify_ai\""
+                },
+                {
+                  "value": "\"clipboard\""
+                },
+                {
+                  "value": "\"close\""
+                },
+                {
+                  "value": "\"close_circle\""
+                },
+                {
+                  "value": "\"close_circle_dash\""
+                },
+                {
+                  "value": "\"close_medium\""
+                },
+                {
+                  "value": "\"close_small\""
+                },
+                {
+                  "value": "\"close_square\""
+                },
+                {
+                  "value": "\"coin\""
+                },
+                {
+                  "value": "\"coin_2\""
+                },
+                {
+                  "value": "\"coin_3\""
+                },
+                {
+                  "value": "\"comment\""
+                },
+                {
+                  "value": "\"comment_2\""
+                },
+                {
+                  "value": "\"computer\""
+                },
+                {
+                  "value": "\"computer_camera\""
+                },
+                {
+                  "value": "\"computer_camera_off\""
+                },
+                {
+                  "value": "\"copper_coin\""
+                },
+                {
+                  "value": "\"copy\""
+                },
+                {
+                  "value": "\"copy_2\""
+                },
+                {
+                  "value": "\"copy_3\""
+                },
+                {
+                  "value": "\"copyright\""
+                },
+                {
+                  "value": "\"corner_down_left\""
+                },
+                {
+                  "value": "\"corner_down_right\""
+                },
+                {
+                  "value": "\"corner_up_left\""
+                },
+                {
+                  "value": "\"corner_up_right\""
+                },
+                {
+                  "value": "\"counter_2\""
+                },
+                {
+                  "value": "\"coupon\""
+                },
+                {
+                  "value": "\"cross\""
+                },
+                {
+                  "value": "\"crutch\""
+                },
+                {
+                  "value": "\"cube\""
+                },
+                {
+                  "value": "\"cube_3d\""
+                },
+                {
+                  "value": "\"currency_baht\""
+                },
+                {
+                  "value": "\"currency_baht_2\""
+                },
+                {
+                  "value": "\"currency_cny\""
+                },
+                {
+                  "value": "\"currency_cny_2\""
+                },
+                {
+                  "value": "\"currency_dollar\""
+                },
+                {
+                  "value": "\"currency_dollar_2\""
+                },
+                {
+                  "value": "\"currency_euro\""
+                },
+                {
+                  "value": "\"currency_euro_2\""
+                },
+                {
+                  "value": "\"currency_lira\""
+                },
+                {
+                  "value": "\"currency_lira_2\""
+                },
+                {
+                  "value": "\"currency_nigeria\""
+                },
+                {
+                  "value": "\"currency_nigeria_2\""
+                },
+                {
+                  "value": "\"currency_pound\""
+                },
+                {
+                  "value": "\"currency_pound_2\""
+                },
+                {
+                  "value": "\"currency_rubel\""
+                },
+                {
+                  "value": "\"currency_rubel_2\""
+                },
+                {
+                  "value": "\"currency_rupee\""
+                },
+                {
+                  "value": "\"currency_rupee_2\""
+                },
+                {
+                  "value": "\"currency_shekel\""
+                },
+                {
+                  "value": "\"currency_shekel_2\""
+                },
+                {
+                  "value": "\"currency_won\""
+                },
+                {
+                  "value": "\"currency_won_2\""
+                },
+                {
+                  "value": "\"danmaku\""
+                },
+                {
+                  "value": "\"danmaku_off\""
+                },
+                {
+                  "value": "\"danmaku_on\""
+                },
+                {
+                  "value": "\"dashboard\""
+                },
+                {
+                  "value": "\"dashboard_2\""
+                },
+                {
+                  "value": "\"dashboard_3\""
+                },
+                {
+                  "value": "\"dashboard_4\""
+                },
+                {
+                  "value": "\"delete\""
+                },
+                {
+                  "value": "\"delete_2\""
+                },
+                {
+                  "value": "\"delete_3\""
+                },
+                {
+                  "value": "\"delete_back\""
+                },
+                {
+                  "value": "\"desk_lamp\""
+                },
+                {
+                  "value": "\"desk_lamp_2\""
+                },
+                {
+                  "value": "\"device\""
+                },
+                {
+                  "value": "\"diamond_2\""
+                },
+                {
+                  "value": "\"direction_arrow\""
+                },
+                {
+                  "value": "\"direction_dot\""
+                },
+                {
+                  "value": "\"disc\""
+                },
+                {
+                  "value": "\"display\""
+                },
+                {
+                  "value": "\"doc\""
+                },
+                {
+                  "value": "\"document\""
+                },
+                {
+                  "value": "\"document_2\""
+                },
+                {
+                  "value": "\"document_3\""
+                },
+                {
+                  "value": "\"documents\""
+                },
+                {
+                  "value": "\"door\""
+                },
+                {
+                  "value": "\"dot_circle\""
+                },
+                {
+                  "value": "\"dot_grid\""
+                },
+                {
+                  "value": "\"dots\""
+                },
+                {
+                  "value": "\"dots_vertical\""
+                },
+                {
+                  "value": "\"down\""
+                },
+                {
+                  "value": "\"down_small\""
+                },
+                {
+                  "value": "\"download\""
+                },
+                {
+                  "value": "\"download_2\""
+                },
+                {
+                  "value": "\"download_3\""
+                },
+                {
+                  "value": "\"drone\""
+                },
+                {
+                  "value": "\"dropdown\""
+                },
+                {
+                  "value": "\"empty_box\""
+                },
+                {
+                  "value": "\"enter_door\""
+                },
+                {
+                  "value": "\"entrance\""
+                },
+                {
+                  "value": "\"escalator_down\""
+                },
+                {
+                  "value": "\"escalator_up\""
+                },
+                {
+                  "value": "\"exchange_baht\""
+                },
+                {
+                  "value": "\"exchange_cny\""
+                },
+                {
+                  "value": "\"exchange_dollar\""
+                },
+                {
+                  "value": "\"exchange_euro\""
+                },
+                {
+                  "value": "\"exit\""
+                },
+                {
+                  "value": "\"exit_door\""
+                },
+                {
+                  "value": "\"expand_player\""
+                },
+                {
+                  "value": "\"external_link\""
+                },
+                {
+                  "value": "\"eye\""
+                },
+                {
+                  "value": "\"eye_close\""
+                },
+                {
+                  "value": "\"faceid\""
+                },
+                {
+                  "value": "\"fast_forward\""
+                },
+                {
+                  "value": "\"fast_rewind\""
+                },
+                {
+                  "value": "\"fault\""
+                },
+                {
+                  "value": "\"fax\""
+                },
+                {
+                  "value": "\"file\""
+                },
+                {
+                  "value": "\"file_ai\""
+                },
+                {
+                  "value": "\"file_certificate\""
+                },
+                {
+                  "value": "\"file_check\""
+                },
+                {
+                  "value": "\"file_code\""
+                },
+                {
+                  "value": "\"file_download\""
+                },
+                {
+                  "value": "\"file_export\""
+                },
+                {
+                  "value": "\"file_forbid\""
+                },
+                {
+                  "value": "\"file_import\""
+                },
+                {
+                  "value": "\"file_info\""
+                },
+                {
+                  "value": "\"file_locked\""
+                },
+                {
+                  "value": "\"file_more\""
+                },
+                {
+                  "value": "\"file_music\""
+                },
+                {
+                  "value": "\"file_new\""
+                },
+                {
+                  "value": "\"file_search\""
+                },
+                {
+                  "value": "\"file_security\""
+                },
+                {
+                  "value": "\"file_star\""
+                },
+                {
+                  "value": "\"file_unknown\""
+                },
+                {
+                  "value": "\"file_upload\""
+                },
+                {
+                  "value": "\"file_warning\""
+                },
+                {
+                  "value": "\"file_zip\""
+                },
+                {
+                  "value": "\"film\""
+                },
+                {
+                  "value": "\"filter\""
+                },
+                {
+                  "value": "\"filter_2\""
+                },
+                {
+                  "value": "\"filter_3\""
+                },
+                {
+                  "value": "\"finger_love\""
+                },
+                {
+                  "value": "\"finger_press\""
+                },
+                {
+                  "value": "\"finger_rock\""
+                },
+                {
+                  "value": "\"finger_swipe\""
+                },
+                {
+                  "value": "\"finger_tap\""
+                },
+                {
+                  "value": "\"finger_victory\""
+                },
+                {
+                  "value": "\"fingerprint\""
+                },
+                {
+                  "value": "\"fingerprint_2\""
+                },
+                {
+                  "value": "\"fire\""
+                },
+                {
+                  "value": "\"flag_1\""
+                },
+                {
+                  "value": "\"flag_2\""
+                },
+                {
+                  "value": "\"flag_3\""
+                },
+                {
+                  "value": "\"flag_4\""
+                },
+                {
+                  "value": "\"flame\""
+                },
+                {
+                  "value": "\"flash\""
+                },
+                {
+                  "value": "\"flash_circle\""
+                },
+                {
+                  "value": "\"flashlight\""
+                },
+                {
+                  "value": "\"folder\""
+                },
+                {
+                  "value": "\"folder_2\""
+                },
+                {
+                  "value": "\"folder_3\""
+                },
+                {
+                  "value": "\"folder_check\""
+                },
+                {
+                  "value": "\"folder_delete\""
+                },
+                {
+                  "value": "\"folder_download\""
+                },
+                {
+                  "value": "\"folder_forbid\""
+                },
+                {
+                  "value": "\"folder_info\""
+                },
+                {
+                  "value": "\"folder_locked\""
+                },
+                {
+                  "value": "\"folder_locked_2\""
+                },
+                {
+                  "value": "\"folder_minus\""
+                },
+                {
+                  "value": "\"folder_more\""
+                },
+                {
+                  "value": "\"folder_open\""
+                },
+                {
+                  "value": "\"folder_open_2\""
+                },
+                {
+                  "value": "\"folder_security\""
+                },
+                {
+                  "value": "\"folder_star\""
+                },
+                {
+                  "value": "\"folder_upload\""
+                },
+                {
+                  "value": "\"folder_warning\""
+                },
+                {
+                  "value": "\"folder_zip\""
+                },
+                {
+                  "value": "\"folders\""
+                },
+                {
+                  "value": "\"forbid_circle\""
+                },
+                {
+                  "value": "\"forward\""
+                },
+                {
+                  "value": "\"forward_2\""
+                },
+                {
+                  "value": "\"fridge\""
+                },
+                {
+                  "value": "\"fullscreen\""
+                },
+                {
+                  "value": "\"fullscreen_2\""
+                },
+                {
+                  "value": "\"fullscreen_exit\""
+                },
+                {
+                  "value": "\"fullscreen_exit_2\""
+                },
+                {
+                  "value": "\"game_1\""
+                },
+                {
+                  "value": "\"game_2\""
+                },
+                {
+                  "value": "\"gesture_unlock\""
+                },
+                {
+                  "value": "\"ghost\""
+                },
+                {
+                  "value": "\"gift\""
+                },
+                {
+                  "value": "\"gift_2\""
+                },
+                {
+                  "value": "\"gift_card\""
+                },
+                {
+                  "value": "\"glove\""
+                },
+                {
+                  "value": "\"gradienter\""
+                },
+                {
+                  "value": "\"grid\""
+                },
+                {
+                  "value": "\"grid_2\""
+                },
+                {
+                  "value": "\"guitar\""
+                },
+                {
+                  "value": "\"hand\""
+                },
+                {
+                  "value": "\"hand_finger\""
+                },
+                {
+                  "value": "\"hand_finger_2\""
+                },
+                {
+                  "value": "\"hand_grab\""
+                },
+                {
+                  "value": "\"hand_two_fingers\""
+                },
+                {
+                  "value": "\"hands_clapping\""
+                },
+                {
+                  "value": "\"headphone\""
+                },
+                {
+                  "value": "\"headphone_2\""
+                },
+                {
+                  "value": "\"heartbeat\""
+                },
+                {
+                  "value": "\"hexagons\""
+                },
+                {
+                  "value": "\"hexagons_2\""
+                },
+                {
+                  "value": "\"high_voltage_power\""
+                },
+                {
+                  "value": "\"history\""
+                },
+                {
+                  "value": "\"history_2\""
+                },
+                {
+                  "value": "\"history_anticlockwise\""
+                },
+                {
+                  "value": "\"home_1\""
+                },
+                {
+                  "value": "\"home_2\""
+                },
+                {
+                  "value": "\"home_3\""
+                },
+                {
+                  "value": "\"home_4\""
+                },
+                {
+                  "value": "\"home_5\""
+                },
+                {
+                  "value": "\"home_6\""
+                },
+                {
+                  "value": "\"home_7\""
+                },
+                {
+                  "value": "\"home_wifi\""
+                },
+                {
+                  "value": "\"homepod\""
+                },
+                {
+                  "value": "\"homepod_mini\""
+                },
+                {
+                  "value": "\"horn\""
+                },
+                {
+                  "value": "\"horn_2\""
+                },
+                {
+                  "value": "\"imac\""
+                },
+                {
+                  "value": "\"inbox\""
+                },
+                {
+                  "value": "\"inbox_2\""
+                },
+                {
+                  "value": "\"information\""
+                },
+                {
+                  "value": "\"instrument\""
+                },
+                {
+                  "value": "\"inventory\""
+                },
+                {
+                  "value": "\"invite\""
+                },
+                {
+                  "value": "\"key_1\""
+                },
+                {
+                  "value": "\"key_2\""
+                },
+                {
+                  "value": "\"key_3\""
+                },
+                {
+                  "value": "\"key_4\""
+                },
+                {
+                  "value": "\"keyboard\""
+                },
+                {
+                  "value": "\"keyboard_2\""
+                },
+                {
+                  "value": "\"keyhole\""
+                },
+                {
+                  "value": "\"ladder\""
+                },
+                {
+                  "value": "\"lantern\""
+                },
+                {
+                  "value": "\"lantern_2\""
+                },
+                {
+                  "value": "\"laptop\""
+                },
+                {
+                  "value": "\"laptop_2\""
+                },
+                {
+                  "value": "\"large_arrow_down\""
+                },
+                {
+                  "value": "\"large_arrow_left\""
+                },
+                {
+                  "value": "\"large_arrow_right\""
+                },
+                {
+                  "value": "\"large_arrow_up\""
+                },
+                {
+                  "value": "\"laurel_wreath\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"left_small\""
+                },
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"link\""
+                },
+                {
+                  "value": "\"link_2\""
+                },
+                {
+                  "value": "\"link_3\""
+                },
+                {
+                  "value": "\"live\""
+                },
+                {
+                  "value": "\"live_photo\""
+                },
+                {
+                  "value": "\"loading\""
+                },
+                {
+                  "value": "\"loading_2\""
+                },
+                {
+                  "value": "\"loading_3\""
+                },
+                {
+                  "value": "\"loading_4\""
+                },
+                {
+                  "value": "\"location\""
+                },
+                {
+                  "value": "\"location_2\""
+                },
+                {
+                  "value": "\"location_3\""
+                },
+                {
+                  "value": "\"lock\""
+                },
+                {
+                  "value": "\"logo\""
+                },
+                {
+                  "value": "\"luggage\""
+                },
+                {
+                  "value": "\"mail\""
+                },
+                {
+                  "value": "\"mail_ai\""
+                },
+                {
+                  "value": "\"mail_open\""
+                },
+                {
+                  "value": "\"mail_send\""
+                },
+                {
+                  "value": "\"mailbox\""
+                },
+                {
+                  "value": "\"map\""
+                },
+                {
+                  "value": "\"map_pin\""
+                },
+                {
+                  "value": "\"markdown\""
+                },
+                {
+                  "value": "\"medal\""
+                },
+                {
+                  "value": "\"message_1\""
+                },
+                {
+                  "value": "\"message_1_ai\""
+                },
+                {
+                  "value": "\"message_2\""
+                },
+                {
+                  "value": "\"message_2_ai\""
+                },
+                {
+                  "value": "\"message_3\""
+                },
+                {
+                  "value": "\"message_3_ai\""
+                },
+                {
+                  "value": "\"message_4\""
+                },
+                {
+                  "value": "\"message_4_ai\""
+                },
+                {
+                  "value": "\"mic\""
+                },
+                {
+                  "value": "\"mic_2\""
+                },
+                {
+                  "value": "\"mic_ai\""
+                },
+                {
+                  "value": "\"mic_off\""
+                },
+                {
+                  "value": "\"microphone\""
+                },
+                {
+                  "value": "\"microscope\""
+                },
+                {
+                  "value": "\"midi\""
+                },
+                {
+                  "value": "\"mind_map\""
+                },
+                {
+                  "value": "\"minimize\""
+                },
+                {
+                  "value": "\"miniplayer\""
+                },
+                {
+                  "value": "\"minus_circle\""
+                },
+                {
+                  "value": "\"minus_circle_dash\""
+                },
+                {
+                  "value": "\"minus_square\""
+                },
+                {
+                  "value": "\"monitor\""
+                },
+                {
+                  "value": "\"more_1\""
+                },
+                {
+                  "value": "\"more_2\""
+                },
+                {
+                  "value": "\"more_3\""
+                },
+                {
+                  "value": "\"more_4\""
+                },
+                {
+                  "value": "\"mouse\""
+                },
+                {
+                  "value": "\"move\""
+                },
+                {
+                  "value": "\"movie\""
+                },
+                {
+                  "value": "\"multiselect\""
+                },
+                {
+                  "value": "\"music\""
+                },
+                {
+                  "value": "\"music_2\""
+                },
+                {
+                  "value": "\"music_2_ai\""
+                },
+                {
+                  "value": "\"music_3\""
+                },
+                {
+                  "value": "\"navigation\""
+                },
+                {
+                  "value": "\"new_folder\""
+                },
+                {
+                  "value": "\"newdot\""
+                },
+                {
+                  "value": "\"news\""
+                },
+                {
+                  "value": "\"news_2\""
+                },
+                {
+                  "value": "\"notification\""
+                },
+                {
+                  "value": "\"notification_newdot\""
+                },
+                {
+                  "value": "\"notification_off\""
+                },
+                {
+                  "value": "\"open_door\""
+                },
+                {
+                  "value": "\"package\""
+                },
+                {
+                  "value": "\"package_2\""
+                },
+                {
+                  "value": "\"pad\""
+                },
+                {
+                  "value": "\"palette_3\""
+                },
+                {
+                  "value": "\"panoramas\""
+                },
+                {
+                  "value": "\"paper\""
+                },
+                {
+                  "value": "\"paper_2\""
+                },
+                {
+                  "value": "\"passport\""
+                },
+                {
+                  "value": "\"paste\""
+                },
+                {
+                  "value": "\"pause\""
+                },
+                {
+                  "value": "\"pause_circle\""
+                },
+                {
+                  "value": "\"pdf\""
+                },
+                {
+                  "value": "\"phone\""
+                },
+                {
+                  "value": "\"phone_add\""
+                },
+                {
+                  "value": "\"phone_block\""
+                },
+                {
+                  "value": "\"phone_call\""
+                },
+                {
+                  "value": "\"phone_incoming\""
+                },
+                {
+                  "value": "\"phone_off\""
+                },
+                {
+                  "value": "\"phone_outgoing\""
+                },
+                {
+                  "value": "\"phone_success\""
+                },
+                {
+                  "value": "\"photo_album\""
+                },
+                {
+                  "value": "\"photo_album_2\""
+                },
+                {
+                  "value": "\"pic\""
+                },
+                {
+                  "value": "\"pic_2\""
+                },
+                {
+                  "value": "\"pic_ai\""
+                },
+                {
+                  "value": "\"pig_money\""
+                },
+                {
+                  "value": "\"pin\""
+                },
+                {
+                  "value": "\"pin_2\""
+                },
+                {
+                  "value": "\"play\""
+                },
+                {
+                  "value": "\"play_circle\""
+                },
+                {
+                  "value": "\"playlist\""
+                },
+                {
+                  "value": "\"playlist_2\""
+                },
+                {
+                  "value": "\"plugin\""
+                },
+                {
+                  "value": "\"plugin_2\""
+                },
+                {
+                  "value": "\"plus\""
+                },
+                {
+                  "value": "\"polygon\""
+                },
+                {
+                  "value": "\"power\""
+                },
+                {
+                  "value": "\"ppt\""
+                },
+                {
+                  "value": "\"presentation_1\""
+                },
+                {
+                  "value": "\"presentation_2\""
+                },
+                {
+                  "value": "\"presentation_3\""
+                },
+                {
+                  "value": "\"print\""
+                },
+                {
+                  "value": "\"process\""
+                },
+                {
+                  "value": "\"profile\""
+                },
+                {
+                  "value": "\"projector\""
+                },
+                {
+                  "value": "\"projector_screen\""
+                },
+                {
+                  "value": "\"pumpkin_lantern\""
+                },
+                {
+                  "value": "\"qrcode\""
+                },
+                {
+                  "value": "\"qrcode_2\""
+                },
+                {
+                  "value": "\"quarter_circle_dash\""
+                },
+                {
+                  "value": "\"question\""
+                },
+                {
+                  "value": "\"question_2\""
+                },
+                {
+                  "value": "\"radar\""
+                },
+                {
+                  "value": "\"radar_2\""
+                },
+                {
+                  "value": "\"radio\""
+                },
+                {
+                  "value": "\"radiobox\""
+                },
+                {
+                  "value": "\"receive_money\""
+                },
+                {
+                  "value": "\"record_mail\""
+                },
+                {
+                  "value": "\"recycle\""
+                },
+                {
+                  "value": "\"red_packet\""
+                },
+                {
+                  "value": "\"red_packet_open\""
+                },
+                {
+                  "value": "\"refresh_1\""
+                },
+                {
+                  "value": "\"refresh_2\""
+                },
+                {
+                  "value": "\"refresh_3\""
+                },
+                {
+                  "value": "\"refresh_4\""
+                },
+                {
+                  "value": "\"refresh_4_ai\""
+                },
+                {
+                  "value": "\"refresh_anticlockwise_1\""
+                },
+                {
+                  "value": "\"refund_cny\""
+                },
+                {
+                  "value": "\"refund_dollar\""
+                },
+                {
+                  "value": "\"registered\""
+                },
+                {
+                  "value": "\"remote\""
+                },
+                {
+                  "value": "\"remote_control\""
+                },
+                {
+                  "value": "\"repeat\""
+                },
+                {
+                  "value": "\"repeat_one\""
+                },
+                {
+                  "value": "\"report\""
+                },
+                {
+                  "value": "\"report_forms\""
+                },
+                {
+                  "value": "\"restore\""
+                },
+                {
+                  "value": "\"rewind_backward_10\""
+                },
+                {
+                  "value": "\"rewind_backward_15\""
+                },
+                {
+                  "value": "\"rewind_backward_30\""
+                },
+                {
+                  "value": "\"rewind_backward_5\""
+                },
+                {
+                  "value": "\"rewind_backward_square_10\""
+                },
+                {
+                  "value": "\"rewind_backward_square_15\""
+                },
+                {
+                  "value": "\"rewind_backward_square_30\""
+                },
+                {
+                  "value": "\"rewind_backward_square_5\""
+                },
+                {
+                  "value": "\"rewind_forward_10\""
+                },
+                {
+                  "value": "\"rewind_forward_15\""
+                },
+                {
+                  "value": "\"rewind_forward_30\""
+                },
+                {
+                  "value": "\"rewind_forward_5\""
+                },
+                {
+                  "value": "\"rewind_forward_square_10\""
+                },
+                {
+                  "value": "\"rewind_forward_square_15\""
+                },
+                {
+                  "value": "\"rewind_forward_square_30\""
+                },
+                {
+                  "value": "\"rewind_forward_square_5\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"right_small\""
+                },
+                {
+                  "value": "\"rotate_to_horizontal\""
+                },
+                {
+                  "value": "\"rotate_to_vertical\""
+                },
+                {
+                  "value": "\"router_modem\""
+                },
+                {
+                  "value": "\"rss\""
+                },
+                {
+                  "value": "\"rss_2\""
+                },
+                {
+                  "value": "\"safe_alert\""
+                },
+                {
+                  "value": "\"safe_box\""
+                },
+                {
+                  "value": "\"safe_flash\""
+                },
+                {
+                  "value": "\"safe_lock\""
+                },
+                {
+                  "value": "\"safe_shield\""
+                },
+                {
+                  "value": "\"safe_shield_2\""
+                },
+                {
+                  "value": "\"safety_certificate\""
+                },
+                {
+                  "value": "\"sale\""
+                },
+                {
+                  "value": "\"sandglass\""
+                },
+                {
+                  "value": "\"sandglass_2\""
+                },
+                {
+                  "value": "\"save\""
+                },
+                {
+                  "value": "\"save_2\""
+                },
+                {
+                  "value": "\"scan\""
+                },
+                {
+                  "value": "\"scan_2\""
+                },
+                {
+                  "value": "\"schedule\""
+                },
+                {
+                  "value": "\"scrollable_list\""
+                },
+                {
+                  "value": "\"seal\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"search_2\""
+                },
+                {
+                  "value": "\"search_2_ai\""
+                },
+                {
+                  "value": "\"search_2_none\""
+                },
+                {
+                  "value": "\"search_3\""
+                },
+                {
+                  "value": "\"search_3_ai\""
+                },
+                {
+                  "value": "\"search_ai\""
+                },
+                {
+                  "value": "\"search_none\""
+                },
+                {
+                  "value": "\"selector_horizontal\""
+                },
+                {
+                  "value": "\"selector_vertical\""
+                },
+                {
+                  "value": "\"semicircle_dash\""
+                },
+                {
+                  "value": "\"send\""
+                },
+                {
+                  "value": "\"send_plane\""
+                },
+                {
+                  "value": "\"server\""
+                },
+                {
+                  "value": "\"server_2\""
+                },
+                {
+                  "value": "\"service\""
+                },
+                {
+                  "value": "\"settings_1\""
+                },
+                {
+                  "value": "\"settings_2\""
+                },
+                {
+                  "value": "\"settings_3\""
+                },
+                {
+                  "value": "\"settings_4\""
+                },
+                {
+                  "value": "\"settings_5\""
+                },
+                {
+                  "value": "\"settings_6\""
+                },
+                {
+                  "value": "\"settings_7\""
+                },
+                {
+                  "value": "\"share_2\""
+                },
+                {
+                  "value": "\"share_3\""
+                },
+                {
+                  "value": "\"share_forward\""
+                },
+                {
+                  "value": "\"shield\""
+                },
+                {
+                  "value": "\"shopping_bag_1\""
+                },
+                {
+                  "value": "\"shopping_bag_2\""
+                },
+                {
+                  "value": "\"shopping_bag_3\""
+                },
+                {
+                  "value": "\"shopping_cart_1\""
+                },
+                {
+                  "value": "\"shopping_cart_2\""
+                },
+                {
+                  "value": "\"shower\""
+                },
+                {
+                  "value": "\"shuffle\""
+                },
+                {
+                  "value": "\"shuffle_2\""
+                },
+                {
+                  "value": "\"signal\""
+                },
+                {
+                  "value": "\"skip_forward\""
+                },
+                {
+                  "value": "\"skip_previous\""
+                },
+                {
+                  "value": "\"sleep\""
+                },
+                {
+                  "value": "\"sofa\""
+                },
+                {
+                  "value": "\"solar_panel\""
+                },
+                {
+                  "value": "\"sound_line\""
+                },
+                {
+                  "value": "\"speaker\""
+                },
+                {
+                  "value": "\"square_arrow_down\""
+                },
+                {
+                  "value": "\"square_arrow_left\""
+                },
+                {
+                  "value": "\"square_arrow_right\""
+                },
+                {
+                  "value": "\"square_arrow_up\""
+                },
+                {
+                  "value": "\"stock\""
+                },
+                {
+                  "value": "\"stop\""
+                },
+                {
+                  "value": "\"stop_circle\""
+                },
+                {
+                  "value": "\"stopwatch\""
+                },
+                {
+                  "value": "\"stopwatch_2\""
+                },
+                {
+                  "value": "\"stopwatch_2_off\""
+                },
+                {
+                  "value": "\"storage\""
+                },
+                {
+                  "value": "\"suitcase\""
+                },
+                {
+                  "value": "\"suitcase_2\""
+                },
+                {
+                  "value": "\"switch\""
+                },
+                {
+                  "value": "\"t_shirt\""
+                },
+                {
+                  "value": "\"tag\""
+                },
+                {
+                  "value": "\"tag_2\""
+                },
+                {
+                  "value": "\"tag_chevron\""
+                },
+                {
+                  "value": "\"target\""
+                },
+                {
+                  "value": "\"task\""
+                },
+                {
+                  "value": "\"task_2\""
+                },
+                {
+                  "value": "\"telescope\""
+                },
+                {
+                  "value": "\"telescope_2\""
+                },
+                {
+                  "value": "\"three_circles\""
+                },
+                {
+                  "value": "\"three_quarters_circle_dash\""
+                },
+                {
+                  "value": "\"thumb_down\""
+                },
+                {
+                  "value": "\"thumb_down_2\""
+                },
+                {
+                  "value": "\"thumb_up\""
+                },
+                {
+                  "value": "\"thumb_up_2\""
+                },
+                {
+                  "value": "\"ticket\""
+                },
+                {
+                  "value": "\"time\""
+                },
+                {
+                  "value": "\"time_duration\""
+                },
+                {
+                  "value": "\"timeline\""
+                },
+                {
+                  "value": "\"to_do\""
+                },
+                {
+                  "value": "\"toggle_left\""
+                },
+                {
+                  "value": "\"toggle_left_2\""
+                },
+                {
+                  "value": "\"toggle_right\""
+                },
+                {
+                  "value": "\"toggle_right_2\""
+                },
+                {
+                  "value": "\"tool\""
+                },
+                {
+                  "value": "\"tower_crane\""
+                },
+                {
+                  "value": "\"transfer\""
+                },
+                {
+                  "value": "\"transfer_2\""
+                },
+                {
+                  "value": "\"transfer_3\""
+                },
+                {
+                  "value": "\"transfer_4\""
+                },
+                {
+                  "value": "\"transfer_horizontal\""
+                },
+                {
+                  "value": "\"transfer_vertical\""
+                },
+                {
+                  "value": "\"transformation\""
+                },
+                {
+                  "value": "\"trending_down\""
+                },
+                {
+                  "value": "\"trending_up\""
+                },
+                {
+                  "value": "\"trophy\""
+                },
+                {
+                  "value": "\"tv_1\""
+                },
+                {
+                  "value": "\"tv_2\""
+                },
+                {
+                  "value": "\"unarchive\""
+                },
+                {
+                  "value": "\"unlink\""
+                },
+                {
+                  "value": "\"unlink_2\""
+                },
+                {
+                  "value": "\"unlock\""
+                },
+                {
+                  "value": "\"up\""
+                },
+                {
+                  "value": "\"up_small\""
+                },
+                {
+                  "value": "\"upload\""
+                },
+                {
+                  "value": "\"upload_2\""
+                },
+                {
+                  "value": "\"upload_3\""
+                },
+                {
+                  "value": "\"usb\""
+                },
+                {
+                  "value": "\"usb_flash_disk\""
+                },
+                {
+                  "value": "\"user_forbid\""
+                },
+                {
+                  "value": "\"user_heart\""
+                },
+                {
+                  "value": "\"user_hide\""
+                },
+                {
+                  "value": "\"user_info\""
+                },
+                {
+                  "value": "\"user_lock\""
+                },
+                {
+                  "value": "\"user_pin\""
+                },
+                {
+                  "value": "\"user_question\""
+                },
+                {
+                  "value": "\"user_remove\""
+                },
+                {
+                  "value": "\"user_remove_2\""
+                },
+                {
+                  "value": "\"user_search\""
+                },
+                {
+                  "value": "\"user_security\""
+                },
+                {
+                  "value": "\"user_setting\""
+                },
+                {
+                  "value": "\"user_star\""
+                },
+                {
+                  "value": "\"user_visible\""
+                },
+                {
+                  "value": "\"user_warning\""
+                },
+                {
+                  "value": "\"user_x\""
+                },
+                {
+                  "value": "\"version\""
+                },
+                {
+                  "value": "\"video\""
+                },
+                {
+                  "value": "\"video_ai\""
+                },
+                {
+                  "value": "\"video_camera\""
+                },
+                {
+                  "value": "\"video_camera_2\""
+                },
+                {
+                  "value": "\"vip_1\""
+                },
+                {
+                  "value": "\"vip_2\""
+                },
+                {
+                  "value": "\"vip_3\""
+                },
+                {
+                  "value": "\"vip_4\""
+                },
+                {
+                  "value": "\"vison_pro\""
+                },
+                {
+                  "value": "\"voice\""
+                },
+                {
+                  "value": "\"voice_2\""
+                },
+                {
+                  "value": "\"volume\""
+                },
+                {
+                  "value": "\"volume_mute\""
+                },
+                {
+                  "value": "\"volume_off\""
+                },
+                {
+                  "value": "\"wallet\""
+                },
+                {
+                  "value": "\"wallet_2\""
+                },
+                {
+                  "value": "\"wallet_3\""
+                },
+                {
+                  "value": "\"wallet_4\""
+                },
+                {
+                  "value": "\"wallet_5\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"wash_machine\""
+                },
+                {
+                  "value": "\"watch\""
+                },
+                {
+                  "value": "\"watch_2\""
+                },
+                {
+                  "value": "\"wifi\""
+                },
+                {
+                  "value": "\"wifi_off\""
+                },
+                {
+                  "value": "\"xls\""
+                },
+                {
+                  "value": "\"yuanbao\""
+                },
+                {
+                  "value": "\"zoom_in\""
+                },
+                {
+                  "value": "\"zoom_out\""
+                }
+              ]
+            },
+            "description": "Icon name from the N45 icon set, without the `icons/` prefix (e.g. `add`, `arrow_right`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProps",
+                "fileName": "src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"fill\" | \"unfilled\"",
+              "value": [
+                {
+                  "value": "\"fill\""
+                },
+                {
+                  "value": "\"unfilled\""
+                }
+              ]
+            },
+            "description": "`fill` (solid) or `unfilled` (outline). Matches the Figma `Style` variant.",
+            "defaultValue": {
+              "value": "'fill'"
+            },
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProps",
+                "fileName": "src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | undefined"
+            },
+            "description": "A token size (`xs` 16 … `2xl` 48) or a number in px. Default `md` (24).",
+            "defaultValue": {
+              "value": "'md'"
+            },
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProps",
+                "fileName": "src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Icon color. Defaults to `colors.icon.primary`. Multi-colour icons keep their own colours.",
+            "defaultValue": {
+              "value": "\"#f5f5f7\""
+            },
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProps",
+                "fileName": "src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProps",
+                "fileName": "src/components/Icon/Icon.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProps",
+              "fileName": "src/components/Icon/Icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProps",
+                "fileName": "src/components/Icon/Icon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "Icon name from the N45 icon set, without the `icons/` prefix (e.g. `add`, `arrow_right`).",
+          "type": {
+            "required": true,
+            "raw": "\"ad_circle\" | \"ad_circle_off\" | \"ad_rectangle\" | \"ad_rectangle_off\" | \"add\" | \"add_circle\" | \"add_circle_dash\" | \"add_square\" | \"ai\" | \"air_condition\" | \"air_condition_open\" | \"airplay\" | \"airpods\" | \"airpods_2\" | \"alarm_1\" | \"alarm_2\" | \"album\" | \"album_2\" | \"alert\" | \"alert_diamond\" | \"alert_octagon\" | \"align_arrow_down\" | \"align_arrow_left\" | \"align_arrow_right\" | \"align_arrow_up\" | \"anniversary\" | \"announcement\" | \"archive\" | \"arrow_down\" | \"arrow_down_circle\" | \"arrow_left\" | \"arrow_left_circle\" | \"arrow_left_down\" | \"arrow_left_down_circle\" | \"arrow_left_up\" | \"arrow_left_up_circle\" | \"arrow_right\" | \"arrow_right_circle\" | \"arrow_right_down\" | \"arrow_right_down_circle\" | \"arrow_right_up\" | \"arrow_right_up_circle\" | \"arrow_to_down\" | \"arrow_to_left\" | \"arrow_to_right\" | \"arrow_to_up\" | \"arrow_up\" | \"arrow_up_circle\" | \"arrows_down\" | \"arrows_left\" | \"arrows_right\" | \"arrows_up\" | \"aspect_ratio\" | \"attachment\" | \"attachment_2\" | \"attachment_3\" | \"auction\" | \"audio_tape\" | \"award\" | \"back\" | \"back_2\" | \"bank_card\" | \"barcode\" | \"barcode_scan\" | \"base_station\" | \"base_station_2\" | \"basket\" | \"basket_2\" | \"battery\" | \"battery_1\" | \"battery_2\" | \"battery_3\" | \"battery_4\" | \"battery_automotive\" | \"battery_charging\" | \"battery_low\" | \"battery_v2\" | \"bell_ringing\" | \"bill\" | \"bill_2\" | \"bluetooth\" | \"bluetooth_off\" | \"box\" | \"box_2\" | \"box_3\" | \"box_4\" | \"briefcase\" | \"briefcase_2\" | \"broom\" | \"brush\" | \"brush_3\" | \"brush_3_ai\" | \"bubble\" | \"bulb\" | \"bulb_2\" | \"bulb_2_ai\" | \"bulb_ai\" | \"button\" | \"calendar\" | \"calendar_2\" | \"calendar_3\" | \"calendar_add\" | \"calendar_day\" | \"calendar_month\" | \"calendar_time_add\" | \"calendar_week\" | \"calendar_x\" | \"camcorder\" | \"camcorder_2\" | \"camcorder_3\" | \"camcorder_ai\" | \"camcorder_off\" | \"camera\" | \"camera_2\" | \"camera_2_ai\" | \"camera_2_off\" | \"camera_rotate\" | \"candle\" | \"candles\" | \"card_pay\" | \"card_refund\" | \"cardboard_vr\" | \"cash\" | \"cash_2\" | \"ceiling_lamp\" | \"celebrate\" | \"cellphone\" | \"cellphone_2\" | \"cellphone_2_ai\" | \"cellphone_2_horizontal\" | \"cellphone_vibration\" | \"certificate\" | \"chart_bar\" | \"chart_bar_2\" | \"chart_decrease\" | \"chart_horizontal\" | \"chart_horizontal_2\" | \"chart_line\" | \"chart_pie\" | \"chart_pie_2\" | \"chart_pie_3\" | \"chart_vertical\" | \"chart_vertical_2\" | \"chat_1\" | \"chat_1_ai\" | \"chat_2\" | \"chat_2_ai\" | \"chat_3\" | \"chat_3_ai\" | \"chat_4\" | \"chat_4_ai\" | \"check\" | \"check_2\" | \"check_circle\" | \"check_circle_dash\" | \"checkbox\" | \"checks\" | \"chines_knot\" | \"chip\" | \"choice\" | \"christmas_ball\" | \"circle_dash\" | \"clapperboard\" | \"classify\" | \"classify_2\" | \"classify_2_ai\" | \"classify_3\" | \"classify_3_ai\" | \"classify_add\" | \"classify_add_2\" | \"classify_ai\" | \"clipboard\" | \"close\" | \"close_circle\" | \"close_circle_dash\" | \"close_medium\" | \"close_small\" | \"close_square\" | \"coin\" | \"coin_2\" | \"coin_3\" | \"comment\" | \"comment_2\" | \"computer\" | \"computer_camera\" | \"computer_camera_off\" | \"copper_coin\" | \"copy\" | \"copy_2\" | \"copy_3\" | \"copyright\" | \"corner_down_left\" | \"corner_down_right\" | \"corner_up_left\" | \"corner_up_right\" | \"counter_2\" | \"coupon\" | \"cross\" | \"crutch\" | \"cube\" | \"cube_3d\" | \"currency_baht\" | \"currency_baht_2\" | \"currency_cny\" | \"currency_cny_2\" | \"currency_dollar\" | \"currency_dollar_2\" | \"currency_euro\" | \"currency_euro_2\" | \"currency_lira\" | \"currency_lira_2\" | \"currency_nigeria\" | \"currency_nigeria_2\" | \"currency_pound\" | \"currency_pound_2\" | \"currency_rubel\" | \"currency_rubel_2\" | \"currency_rupee\" | \"currency_rupee_2\" | \"currency_shekel\" | \"currency_shekel_2\" | \"currency_won\" | \"currency_won_2\" | \"danmaku\" | \"danmaku_off\" | \"danmaku_on\" | \"dashboard\" | \"dashboard_2\" | \"dashboard_3\" | \"dashboard_4\" | \"delete\" | \"delete_2\" | \"delete_3\" | \"delete_back\" | \"desk_lamp\" | \"desk_lamp_2\" | \"device\" | \"diamond_2\" | \"direction_arrow\" | \"direction_dot\" | \"disc\" | \"display\" | \"doc\" | \"document\" | \"document_2\" | \"document_3\" | \"documents\" | \"door\" | \"dot_circle\" | \"dot_grid\" | \"dots\" | \"dots_vertical\" | \"down\" | \"down_small\" | \"download\" | \"download_2\" | \"download_3\" | \"drone\" | \"dropdown\" | \"empty_box\" | \"enter_door\" | \"entrance\" | \"escalator_down\" | \"escalator_up\" | \"exchange_baht\" | \"exchange_cny\" | \"exchange_dollar\" | \"exchange_euro\" | \"exit\" | \"exit_door\" | \"expand_player\" | \"external_link\" | \"eye\" | \"eye_close\" | \"faceid\" | \"fast_forward\" | \"fast_rewind\" | \"fault\" | \"fax\" | \"file\" | \"file_ai\" | \"file_certificate\" | \"file_check\" | \"file_code\" | \"file_download\" | \"file_export\" | \"file_forbid\" | \"file_import\" | \"file_info\" | \"file_locked\" | \"file_more\" | \"file_music\" | \"file_new\" | \"file_search\" | \"file_security\" | \"file_star\" | \"file_unknown\" | \"file_upload\" | \"file_warning\" | \"file_zip\" | \"film\" | \"filter\" | \"filter_2\" | \"filter_3\" | \"finger_love\" | \"finger_press\" | \"finger_rock\" | \"finger_swipe\" | \"finger_tap\" | \"finger_victory\" | \"fingerprint\" | \"fingerprint_2\" | \"fire\" | \"flag_1\" | \"flag_2\" | \"flag_3\" | \"flag_4\" | \"flame\" | \"flash\" | \"flash_circle\" | \"flashlight\" | \"folder\" | \"folder_2\" | \"folder_3\" | \"folder_check\" | \"folder_delete\" | \"folder_download\" | \"folder_forbid\" | \"folder_info\" | \"folder_locked\" | \"folder_locked_2\" | \"folder_minus\" | \"folder_more\" | \"folder_open\" | \"folder_open_2\" | \"folder_security\" | \"folder_star\" | \"folder_upload\" | \"folder_warning\" | \"folder_zip\" | \"folders\" | \"forbid_circle\" | \"forward\" | \"forward_2\" | \"fridge\" | \"fullscreen\" | \"fullscreen_2\" | \"fullscreen_exit\" | \"fullscreen_exit_2\" | \"game_1\" | \"game_2\" | \"gesture_unlock\" | \"ghost\" | \"gift\" | \"gift_2\" | \"gift_card\" | \"glove\" | \"gradienter\" | \"grid\" | \"grid_2\" | \"guitar\" | \"hand\" | \"hand_finger\" | \"hand_finger_2\" | \"hand_grab\" | \"hand_two_fingers\" | \"hands_clapping\" | \"headphone\" | \"headphone_2\" | \"heartbeat\" | \"hexagons\" | \"hexagons_2\" | \"high_voltage_power\" | \"history\" | \"history_2\" | \"history_anticlockwise\" | \"home_1\" | \"home_2\" | \"home_3\" | \"home_4\" | \"home_5\" | \"home_6\" | \"home_7\" | \"home_wifi\" | \"homepod\" | \"homepod_mini\" | \"horn\" | \"horn_2\" | \"imac\" | \"inbox\" | \"inbox_2\" | \"information\" | \"instrument\" | \"inventory\" | \"invite\" | \"key_1\" | \"key_2\" | \"key_3\" | \"key_4\" | \"keyboard\" | \"keyboard_2\" | \"keyhole\" | \"ladder\" | \"lantern\" | \"lantern_2\" | \"laptop\" | \"laptop_2\" | \"large_arrow_down\" | \"large_arrow_left\" | \"large_arrow_right\" | \"large_arrow_up\" | \"laurel_wreath\" | \"left\" | \"left_small\" | \"light\" | \"link\" | \"link_2\" | \"link_3\" | \"live\" | \"live_photo\" | \"loading\" | \"loading_2\" | \"loading_3\" | \"loading_4\" | \"location\" | \"location_2\" | \"location_3\" | \"lock\" | \"logo\" | \"luggage\" | \"mail\" | \"mail_ai\" | \"mail_open\" | \"mail_send\" | \"mailbox\" | \"map\" | \"map_pin\" | \"markdown\" | \"medal\" | \"message_1\" | \"message_1_ai\" | \"message_2\" | \"message_2_ai\" | \"message_3\" | \"message_3_ai\" | \"message_4\" | \"message_4_ai\" | \"mic\" | \"mic_2\" | \"mic_ai\" | \"mic_off\" | \"microphone\" | \"microscope\" | \"midi\" | \"mind_map\" | \"minimize\" | \"miniplayer\" | \"minus_circle\" | \"minus_circle_dash\" | \"minus_square\" | \"monitor\" | \"more_1\" | \"more_2\" | \"more_3\" | \"more_4\" | \"mouse\" | \"move\" | \"movie\" | \"multiselect\" | \"music\" | \"music_2\" | \"music_2_ai\" | \"music_3\" | \"navigation\" | \"new_folder\" | \"newdot\" | \"news\" | \"news_2\" | \"notification\" | \"notification_newdot\" | \"notification_off\" | \"open_door\" | \"package\" | \"package_2\" | \"pad\" | \"palette_3\" | \"panoramas\" | \"paper\" | \"paper_2\" | \"passport\" | \"paste\" | \"pause\" | \"pause_circle\" | \"pdf\" | \"phone\" | \"phone_add\" | \"phone_block\" | \"phone_call\" | \"phone_incoming\" | \"phone_off\" | \"phone_outgoing\" | \"phone_success\" | \"photo_album\" | \"photo_album_2\" | \"pic\" | \"pic_2\" | \"pic_ai\" | \"pig_money\" | \"pin\" | \"pin_2\" | \"play\" | \"play_circle\" | \"playlist\" | \"playlist_2\" | \"plugin\" | \"plugin_2\" | \"plus\" | \"polygon\" | \"power\" | \"ppt\" | \"presentation_1\" | \"presentation_2\" | \"presentation_3\" | \"print\" | \"process\" | \"profile\" | \"projector\" | \"projector_screen\" | \"pumpkin_lantern\" | \"qrcode\" | \"qrcode_2\" | \"quarter_circle_dash\" | \"question\" | \"question_2\" | \"radar\" | \"radar_2\" | \"radio\" | \"radiobox\" | \"receive_money\" | \"record_mail\" | \"recycle\" | \"red_packet\" | \"red_packet_open\" | \"refresh_1\" | \"refresh_2\" | \"refresh_3\" | \"refresh_4\" | \"refresh_4_ai\" | \"refresh_anticlockwise_1\" | \"refund_cny\" | \"refund_dollar\" | \"registered\" | \"remote\" | \"remote_control\" | \"repeat\" | \"repeat_one\" | \"report\" | \"report_forms\" | \"restore\" | \"rewind_backward_10\" | \"rewind_backward_15\" | \"rewind_backward_30\" | \"rewind_backward_5\" | \"rewind_backward_square_10\" | \"rewind_backward_square_15\" | \"rewind_backward_square_30\" | \"rewind_backward_square_5\" | \"rewind_forward_10\" | \"rewind_forward_15\" | \"rewind_forward_30\" | \"rewind_forward_5\" | \"rewind_forward_square_10\" | \"rewind_forward_square_15\" | \"rewind_forward_square_30\" | \"rewind_forward_square_5\" | \"right\" | \"right_small\" | \"rotate_to_horizontal\" | \"rotate_to_vertical\" | \"router_modem\" | \"rss\" | \"rss_2\" | \"safe_alert\" | \"safe_box\" | \"safe_flash\" | \"safe_lock\" | \"safe_shield\" | \"safe_shield_2\" | \"safety_certificate\" | \"sale\" | \"sandglass\" | \"sandglass_2\" | \"save\" | \"save_2\" | \"scan\" | \"scan_2\" | \"schedule\" | \"scrollable_list\" | \"seal\" | \"search\" | \"search_2\" | \"search_2_ai\" | \"search_2_none\" | \"search_3\" | \"search_3_ai\" | \"search_ai\" | \"search_none\" | \"selector_horizontal\" | \"selector_vertical\" | \"semicircle_dash\" | \"send\" | \"send_plane\" | \"server\" | \"server_2\" | \"service\" | \"settings_1\" | \"settings_2\" | \"settings_3\" | \"settings_4\" | \"settings_5\" | \"settings_6\" | \"settings_7\" | \"share_2\" | \"share_3\" | \"share_forward\" | \"shield\" | \"shopping_bag_1\" | \"shopping_bag_2\" | \"shopping_bag_3\" | \"shopping_cart_1\" | \"shopping_cart_2\" | \"shower\" | \"shuffle\" | \"shuffle_2\" | \"signal\" | \"skip_forward\" | \"skip_previous\" | \"sleep\" | \"sofa\" | \"solar_panel\" | \"sound_line\" | \"speaker\" | \"square_arrow_down\" | \"square_arrow_left\" | \"square_arrow_right\" | \"square_arrow_up\" | \"stock\" | \"stop\" | \"stop_circle\" | \"stopwatch\" | \"stopwatch_2\" | \"stopwatch_2_off\" | \"storage\" | \"suitcase\" | \"suitcase_2\" | \"switch\" | \"t_shirt\" | \"tag\" | \"tag_2\" | \"tag_chevron\" | \"target\" | \"task\" | \"task_2\" | \"telescope\" | \"telescope_2\" | \"three_circles\" | \"three_quarters_circle_dash\" | \"thumb_down\" | \"thumb_down_2\" | \"thumb_up\" | \"thumb_up_2\" | \"ticket\" | \"time\" | \"time_duration\" | \"timeline\" | \"to_do\" | \"toggle_left\" | \"toggle_left_2\" | \"toggle_right\" | \"toggle_right_2\" | \"tool\" | \"tower_crane\" | \"transfer\" | \"transfer_2\" | \"transfer_3\" | \"transfer_4\" | \"transfer_horizontal\" | \"transfer_vertical\" | \"transformation\" | \"trending_down\" | \"trending_up\" | \"trophy\" | \"tv_1\" | \"tv_2\" | \"unarchive\" | \"unlink\" | \"unlink_2\" | \"unlock\" | \"up\" | \"up_small\" | \"upload\" | \"upload_2\" | \"upload_3\" | \"usb\" | \"usb_flash_disk\" | \"user_forbid\" | \"user_heart\" | \"user_hide\" | \"user_info\" | \"user_lock\" | \"user_pin\" | \"user_question\" | \"user_remove\" | \"user_remove_2\" | \"user_search\" | \"user_security\" | \"user_setting\" | \"user_star\" | \"user_visible\" | \"user_warning\" | \"user_x\" | \"version\" | \"video\" | \"video_ai\" | \"video_camera\" | \"video_camera_2\" | \"vip_1\" | \"vip_2\" | \"vip_3\" | \"vip_4\" | \"vison_pro\" | \"voice\" | \"voice_2\" | \"volume\" | \"volume_mute\" | \"volume_off\" | \"wallet\" | \"wallet_2\" | \"wallet_3\" | \"wallet_4\" | \"wallet_5\" | \"warning\" | \"wash_machine\" | \"watch\" | \"watch_2\" | \"wifi\" | \"wifi_off\" | \"xls\" | \"yuanbao\" | \"zoom_in\" | \"zoom_out\"",
+            "name": "enum",
+            "value": [
+              "ad_circle",
+              "ad_circle_off",
+              "ad_rectangle",
+              "ad_rectangle_off",
+              "add",
+              "add_circle",
+              "add_circle_dash",
+              "add_square",
+              "ai",
+              "air_condition",
+              "air_condition_open",
+              "airplay",
+              "airpods",
+              "airpods_2",
+              "alarm_1",
+              "alarm_2",
+              "album",
+              "album_2",
+              "alert",
+              "alert_diamond",
+              "alert_octagon",
+              "align_arrow_down",
+              "align_arrow_left",
+              "align_arrow_right",
+              "align_arrow_up",
+              "anniversary",
+              "announcement",
+              "archive",
+              "arrow_down",
+              "arrow_down_circle",
+              "arrow_left",
+              "arrow_left_circle",
+              "arrow_left_down",
+              "arrow_left_down_circle",
+              "arrow_left_up",
+              "arrow_left_up_circle",
+              "arrow_right",
+              "arrow_right_circle",
+              "arrow_right_down",
+              "arrow_right_down_circle",
+              "arrow_right_up",
+              "arrow_right_up_circle",
+              "arrow_to_down",
+              "arrow_to_left",
+              "arrow_to_right",
+              "arrow_to_up",
+              "arrow_up",
+              "arrow_up_circle",
+              "arrows_down",
+              "arrows_left",
+              "arrows_right",
+              "arrows_up",
+              "aspect_ratio",
+              "attachment",
+              "attachment_2",
+              "attachment_3",
+              "auction",
+              "audio_tape",
+              "award",
+              "back",
+              "back_2",
+              "bank_card",
+              "barcode",
+              "barcode_scan",
+              "base_station",
+              "base_station_2",
+              "basket",
+              "basket_2",
+              "battery",
+              "battery_1",
+              "battery_2",
+              "battery_3",
+              "battery_4",
+              "battery_automotive",
+              "battery_charging",
+              "battery_low",
+              "battery_v2",
+              "bell_ringing",
+              "bill",
+              "bill_2",
+              "bluetooth",
+              "bluetooth_off",
+              "box",
+              "box_2",
+              "box_3",
+              "box_4",
+              "briefcase",
+              "briefcase_2",
+              "broom",
+              "brush",
+              "brush_3",
+              "brush_3_ai",
+              "bubble",
+              "bulb",
+              "bulb_2",
+              "bulb_2_ai",
+              "bulb_ai",
+              "button",
+              "calendar",
+              "calendar_2",
+              "calendar_3",
+              "calendar_add",
+              "calendar_day",
+              "calendar_month",
+              "calendar_time_add",
+              "calendar_week",
+              "calendar_x",
+              "camcorder",
+              "camcorder_2",
+              "camcorder_3",
+              "camcorder_ai",
+              "camcorder_off",
+              "camera",
+              "camera_2",
+              "camera_2_ai",
+              "camera_2_off",
+              "camera_rotate",
+              "candle",
+              "candles",
+              "card_pay",
+              "card_refund",
+              "cardboard_vr",
+              "cash",
+              "cash_2",
+              "ceiling_lamp",
+              "celebrate",
+              "cellphone",
+              "cellphone_2",
+              "cellphone_2_ai",
+              "cellphone_2_horizontal",
+              "cellphone_vibration",
+              "certificate",
+              "chart_bar",
+              "chart_bar_2",
+              "chart_decrease",
+              "chart_horizontal",
+              "chart_horizontal_2",
+              "chart_line",
+              "chart_pie",
+              "chart_pie_2",
+              "chart_pie_3",
+              "chart_vertical",
+              "chart_vertical_2",
+              "chat_1",
+              "chat_1_ai",
+              "chat_2",
+              "chat_2_ai",
+              "chat_3",
+              "chat_3_ai",
+              "chat_4",
+              "chat_4_ai",
+              "check",
+              "check_2",
+              "check_circle",
+              "check_circle_dash",
+              "checkbox",
+              "checks",
+              "chines_knot",
+              "chip",
+              "choice",
+              "christmas_ball",
+              "circle_dash",
+              "clapperboard",
+              "classify",
+              "classify_2",
+              "classify_2_ai",
+              "classify_3",
+              "classify_3_ai",
+              "classify_add",
+              "classify_add_2",
+              "classify_ai",
+              "clipboard",
+              "close",
+              "close_circle",
+              "close_circle_dash",
+              "close_medium",
+              "close_small",
+              "close_square",
+              "coin",
+              "coin_2",
+              "coin_3",
+              "comment",
+              "comment_2",
+              "computer",
+              "computer_camera",
+              "computer_camera_off",
+              "copper_coin",
+              "copy",
+              "copy_2",
+              "copy_3",
+              "copyright",
+              "corner_down_left",
+              "corner_down_right",
+              "corner_up_left",
+              "corner_up_right",
+              "counter_2",
+              "coupon",
+              "cross",
+              "crutch",
+              "cube",
+              "cube_3d",
+              "currency_baht",
+              "currency_baht_2",
+              "currency_cny",
+              "currency_cny_2",
+              "currency_dollar",
+              "currency_dollar_2",
+              "currency_euro",
+              "currency_euro_2",
+              "currency_lira",
+              "currency_lira_2",
+              "currency_nigeria",
+              "currency_nigeria_2",
+              "currency_pound",
+              "currency_pound_2",
+              "currency_rubel",
+              "currency_rubel_2",
+              "currency_rupee",
+              "currency_rupee_2",
+              "currency_shekel",
+              "currency_shekel_2",
+              "currency_won",
+              "currency_won_2",
+              "danmaku",
+              "danmaku_off",
+              "danmaku_on",
+              "dashboard",
+              "dashboard_2",
+              "dashboard_3",
+              "dashboard_4",
+              "delete",
+              "delete_2",
+              "delete_3",
+              "delete_back",
+              "desk_lamp",
+              "desk_lamp_2",
+              "device",
+              "diamond_2",
+              "direction_arrow",
+              "direction_dot",
+              "disc",
+              "display",
+              "doc",
+              "document",
+              "document_2",
+              "document_3",
+              "documents",
+              "door",
+              "dot_circle",
+              "dot_grid",
+              "dots",
+              "dots_vertical",
+              "down",
+              "down_small",
+              "download",
+              "download_2",
+              "download_3",
+              "drone",
+              "dropdown",
+              "empty_box",
+              "enter_door",
+              "entrance",
+              "escalator_down",
+              "escalator_up",
+              "exchange_baht",
+              "exchange_cny",
+              "exchange_dollar",
+              "exchange_euro",
+              "exit",
+              "exit_door",
+              "expand_player",
+              "external_link",
+              "eye",
+              "eye_close",
+              "faceid",
+              "fast_forward",
+              "fast_rewind",
+              "fault",
+              "fax",
+              "file",
+              "file_ai",
+              "file_certificate",
+              "file_check",
+              "file_code",
+              "file_download",
+              "file_export",
+              "file_forbid",
+              "file_import",
+              "file_info",
+              "file_locked",
+              "file_more",
+              "file_music",
+              "file_new",
+              "file_search",
+              "file_security",
+              "file_star",
+              "file_unknown",
+              "file_upload",
+              "file_warning",
+              "file_zip",
+              "film",
+              "filter",
+              "filter_2",
+              "filter_3",
+              "finger_love",
+              "finger_press",
+              "finger_rock",
+              "finger_swipe",
+              "finger_tap",
+              "finger_victory",
+              "fingerprint",
+              "fingerprint_2",
+              "fire",
+              "flag_1",
+              "flag_2",
+              "flag_3",
+              "flag_4",
+              "flame",
+              "flash",
+              "flash_circle",
+              "flashlight",
+              "folder",
+              "folder_2",
+              "folder_3",
+              "folder_check",
+              "folder_delete",
+              "folder_download",
+              "folder_forbid",
+              "folder_info",
+              "folder_locked",
+              "folder_locked_2",
+              "folder_minus",
+              "folder_more",
+              "folder_open",
+              "folder_open_2",
+              "folder_security",
+              "folder_star",
+              "folder_upload",
+              "folder_warning",
+              "folder_zip",
+              "folders",
+              "forbid_circle",
+              "forward",
+              "forward_2",
+              "fridge",
+              "fullscreen",
+              "fullscreen_2",
+              "fullscreen_exit",
+              "fullscreen_exit_2",
+              "game_1",
+              "game_2",
+              "gesture_unlock",
+              "ghost",
+              "gift",
+              "gift_2",
+              "gift_card",
+              "glove",
+              "gradienter",
+              "grid",
+              "grid_2",
+              "guitar",
+              "hand",
+              "hand_finger",
+              "hand_finger_2",
+              "hand_grab",
+              "hand_two_fingers",
+              "hands_clapping",
+              "headphone",
+              "headphone_2",
+              "heartbeat",
+              "hexagons",
+              "hexagons_2",
+              "high_voltage_power",
+              "history",
+              "history_2",
+              "history_anticlockwise",
+              "home_1",
+              "home_2",
+              "home_3",
+              "home_4",
+              "home_5",
+              "home_6",
+              "home_7",
+              "home_wifi",
+              "homepod",
+              "homepod_mini",
+              "horn",
+              "horn_2",
+              "imac",
+              "inbox",
+              "inbox_2",
+              "information",
+              "instrument",
+              "inventory",
+              "invite",
+              "key_1",
+              "key_2",
+              "key_3",
+              "key_4",
+              "keyboard",
+              "keyboard_2",
+              "keyhole",
+              "ladder",
+              "lantern",
+              "lantern_2",
+              "laptop",
+              "laptop_2",
+              "large_arrow_down",
+              "large_arrow_left",
+              "large_arrow_right",
+              "large_arrow_up",
+              "laurel_wreath",
+              "left",
+              "left_small",
+              "light",
+              "link",
+              "link_2",
+              "link_3",
+              "live",
+              "live_photo",
+              "loading",
+              "loading_2",
+              "loading_3",
+              "loading_4",
+              "location",
+              "location_2",
+              "location_3",
+              "lock",
+              "logo",
+              "luggage",
+              "mail",
+              "mail_ai",
+              "mail_open",
+              "mail_send",
+              "mailbox",
+              "map",
+              "map_pin",
+              "markdown",
+              "medal",
+              "message_1",
+              "message_1_ai",
+              "message_2",
+              "message_2_ai",
+              "message_3",
+              "message_3_ai",
+              "message_4",
+              "message_4_ai",
+              "mic",
+              "mic_2",
+              "mic_ai",
+              "mic_off",
+              "microphone",
+              "microscope",
+              "midi",
+              "mind_map",
+              "minimize",
+              "miniplayer",
+              "minus_circle",
+              "minus_circle_dash",
+              "minus_square",
+              "monitor",
+              "more_1",
+              "more_2",
+              "more_3",
+              "more_4",
+              "mouse",
+              "move",
+              "movie",
+              "multiselect",
+              "music",
+              "music_2",
+              "music_2_ai",
+              "music_3",
+              "navigation",
+              "new_folder",
+              "newdot",
+              "news",
+              "news_2",
+              "notification",
+              "notification_newdot",
+              "notification_off",
+              "open_door",
+              "package",
+              "package_2",
+              "pad",
+              "palette_3",
+              "panoramas",
+              "paper",
+              "paper_2",
+              "passport",
+              "paste",
+              "pause",
+              "pause_circle",
+              "pdf",
+              "phone",
+              "phone_add",
+              "phone_block",
+              "phone_call",
+              "phone_incoming",
+              "phone_off",
+              "phone_outgoing",
+              "phone_success",
+              "photo_album",
+              "photo_album_2",
+              "pic",
+              "pic_2",
+              "pic_ai",
+              "pig_money",
+              "pin",
+              "pin_2",
+              "play",
+              "play_circle",
+              "playlist",
+              "playlist_2",
+              "plugin",
+              "plugin_2",
+              "plus",
+              "polygon",
+              "power",
+              "ppt",
+              "presentation_1",
+              "presentation_2",
+              "presentation_3",
+              "print",
+              "process",
+              "profile",
+              "projector",
+              "projector_screen",
+              "pumpkin_lantern",
+              "qrcode",
+              "qrcode_2",
+              "quarter_circle_dash",
+              "question",
+              "question_2",
+              "radar",
+              "radar_2",
+              "radio",
+              "radiobox",
+              "receive_money",
+              "record_mail",
+              "recycle",
+              "red_packet",
+              "red_packet_open",
+              "refresh_1",
+              "refresh_2",
+              "refresh_3",
+              "refresh_4",
+              "refresh_4_ai",
+              "refresh_anticlockwise_1",
+              "refund_cny",
+              "refund_dollar",
+              "registered",
+              "remote",
+              "remote_control",
+              "repeat",
+              "repeat_one",
+              "report",
+              "report_forms",
+              "restore",
+              "rewind_backward_10",
+              "rewind_backward_15",
+              "rewind_backward_30",
+              "rewind_backward_5",
+              "rewind_backward_square_10",
+              "rewind_backward_square_15",
+              "rewind_backward_square_30",
+              "rewind_backward_square_5",
+              "rewind_forward_10",
+              "rewind_forward_15",
+              "rewind_forward_30",
+              "rewind_forward_5",
+              "rewind_forward_square_10",
+              "rewind_forward_square_15",
+              "rewind_forward_square_30",
+              "rewind_forward_square_5",
+              "right",
+              "right_small",
+              "rotate_to_horizontal",
+              "rotate_to_vertical",
+              "router_modem",
+              "rss",
+              "rss_2",
+              "safe_alert",
+              "safe_box",
+              "safe_flash",
+              "safe_lock",
+              "safe_shield",
+              "safe_shield_2",
+              "safety_certificate",
+              "sale",
+              "sandglass",
+              "sandglass_2",
+              "save",
+              "save_2",
+              "scan",
+              "scan_2",
+              "schedule",
+              "scrollable_list",
+              "seal",
+              "search",
+              "search_2",
+              "search_2_ai",
+              "search_2_none",
+              "search_3",
+              "search_3_ai",
+              "search_ai",
+              "search_none",
+              "selector_horizontal",
+              "selector_vertical",
+              "semicircle_dash",
+              "send",
+              "send_plane",
+              "server",
+              "server_2",
+              "service",
+              "settings_1",
+              "settings_2",
+              "settings_3",
+              "settings_4",
+              "settings_5",
+              "settings_6",
+              "settings_7",
+              "share_2",
+              "share_3",
+              "share_forward",
+              "shield",
+              "shopping_bag_1",
+              "shopping_bag_2",
+              "shopping_bag_3",
+              "shopping_cart_1",
+              "shopping_cart_2",
+              "shower",
+              "shuffle",
+              "shuffle_2",
+              "signal",
+              "skip_forward",
+              "skip_previous",
+              "sleep",
+              "sofa",
+              "solar_panel",
+              "sound_line",
+              "speaker",
+              "square_arrow_down",
+              "square_arrow_left",
+              "square_arrow_right",
+              "square_arrow_up",
+              "stock",
+              "stop",
+              "stop_circle",
+              "stopwatch",
+              "stopwatch_2",
+              "stopwatch_2_off",
+              "storage",
+              "suitcase",
+              "suitcase_2",
+              "switch",
+              "t_shirt",
+              "tag",
+              "tag_2",
+              "tag_chevron",
+              "target",
+              "task",
+              "task_2",
+              "telescope",
+              "telescope_2",
+              "three_circles",
+              "three_quarters_circle_dash",
+              "thumb_down",
+              "thumb_down_2",
+              "thumb_up",
+              "thumb_up_2",
+              "ticket",
+              "time",
+              "time_duration",
+              "timeline",
+              "to_do",
+              "toggle_left",
+              "toggle_left_2",
+              "toggle_right",
+              "toggle_right_2",
+              "tool",
+              "tower_crane",
+              "transfer",
+              "transfer_2",
+              "transfer_3",
+              "transfer_4",
+              "transfer_horizontal",
+              "transfer_vertical",
+              "transformation",
+              "trending_down",
+              "trending_up",
+              "trophy",
+              "tv_1",
+              "tv_2",
+              "unarchive",
+              "unlink",
+              "unlink_2",
+              "unlock",
+              "up",
+              "up_small",
+              "upload",
+              "upload_2",
+              "upload_3",
+              "usb",
+              "usb_flash_disk",
+              "user_forbid",
+              "user_heart",
+              "user_hide",
+              "user_info",
+              "user_lock",
+              "user_pin",
+              "user_question",
+              "user_remove",
+              "user_remove_2",
+              "user_search",
+              "user_security",
+              "user_setting",
+              "user_star",
+              "user_visible",
+              "user_warning",
+              "user_x",
+              "version",
+              "video",
+              "video_ai",
+              "video_camera",
+              "video_camera_2",
+              "vip_1",
+              "vip_2",
+              "vip_3",
+              "vip_4",
+              "vison_pro",
+              "voice",
+              "voice_2",
+              "volume",
+              "volume_mute",
+              "volume_off",
+              "wallet",
+              "wallet_2",
+              "wallet_3",
+              "wallet_4",
+              "wallet_5",
+              "warning",
+              "wash_machine",
+              "watch",
+              "watch_2",
+              "wifi",
+              "wifi_off",
+              "xls",
+              "yuanbao",
+              "zoom_in",
+              "zoom_out"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ad_circle\" | \"ad_circle_off\" | \"ad_rectangle\" | \"ad_rectangle_off\" | \"add\" | \"add_circle\" | \"add_circle_dash\" | \"add_square\" | \"ai\" | \"air_condition\" | \"air_condition_open\" | \"airplay\" | \"airpods\" | \"airpods_2\" | \"alarm_1\" | \"alarm_2\" | \"album\" | \"album_2\" | \"alert\" | \"alert_diamond\" | \"alert_octagon\" | \"align_arrow_down\" | \"align_arrow_left\" | \"align_arrow_right\" | \"align_arrow_up\" | \"anniversary\" | \"announcement\" | \"archive\" | \"arrow_down\" | \"arrow_down_circle\" | \"arrow_left\" | \"arrow_left_circle\" | \"arrow_left_down\" | \"arrow_left_down_circle\" | \"arrow_left_up\" | \"arrow_left_up_circle\" | \"arrow_right\" | \"arrow_right_circle\" | \"arrow_right_down\" | \"arrow_right_down_circle\" | \"arrow_right_up\" | \"arrow_right_up_circle\" | \"arrow_to_down\" | \"arrow_to_left\" | \"arrow_to_right\" | \"arrow_to_up\" | \"arrow_up\" | \"arrow_up_circle\" | \"arrows_down\" | \"arrows_left\" | \"arrows_right\" | \"arrows_up\" | \"aspect_ratio\" | \"attachment\" | \"attachment_2\" | \"attachment_3\" | \"auction\" | \"audio_tape\" | \"award\" | \"back\" | \"back_2\" | \"bank_card\" | \"barcode\" | \"barcode_scan\" | \"base_station\" | \"base_station_2\" | \"basket\" | \"basket_2\" | \"battery\" | \"battery_1\" | \"battery_2\" | \"battery_3\" | \"battery_4\" | \"battery_automotive\" | \"battery_charging\" | \"battery_low\" | \"battery_v2\" | \"bell_ringing\" | \"bill\" | \"bill_2\" | \"bluetooth\" | \"bluetooth_off\" | \"box\" | \"box_2\" | \"box_3\" | \"box_4\" | \"briefcase\" | \"briefcase_2\" | \"broom\" | \"brush\" | \"brush_3\" | \"brush_3_ai\" | \"bubble\" | \"bulb\" | \"bulb_2\" | \"bulb_2_ai\" | \"bulb_ai\" | \"button\" | \"calendar\" | \"calendar_2\" | \"calendar_3\" | \"calendar_add\" | \"calendar_day\" | \"calendar_month\" | \"calendar_time_add\" | \"calendar_week\" | \"calendar_x\" | \"camcorder\" | \"camcorder_2\" | \"camcorder_3\" | \"camcorder_ai\" | \"camcorder_off\" | \"camera\" | \"camera_2\" | \"camera_2_ai\" | \"camera_2_off\" | \"camera_rotate\" | \"candle\" | \"candles\" | \"card_pay\" | \"card_refund\" | \"cardboard_vr\" | \"cash\" | \"cash_2\" | \"ceiling_lamp\" | \"celebrate\" | \"cellphone\" | \"cellphone_2\" | \"cellphone_2_ai\" | \"cellphone_2_horizontal\" | \"cellphone_vibration\" | \"certificate\" | \"chart_bar\" | \"chart_bar_2\" | \"chart_decrease\" | \"chart_horizontal\" | \"chart_horizontal_2\" | \"chart_line\" | \"chart_pie\" | \"chart_pie_2\" | \"chart_pie_3\" | \"chart_vertical\" | \"chart_vertical_2\" | \"chat_1\" | \"chat_1_ai\" | \"chat_2\" | \"chat_2_ai\" | \"chat_3\" | \"chat_3_ai\" | \"chat_4\" | \"chat_4_ai\" | \"check\" | \"check_2\" | \"check_circle\" | \"check_circle_dash\" | \"checkbox\" | \"checks\" | \"chines_knot\" | \"chip\" | \"choice\" | \"christmas_ball\" | \"circle_dash\" | \"clapperboard\" | \"classify\" | \"classify_2\" | \"classify_2_ai\" | \"classify_3\" | \"classify_3_ai\" | \"classify_add\" | \"classify_add_2\" | \"classify_ai\" | \"clipboard\" | \"close\" | \"close_circle\" | \"close_circle_dash\" | \"close_medium\" | \"close_small\" | \"close_square\" | \"coin\" | \"coin_2\" | \"coin_3\" | \"comment\" | \"comment_2\" | \"computer\" | \"computer_camera\" | \"computer_camera_off\" | \"copper_coin\" | \"copy\" | \"copy_2\" | \"copy_3\" | \"copyright\" | \"corner_down_left\" | \"corner_down_right\" | \"corner_up_left\" | \"corner_up_right\" | \"counter_2\" | \"coupon\" | \"cross\" | \"crutch\" | \"cube\" | \"cube_3d\" | \"currency_baht\" | \"currency_baht_2\" | \"currency_cny\" | \"currency_cny_2\" | \"currency_dollar\" | \"currency_dollar_2\" | \"currency_euro\" | \"currency_euro_2\" | \"currency_lira\" | \"currency_lira_2\" | \"currency_nigeria\" | \"currency_nigeria_2\" | \"currency_pound\" | \"currency_pound_2\" | \"currency_rubel\" | \"currency_rubel_2\" | \"currency_rupee\" | \"currency_rupee_2\" | \"currency_shekel\" | \"currency_shekel_2\" | \"currency_won\" | \"currency_won_2\" | \"danmaku\" | \"danmaku_off\" | \"danmaku_on\" | \"dashboard\" | \"dashboard_2\" | \"dashboard_3\" | \"dashboard_4\" | \"delete\" | \"delete_2\" | \"delete_3\" | \"delete_back\" | \"desk_lamp\" | \"desk_lamp_2\" | \"device\" | \"diamond_2\" | \"direction_arrow\" | \"direction_dot\" | \"disc\" | \"display\" | \"doc\" | \"document\" | \"document_2\" | \"document_3\" | \"documents\" | \"door\" | \"dot_circle\" | \"dot_grid\" | \"dots\" | \"dots_vertical\" | \"down\" | \"down_small\" | \"download\" | \"download_2\" | \"download_3\" | \"drone\" | \"dropdown\" | \"empty_box\" | \"enter_door\" | \"entrance\" | \"escalator_down\" | \"escalator_up\" | \"exchange_baht\" | \"exchange_cny\" | \"exchange_dollar\" | \"exchange_euro\" | \"exit\" | \"exit_door\" | \"expand_player\" | \"external_link\" | \"eye\" | \"eye_close\" | \"faceid\" | \"fast_forward\" | \"fast_rewind\" | \"fault\" | \"fax\" | \"file\" | \"file_ai\" | \"file_certificate\" | \"file_check\" | \"file_code\" | \"file_download\" | \"file_export\" | \"file_forbid\" | \"file_import\" | \"file_info\" | \"file_locked\" | \"file_more\" | \"file_music\" | \"file_new\" | \"file_search\" | \"file_security\" | \"file_star\" | \"file_unknown\" | \"file_upload\" | \"file_warning\" | \"file_zip\" | \"film\" | \"filter\" | \"filter_2\" | \"filter_3\" | \"finger_love\" | \"finger_press\" | \"finger_rock\" | \"finger_swipe\" | \"finger_tap\" | \"finger_victory\" | \"fingerprint\" | \"fingerprint_2\" | \"fire\" | \"flag_1\" | \"flag_2\" | \"flag_3\" | \"flag_4\" | \"flame\" | \"flash\" | \"flash_circle\" | \"flashlight\" | \"folder\" | \"folder_2\" | \"folder_3\" | \"folder_check\" | \"folder_delete\" | \"folder_download\" | \"folder_forbid\" | \"folder_info\" | \"folder_locked\" | \"folder_locked_2\" | \"folder_minus\" | \"folder_more\" | \"folder_open\" | \"folder_open_2\" | \"folder_security\" | \"folder_star\" | \"folder_upload\" | \"folder_warning\" | \"folder_zip\" | \"folders\" | \"forbid_circle\" | \"forward\" | \"forward_2\" | \"fridge\" | \"fullscreen\" | \"fullscreen_2\" | \"fullscreen_exit\" | \"fullscreen_exit_2\" | \"game_1\" | \"game_2\" | \"gesture_unlock\" | \"ghost\" | \"gift\" | \"gift_2\" | \"gift_card\" | \"glove\" | \"gradienter\" | \"grid\" | \"grid_2\" | \"guitar\" | \"hand\" | \"hand_finger\" | \"hand_finger_2\" | \"hand_grab\" | \"hand_two_fingers\" | \"hands_clapping\" | \"headphone\" | \"headphone_2\" | \"heartbeat\" | \"hexagons\" | \"hexagons_2\" | \"high_voltage_power\" | \"history\" | \"history_2\" | \"history_anticlockwise\" | \"home_1\" | \"home_2\" | \"home_3\" | \"home_4\" | \"home_5\" | \"home_6\" | \"home_7\" | \"home_wifi\" | \"homepod\" | \"homepod_mini\" | \"horn\" | \"horn_2\" | \"imac\" | \"inbox\" | \"inbox_2\" | \"information\" | \"instrument\" | \"inventory\" | \"invite\" | \"key_1\" | \"key_2\" | \"key_3\" | \"key_4\" | \"keyboard\" | \"keyboard_2\" | \"keyhole\" | \"ladder\" | \"lantern\" | \"lantern_2\" | \"laptop\" | \"laptop_2\" | \"large_arrow_down\" | \"large_arrow_left\" | \"large_arrow_right\" | \"large_arrow_up\" | \"laurel_wreath\" | \"left\" | \"left_small\" | \"light\" | \"link\" | \"link_2\" | \"link_3\" | \"live\" | \"live_photo\" | \"loading\" | \"loading_2\" | \"loading_3\" | \"loading_4\" | \"location\" | \"location_2\" | \"location_3\" | \"lock\" | \"logo\" | \"luggage\" | \"mail\" | \"mail_ai\" | \"mail_open\" | \"mail_send\" | \"mailbox\" | \"map\" | \"map_pin\" | \"markdown\" | \"medal\" | \"message_1\" | \"message_1_ai\" | \"message_2\" | \"message_2_ai\" | \"message_3\" | \"message_3_ai\" | \"message_4\" | \"message_4_ai\" | \"mic\" | \"mic_2\" | \"mic_ai\" | \"mic_off\" | \"microphone\" | \"microscope\" | \"midi\" | \"mind_map\" | \"minimize\" | \"miniplayer\" | \"minus_circle\" | \"minus_circle_dash\" | \"minus_square\" | \"monitor\" | \"more_1\" | \"more_2\" | \"more_3\" | \"more_4\" | \"mouse\" | \"move\" | \"movie\" | \"multiselect\" | \"music\" | \"music_2\" | \"music_2_ai\" | \"music_3\" | \"navigation\" | \"new_folder\" | \"newdot\" | \"news\" | \"news_2\" | \"notification\" | \"notification_newdot\" | \"notification_off\" | \"open_door\" | \"package\" | \"package_2\" | \"pad\" | \"palette_3\" | \"panoramas\" | \"paper\" | \"paper_2\" | \"passport\" | \"paste\" | \"pause\" | \"pause_circle\" | \"pdf\" | \"phone\" | \"phone_add\" | \"phone_block\" | \"phone_call\" | \"phone_incoming\" | \"phone_off\" | \"phone_outgoing\" | \"phone_success\" | \"photo_album\" | \"photo_album_2\" | \"pic\" | \"pic_2\" | \"pic_ai\" | \"pig_money\" | \"pin\" | \"pin_2\" | \"play\" | \"play_circle\" | \"playlist\" | \"playlist_2\" | \"plugin\" | \"plugin_2\" | \"plus\" | \"polygon\" | \"power\" | \"ppt\" | \"presentation_1\" | \"presentation_2\" | \"presentation_3\" | \"print\" | \"process\" | \"profile\" | \"projector\" | \"projector_screen\" | \"pumpkin_lantern\" | \"qrcode\" | \"qrcode_2\" | \"quarter_circle_dash\" | \"question\" | \"question_2\" | \"radar\" | \"radar_2\" | \"radio\" | \"radiobox\" | \"receive_money\" | \"record_mail\" | \"recycle\" | \"red_packet\" | \"red_packet_open\" | \"refresh_1\" | \"refresh_2\" | \"refresh_3\" | \"refresh_4\" | \"refresh_4_ai\" | \"refresh_anticlockwise_1\" | \"refund_cny\" | \"refund_dollar\" | \"registered\" | \"remote\" | \"remote_control\" | \"repeat\" | \"repeat_one\" | \"report\" | \"report_forms\" | \"restore\" | \"rewind_backward_10\" | \"rewind_backward_15\" | \"rewind_backward_30\" | \"rewind_backward_5\" | \"rewind_backward_square_10\" | \"rewind_backward_square_15\" | \"rewind_backward_square_30\" | \"rewind_backward_square_5\" | \"rewind_forward_10\" | \"rewind_forward_15\" | \"rewind_forward_30\" | \"rewind_forward_5\" | \"rewind_forward_square_10\" | \"rewind_forward_square_15\" | \"rewind_forward_square_30\" | \"rewind_forward_square_5\" | \"right\" | \"right_small\" | \"rotate_to_horizontal\" | \"rotate_to_vertical\" | \"router_modem\" | \"rss\" | \"rss_2\" | \"safe_alert\" | \"safe_box\" | \"safe_flash\" | \"safe_lock\" | \"safe_shield\" | \"safe_shield_2\" | \"safety_certificate\" | \"sale\" | \"sandglass\" | \"sandglass_2\" | \"save\" | \"save_2\" | \"scan\" | \"scan_2\" | \"schedule\" | \"scrollable_list\" | \"seal\" | \"search\" | \"search_2\" | \"search_2_ai\" | \"search_2_none\" | \"search_3\" | \"search_3_ai\" | \"search_ai\" | \"search_none\" | \"selector_horizontal\" | \"selector_vertical\" | \"semicircle_dash\" | \"send\" | \"send_plane\" | \"server\" | \"server_2\" | \"service\" | \"settings_1\" | \"settings_2\" | \"settings_3\" | \"settings_4\" | \"settings_5\" | \"settings_6\" | \"settings_7\" | \"share_2\" | \"share_3\" | \"share_forward\" | \"shield\" | \"shopping_bag_1\" | \"shopping_bag_2\" | \"shopping_bag_3\" | \"shopping_cart_1\" | \"shopping_cart_2\" | \"shower\" | \"shuffle\" | \"shuffle_2\" | \"signal\" | \"skip_forward\" | \"skip_previous\" | \"sleep\" | \"sofa\" | \"solar_panel\" | \"sound_line\" | \"speaker\" | \"square_arrow_down\" | \"square_arrow_left\" | \"square_arrow_right\" | \"square_arrow_up\" | \"stock\" | \"stop\" | \"stop_circle\" | \"stopwatch\" | \"stopwatch_2\" | \"stopwatch_2_off\" | \"storage\" | \"suitcase\" | \"suitcase_2\" | \"switch\" | \"t_shirt\" | \"tag\" | \"tag_2\" | \"tag_chevron\" | \"target\" | \"task\" | \"task_2\" | \"telescope\" | \"telescope_2\" | \"three_circles\" | \"three_quarters_circle_dash\" | \"thumb_down\" | \"thumb_down_2\" | \"thumb_up\" | \"thumb_up_2\" | \"ticket\" | \"time\" | \"time_duration\" | \"timeline\" | \"to_do\" | \"toggle_left\" | \"toggle_left_2\" | \"toggle_right\" | \"toggle_right_2\" | \"tool\" | \"tower_crane\" | \"transfer\" | \"transfer_2\" | \"transfer_3\" | \"transfer_4\" | \"transfer_horizontal\" | \"transfer_vertical\" | \"transformation\" | \"trending_down\" | \"trending_up\" | \"trophy\" | \"tv_1\" | \"tv_2\" | \"unarchive\" | \"unlink\" | \"unlink_2\" | \"unlock\" | \"up\" | \"up_small\" | \"upload\" | \"upload_2\" | \"upload_3\" | \"usb\" | \"usb_flash_disk\" | \"user_forbid\" | \"user_heart\" | \"user_hide\" | \"user_info\" | \"user_lock\" | \"user_pin\" | \"user_question\" | \"user_remove\" | \"user_remove_2\" | \"user_search\" | \"user_security\" | \"user_setting\" | \"user_star\" | \"user_visible\" | \"user_warning\" | \"user_x\" | \"version\" | \"video\" | \"video_ai\" | \"video_camera\" | \"video_camera_2\" | \"vip_1\" | \"vip_2\" | \"vip_3\" | \"vip_4\" | \"vison_pro\" | \"voice\" | \"voice_2\" | \"volume\" | \"volume_mute\" | \"volume_off\" | \"wallet\" | \"wallet_2\" | \"wallet_3\" | \"wallet_4\" | \"wallet_5\" | \"warning\" | \"wash_machine\" | \"watch\" | \"watch_2\" | \"wifi\" | \"wifi_off\" | \"xls\" | \"yuanbao\" | \"zoom_in\" | \"zoom_out\""
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "`fill` (solid) or `unfilled` (outline). Matches the Figma `Style` variant.",
+          "type": {
+            "required": false,
+            "raw": "\"fill\" | \"unfilled\"",
+            "name": "enum",
+            "value": [
+              "fill",
+              "unfilled"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"fill\" | \"unfilled\""
+            },
+            "defaultValue": {
+              "summary": "'fill'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "A token size (`xs` 16 … `2xl` 48) or a number in px. Default `md` (24).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\" | undefined"
+            },
+            "defaultValue": {
+              "summary": "'md'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Icon color. Defaults to `colors.icon.primary`. Multi-colour icons keep their own colours.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"#f5f5f7\""
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

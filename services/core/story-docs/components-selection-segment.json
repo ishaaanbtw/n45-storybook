@@ -1,0 +1,60 @@
+{
+  "components": {
+    "components-selection-segment": {
+      "id": "components-selection-segment",
+      "name": "Segment",
+      "path": "./src/components/Segment/Segment.stories.tsx",
+      "import": "import { Group, Segment, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-selection-segment--playground": {
+          "id": "components-selection-segment--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Segment label=\"Tokens\" selected onPress={fn()} />;",
+          "template": [
+            "const Playground = () => <Segment",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Tokens\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": " selected",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": " onPress={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "selected",
+                "onPress"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-selection-segment--overview": {
+          "id": "components-selection-segment--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Selected\"><Track><Segment label=\"Tokens\" selected style={{ flex: 1 }} /></Track></Specimen>\n      <Specimen label=\"Default\"><Track><Segment label=\"Trending\" style={{ flex: 1 }} /></Track></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Selected\"><Track><Segment label=\"Tokens\" selected style={{ flex: 1 }} /></Track></Specimen>\n      <Specimen label=\"Default\"><Track><Segment label=\"Trending\" style={{ flex: 1 }} /></Track></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

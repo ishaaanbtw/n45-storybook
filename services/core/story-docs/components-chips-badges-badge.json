@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-chips-badges-badge": {
+      "id": "components-chips-badges-badge",
+      "name": "Badge",
+      "path": "./src/components/Badge/Badge.stories.tsx",
+      "import": "import { Badge, Group, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-chips-badges-badge--playground": {
+          "id": "components-chips-badges-badge--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Badge label=\"+2.4%\" type=\"changeUp\" />;",
+          "template": [
+            "const Playground = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"+2.4%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"changeUp\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "type"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-chips-badges-badge--overview": {
+          "id": "components-chips-badges-badge--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Price change\">\n      <Specimen label=\"Up\"><Badge type=\"changeUp\" label=\"+2.4%\" /></Specimen>\n      <Specimen label=\"Down\"><Badge type=\"changeDown\" label=\"-1.2%\" /></Specimen>\n      <Specimen label=\"Flat\"><Badge type=\"changeFlat\" label=\"0.0%\" /></Specimen>\n    </Group>\n    <Group title=\"Labels\">\n      <Specimen label=\"Status\"><Badge type=\"status\" label=\"Primary\" /></Specimen>\n      <Specimen label=\"Count\"><Badge type=\"count\" label=\"12\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Price change\">\n      <Specimen label=\"Up\"><Badge type=\"changeUp\" label=\"+2.4%\" /></Specimen>\n      <Specimen label=\"Down\"><Badge type=\"changeDown\" label=\"-1.2%\" /></Specimen>\n      <Specimen label=\"Flat\"><Badge type=\"changeFlat\" label=\"0.0%\" /></Specimen>\n    </Group>\n    <Group title=\"Labels\">\n      <Specimen label=\"Status\"><Badge type=\"status\" label=\"Primary\" /></Specimen>\n      <Specimen label=\"Count\"><Badge type=\"count\" label=\"12\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,11 @@
+import{n as e,o as t}from"./rolldown-runtime-CRPlNszT.js";import{F as n,It as r,Lt as i,P as a,Rt as o,w as s}from"./iframe-DJWm_V9f.js";import{c,u as l}from"./Text-C9EFN7nF.js";import{a as u,i as d,r as f,t as p}from"./Showcase-Co7HmXDs.js";import{n as m,t as h}from"./Segment-C1FqXc61.js";var g,_,v,y,b,x,S,C;function w(){return(w=e((()=>{i(),r(),n(),m(),l(),u(),g=s(),o(),{fn:_}=__STORYBOOK_MODULE_TEST__,v=({children:e,width:t=118})=>g.jsx(a,{style:{width:t,flexDirection:`row`,padding:3,borderRadius:10,backgroundColor:c.surface.well},children:e}),y=[e=>g.jsx(v,{children:g.jsx(a,{style:{flex:1},children:g.jsx(e,{})})})],b={title:`Components/Selection/Segment`,component:h,parameters:{design:{type:`figma`,url:`https://www.figma.com/design/7mnDEkJxliYQyZPZDOIWXc/N45-Design-System?node-id=879-10518`},docs:{description:{component:'One option inside a Segmented Control. You rarely use it directly; `SegmentedControl` renders segments for you.\n\n```tsx\n<Segment label="Tokens" selected onPress={select} />\n```'}}},args:{label:`Tokens`,selected:!0,onPress:_()}},x={decorators:y},S={parameters:{controls:{disable:!0}},render:()=>g.jsx(f,{children:g.jsxs(p,{title:`States`,children:[g.jsx(d,{label:`Selected`,children:g.jsx(v,{children:g.jsx(h,{label:`Tokens`,selected:!0,style:{flex:1}})})}),g.jsx(d,{label:`Default`,children:g.jsx(v,{children:g.jsx(h,{label:`Trending`,style:{flex:1}})})})]})})},C=[`Playground`,`Overview`],x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`{ decorators: sized }`,...x.parameters?.docs?.source}}},S.parameters={...S.parameters,docs:{...S.parameters?.docs,source:{originalSource:`{
+  parameters: { controls: { disable: true } },
+  render: () => (
+    <Showcase>
+      <Group title="States">
+        <Specimen label="Selected"><Track><Segment label="Tokens" selected style={{ flex: 1 }} /></Track></Specimen>
+        <Specimen label="Default"><Track><Segment label="Trending" style={{ flex: 1 }} /></Track></Specimen>
+      </Group>
+    </Showcase>
+  ),
+}`,...S.parameters?.docs?.source}}}})))()}w();export{S as Overview,x as Playground,C as __namedExportsOrder,b as default};

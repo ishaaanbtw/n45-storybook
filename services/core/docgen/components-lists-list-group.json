@@ -1,0 +1,221 @@
+{
+  "components": {
+    "components-lists-list-group": {
+      "id": "components-lists-list-group",
+      "path": "./src/components/ListGroup/ListGroup.stories.tsx",
+      "name": "ListGroup",
+      "description": "A parent row with child rows in an inset panel. Tapping the parent opens and closes it.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ListGroup",
+        "exportName": "ListGroup",
+        "filePath": "src/components/ListGroup/ListGroup.tsx",
+        "props": {
+          "parent": {
+            "name": "parent",
+            "required": true,
+            "type": {
+              "name": "ListRowProps"
+            },
+            "description": "Props for the parent row.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListGroupProps",
+              "fileName": "src/components/ListGroup/ListGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListGroupProps",
+                "fileName": "src/components/ListGroup/ListGroup.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Rows in the inset panel, usually sub-account rows.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListGroupProps",
+              "fileName": "src/components/ListGroup/ListGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListGroupProps",
+                "fileName": "src/components/ListGroup/ListGroup.tsx"
+              }
+            ]
+          },
+          "expanded": {
+            "name": "expanded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled open state. Leave unset to let the parent toggle it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListGroupProps",
+              "fileName": "src/components/ListGroup/ListGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListGroupProps",
+                "fileName": "src/components/ListGroup/ListGroup.tsx"
+              }
+            ]
+          },
+          "defaultExpanded": {
+            "name": "defaultExpanded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial open state when uncontrolled.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ListGroupProps",
+              "fileName": "src/components/ListGroup/ListGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListGroupProps",
+                "fileName": "src/components/ListGroup/ListGroup.tsx"
+              }
+            ]
+          },
+          "onExpandedChange": {
+            "name": "onExpandedChange",
+            "required": false,
+            "type": {
+              "name": "(expanded: boolean) => void"
+            },
+            "description": "Called with the next open state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListGroupProps",
+              "fileName": "src/components/ListGroup/ListGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListGroupProps",
+                "fileName": "src/components/ListGroup/ListGroup.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListGroupProps",
+              "fileName": "src/components/ListGroup/ListGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListGroupProps",
+                "fileName": "src/components/ListGroup/ListGroup.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "parent": {
+          "name": "parent",
+          "description": "Props for the parent row.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ListRowProps"
+          },
+          "table": {
+            "type": {
+              "summary": "ListRowProps"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Rows in the inset panel, usually sub-account rows.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "expanded": {
+          "name": "expanded",
+          "description": "Controlled open state. Leave unset to let the parent toggle it.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultExpanded": {
+          "name": "defaultExpanded",
+          "description": "Initial open state when uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onExpandedChange": {
+          "name": "onExpandedChange",
+          "description": "Called with the next open state.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(expanded: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(expanded: boolean) => void"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

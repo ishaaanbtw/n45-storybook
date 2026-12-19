@@ -1,0 +1,17 @@
+import{n as e,o as t}from"./rolldown-runtime-CRPlNszT.js";import{F as n,It as r,Lt as i,P as a,Rt as o,w as s}from"./iframe-DJWm_V9f.js";import{a as c,i as l,r as u,t as d}from"./Showcase-Co7HmXDs.js";import{n as f,t as p}from"./DropdownMenuItem-CoqcITVR.js";var m,h,g,_,v,y,b,x,S,C;function w(){return(w=e((()=>{i(),r(),n(),f(),c(),m=s(),o(),{fn:h}=__STORYBOOK_MODULE_TEST__,g=336,_={badgeLabel:`1`,label:`Main Wallet`,supportingText:`₹12,450`,trailingLabel:`+2.4%`,trailingTone:`positive`},v=[e=>m.jsx(a,{style:{width:g},children:m.jsx(e,{})})],y={title:`Components/Inputs/Dropdown Menu Item`,component:p,parameters:{design:{type:`figma`,url:`https://www.figma.com/design/7mnDEkJxliYQyZPZDOIWXc/N45-Design-System?node-id=202-1593`},docs:{description:{component:'One option row in a Dropdown menu. Dropdown renders these for you; use it directly only for a custom menu.\n\n```tsx\n<DropdownMenuItem badgeLabel="1" label="Main Wallet" supportingText="₹12,450" selected onPress={pick} />\n```'}}},args:{..._,onPress:h()},argTypes:{trailingTone:{control:`inline-radio`,options:[`positive`,`negative`,`neutral`]},appearance:{control:`inline-radio`,options:[`default`,`menu`]},forceState:{control:`select`,options:[void 0,`default`,`hover`,`pressed`]}}},b={decorators:v},x=({label:e,children:t})=>m.jsx(l,{label:e,style:{width:g,alignItems:`stretch`},children:t}),S={parameters:{controls:{disable:!0}},render:()=>m.jsxs(u,{children:[m.jsxs(d,{title:`States`,gap:32,children:[m.jsx(x,{label:`Default`,children:m.jsx(p,{..._})}),m.jsx(x,{label:`Selected`,children:m.jsx(p,{..._,selected:!0})}),m.jsx(x,{label:`Hover`,children:m.jsx(p,{..._,forceState:`hover`})}),m.jsx(x,{label:`Pressed`,children:m.jsx(p,{..._,forceState:`pressed`})})]}),m.jsxs(d,{title:`Trailing value`,gap:32,children:[m.jsx(x,{label:`Negative`,children:m.jsx(p,{badgeLabel:`3`,label:`Business Wallet`,supportingText:`₹84,000`,trailingLabel:`-1.2%`,trailingTone:`negative`})}),m.jsx(x,{label:`Inside a menu`,children:m.jsx(p,{..._,appearance:`menu`,selected:!0})})]})]})},C=[`Playground`,`Overview`],b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`{ decorators: sized }`,...b.parameters?.docs?.source}}},S.parameters={...S.parameters,docs:{...S.parameters?.docs,source:{originalSource:`{
+  parameters: { controls: { disable: true } },
+  render: () => (
+    <Showcase>
+      <Group title="States" gap={32}>
+        <Item label="Default"><DropdownMenuItem {...row} /></Item>
+        <Item label="Selected"><DropdownMenuItem {...row} selected /></Item>
+        <Item label="Hover"><DropdownMenuItem {...row} forceState="hover" /></Item>
+        <Item label="Pressed"><DropdownMenuItem {...row} forceState="pressed" /></Item>
+      </Group>
+      <Group title="Trailing value" gap={32}>
+        <Item label="Negative"><DropdownMenuItem badgeLabel="3" label="Business Wallet" supportingText="₹84,000" trailingLabel="-1.2%" trailingTone="negative" /></Item>
+        <Item label="Inside a menu"><DropdownMenuItem {...row} appearance="menu" selected /></Item>
+      </Group>
+    </Showcase>
+  ),
+}`,...S.parameters?.docs?.source}}}})))()}w();export{S as Overview,b as Playground,C as __namedExportsOrder,y as default};

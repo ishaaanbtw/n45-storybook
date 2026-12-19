@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-hardware-card-art-contactless": {
+      "id": "components-hardware-card-art-contactless",
+      "name": "CardArtContactless",
+      "path": "./src/components/CardArtContactless/CardArtContactless.stories.tsx",
+      "import": "import { CardArtContactless, Group, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "components-hardware-card-art-contactless--playground": {
+          "id": "components-hardware-card-art-contactless--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <CardArtContactless size={32} />;",
+          "template": [
+            "const Playground = () => <CardArtContactless",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hardware-card-art-contactless--overview": {
+          "id": "components-hardware-card-art-contactless--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Colour\">\n      <Specimen label=\"On a dark card\"><CardArtContactless size={40} /></Specimen>\n      <Specimen label=\"On a light card\">\n        <View style={{ width: 72, height: 72, borderRadius: 12, backgroundColor: colors.icon.onDark, alignItems: 'center', justifyContent: 'center' }}>\n          <CardArtContactless size={40} color={colors.surface.ground} />\n        </View>\n      </Specimen>\n    </Group>\n    <Group title=\"Sizes\">\n      <Specimen label=\"24\"><CardArtContactless size={24} /></Specimen>\n      <Specimen label=\"32\"><CardArtContactless size={32} /></Specimen>\n      <Specimen label=\"48\"><CardArtContactless size={48} /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Colour\">\n      <Specimen label=\"On a dark card\"><CardArtContactless size={40} /></Specimen>\n      <Specimen label=\"On a light card\">\n        <View style={{ width: 72, height: 72, borderRadius: 12, backgroundColor: colors.icon.onDark, alignItems: 'center', justifyContent: 'center' }}>\n          <CardArtContactless size={40} color={colors.surface.ground} />\n        </View>\n      </Specimen>\n    </Group>\n    <Group title=\"Sizes\">\n      <Specimen label=\"24\"><CardArtContactless size={24} /></Specimen>\n      <Specimen label=\"32\"><CardArtContactless size={32} /></Specimen>\n      <Specimen label=\"48\"><CardArtContactless size={48} /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

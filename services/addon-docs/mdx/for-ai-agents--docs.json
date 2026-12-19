@@ -1,0 +1,18 @@
+{
+  "components": {
+    "for-ai-agents--docs": {
+      "id": "for-ai-agents--docs",
+      "name": "for-ai-agents--docs",
+      "docs": {
+        "for-ai-agents--docs": {
+          "id": "for-ai-agents--docs",
+          "name": "Docs",
+          "path": "./src/docs/ForAgents.mdx",
+          "title": "For AI agents",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"For AI agents\" />\n\n# For AI agents\n\nN45 is built to be read by agents as well as people. Point your agent at one of these:\n\n| | |\n| --- | --- |\n| **MCP server** | `http://localhost:6006/mcp` while `npm run storybook` runs. Tools: `docs-list`, `docs-show`, `docs-show-story`, `stories-preview`. The repo's `.mcp.json` registers it for Claude Code. |\n| **Component manifest** | [`/manifests/components.json`](./manifests/components.json): every component with its description, props and stories. |\n| **llms.txt** | [`/llms.txt`](./llms.txt): a short index of rules and links. |\n| **Rules** | `AGENTS.md` in the repo: hard rules, which component to use for which job, and a screen skeleton. |\n\n## The rules, in short\n\n- Import only from `@n45/design-system`. Never rebuild a component that exists.\n- Tokens, never raw values: `colors.*`, `spacing[*]`, `radius.*`, `iconSize.*`.\n- All copy through `<Text variant>`. Dark screens on `colors.background.base`.\n- One primary `Button` per screen, usually in an `ActionFooter`.\n",
+          "summary": "# For AI agents N45 is built to be read by agents as well as people. Point your agent at o..."
+        }
+      }
+    }
+  }
+}

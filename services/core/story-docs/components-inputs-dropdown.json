@@ -1,0 +1,96 @@
+{
+  "components": {
+    "components-inputs-dropdown": {
+      "id": "components-inputs-dropdown",
+      "name": "Dropdown",
+      "path": "./src/components/Dropdown/Dropdown.stories.tsx",
+      "import": "import { Dropdown, Group, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-inputs-dropdown--playground": {
+          "id": "components-inputs-dropdown--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Dropdown\n    options={[\n      { value: 'main', label: 'Main Wallet', supportingText: '₹12,450', trailingLabel: '+2.4%', trailingTone: 'positive' },\n      { value: 'savings', label: 'Savings Wallet', supportingText: '₹5,200', trailingLabel: '+0.8%', trailingTone: 'positive' },\n      { value: 'business', label: 'Business Wallet', supportingText: '₹84,000', trailingLabel: '-1.2%', trailingTone: 'negative' },\n    ]}\n    label=\"Choose wallet\"\n    sublabel=\"3 wallets\"\n    listHeader=\"SWITCH WALLET\"\n    footerActionLabel=\"Add wallet\"\n    onChange={fn()}\n    onOpenChange={fn()}\n    onFooterAction={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: 'main', label: 'Main Wallet', supportingText: '₹12,450', trailingLabel: '+2.4%', trailingTone: 'positive' },\n      { value: 'savings', label: 'Savings Wallet', supportingText: '₹5,200', trailingLabel: '+0.8%', trailingTone: 'positive' },\n      { value: 'business', label: 'Business Wallet', supportingText: '₹84,000', trailingLabel: '-1.2%', trailingTone: 'negative' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Choose wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sublabel",
+              "text": "\n    sublabel=\"3 wallets\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "listHeader",
+              "text": "\n    listHeader=\"SWITCH WALLET\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footerActionLabel",
+              "text": "\n    footerActionLabel=\"Add wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onOpenChange",
+              "text": "\n    onOpenChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onFooterAction",
+              "text": "\n    onFooterAction={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "label",
+                "sublabel",
+                "listHeader",
+                "footerActionLabel",
+                "onChange",
+                "onOpenChange",
+                "onFooterAction"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Tap the trigger to open the menu and pick a wallet."
+        },
+        "components-inputs-dropdown--overview": {
+          "id": "components-inputs-dropdown--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\" gap={48}>\n      <Specimen label=\"Closed\" style={{ width: W, alignItems: 'stretch' }}><Dropdown {...common} value=\"main\" /></Specimen>\n      <Specimen label=\"Disabled\" style={{ width: W, alignItems: 'stretch' }}><Dropdown {...common} value=\"main\" disabled /></Specimen>\n    </Group>\n    <Group title=\"Menu\" gap={48}>\n      <Specimen label=\"Open\" style={{ width: W, alignItems: 'stretch' }}><Dropdown {...common} open value=\"main\" /></Specimen>\n      <Specimen label=\"Dividers, no header or footer\" style={{ width: W, alignItems: 'stretch' }}>\n        <Dropdown {...common} open value=\"savings\" showDividers listHeader={null} footerActionLabel={null} />\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\" gap={48}>\n      <Specimen label=\"Closed\" style={{ width: W, alignItems: 'stretch' }}><Dropdown {...common} value=\"main\" /></Specimen>\n      <Specimen label=\"Disabled\" style={{ width: W, alignItems: 'stretch' }}><Dropdown {...common} value=\"main\" disabled /></Specimen>\n    </Group>\n    <Group title=\"Menu\" gap={48}>\n      <Specimen label=\"Open\" style={{ width: W, alignItems: 'stretch' }}><Dropdown {...common} open value=\"main\" /></Specimen>\n      <Specimen label=\"Dividers, no header or footer\" style={{ width: W, alignItems: 'stretch' }}>\n        <Dropdown {...common} open value=\"savings\" showDividers listHeader={null} footerActionLabel={null} />\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

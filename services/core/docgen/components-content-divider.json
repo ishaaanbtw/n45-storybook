@@ -1,0 +1,141 @@
+{
+  "components": {
+    "components-content-divider": {
+      "id": "components-content-divider",
+      "path": "./src/components/Divider/Divider.stories.tsx",
+      "name": "Divider",
+      "description": "1px separator between list rows and inside split cards. Stretches to the container.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Divider",
+        "exportName": "Divider",
+        "filePath": "src/components/Divider/Divider.tsx",
+        "props": {
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "Horizontal fills the width; vertical fills the height.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Line colour.",
+            "defaultValue": {
+              "value": "\"#ffffff12\""
+            },
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "orientation": {
+          "name": "orientation",
+          "description": "Horizontal fills the width; vertical fills the height.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Line colour.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"#ffffff12\""
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

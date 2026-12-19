@@ -1,0 +1,435 @@
+{
+  "components": {
+    "components-inputs-account-dropdown": {
+      "id": "components-inputs-account-dropdown",
+      "path": "./src/components/AccountDropdown/AccountDropdown.stories.tsx",
+      "name": "AccountDropdown",
+      "description": "Pick one account of a coin: a trigger with heading/subheading, and a list of rows with logo, name,\naddress, coin balance and fiat value.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AccountDropdown",
+        "exportName": "AccountDropdown",
+        "filePath": "src/components/AccountDropdown/AccountDropdown.tsx",
+        "props": {
+          "accounts": {
+            "name": "accounts",
+            "required": true,
+            "type": {
+              "name": "AccountDropdownAccount[]",
+              "element": {
+                "name": "AccountDropdownAccount"
+              }
+            },
+            "description": "Accounts in the menu.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Selected account id (controlled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initially selected account id (uncontrolled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(id: string, account: AccountDropdownAccount) => void"
+            },
+            "description": "Called with the chosen account.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the list is open (controlled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initially open (uncontrolled).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "Called when the list opens or closes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "heading": {
+            "name": "heading",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Trigger heading when nothing is selected.",
+            "defaultValue": {
+              "value": "'Select Ethereum Accounts'"
+            },
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "subheading": {
+            "name": "subheading",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Trigger second line when nothing is selected.",
+            "defaultValue": {
+              "value": "'Select your wallet'"
+            },
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "showSelectionInTrigger": {
+            "name": "showSelectionInTrigger",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the selected account's name in the trigger instead of `heading`.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccountDropdownProps",
+              "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AccountDropdownProps",
+                "fileName": "src/components/AccountDropdown/AccountDropdown.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "accounts": {
+          "name": "accounts",
+          "description": "Accounts in the menu.",
+          "type": {
+            "required": true,
+            "raw": "AccountDropdownAccount[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AccountDropdownAccount"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AccountDropdownAccount[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Selected account id (controlled).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initially selected account id (uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called with the chosen account.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string, account: AccountDropdownAccount) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string, account: AccountDropdownAccount) => void"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the list is open (controlled).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Initially open (uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "Called when the list opens or closes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "heading": {
+          "name": "heading",
+          "description": "Trigger heading when nothing is selected.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Select Ethereum Accounts'"
+            }
+          }
+        },
+        "subheading": {
+          "name": "subheading",
+          "description": "Trigger second line when nothing is selected.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Select your wallet'"
+            }
+          }
+        },
+        "showSelectionInTrigger": {
+          "name": "showSelectionInTrigger",
+          "description": "Show the selected account's name in the trigger instead of `heading`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

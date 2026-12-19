@@ -1,0 +1,213 @@
+{
+  "components": {
+    "components-content-section-header": {
+      "id": "components-content-section-header",
+      "path": "./src/components/SectionHeader/SectionHeader.stories.tsx",
+      "name": "SectionHeader",
+      "description": "Header above a list section, with an optional trailing link, sort pill, filter button or count.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SectionHeader",
+        "exportName": "SectionHeader",
+        "filePath": "src/components/SectionHeader/SectionHeader.tsx",
+        "props": {
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"action\" | \"sort\" | \"filter\" | \"count\" | \"title\"",
+              "value": [
+                {
+                  "value": "\"action\""
+                },
+                {
+                  "value": "\"sort\""
+                },
+                {
+                  "value": "\"filter\""
+                },
+                {
+                  "value": "\"count\""
+                },
+                {
+                  "value": "\"title\""
+                }
+              ]
+            },
+            "description": "Action and sort sit above token lists; filter, count and title above transaction groups.",
+            "defaultValue": {
+              "value": "'action'"
+            },
+            "parent": {
+              "name": "SectionHeaderProps",
+              "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionHeaderProps",
+                "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Section label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionHeaderProps",
+              "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionHeaderProps",
+                "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+              }
+            ]
+          },
+          "trailingLabel": {
+            "name": "trailingLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text of the trailing link, pill, filter or count.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionHeaderProps",
+              "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionHeaderProps",
+                "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+              }
+            ]
+          },
+          "onTrailingPress": {
+            "name": "onTrailingPress",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when the trailing element is tapped.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionHeaderProps",
+              "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionHeaderProps",
+                "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionHeaderProps",
+              "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionHeaderProps",
+                "fileName": "src/components/SectionHeader/SectionHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "type": {
+          "name": "type",
+          "description": "Action and sort sit above token lists; filter, count and title above transaction groups.",
+          "type": {
+            "required": false,
+            "raw": "\"action\" | \"sort\" | \"filter\" | \"count\" | \"title\"",
+            "name": "enum",
+            "value": [
+              "action",
+              "sort",
+              "filter",
+              "count",
+              "title"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"action\" | \"sort\" | \"filter\" | \"count\" | \"title\""
+            },
+            "defaultValue": {
+              "summary": "'action'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Section label.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "trailingLabel": {
+          "name": "trailingLabel",
+          "description": "Text of the trailing link, pill, filter or count.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onTrailingPress": {
+          "name": "onTrailingPress",
+          "description": "Called when the trailing element is tapped.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

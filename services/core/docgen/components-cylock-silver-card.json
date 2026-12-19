@@ -1,0 +1,274 @@
+{
+  "components": {
+    "components-cylock-silver-card": {
+      "id": "components-cylock-silver-card",
+      "path": "./src/components/CyLockSilverCard/CyLockSilverCard.stories.tsx",
+      "name": "CyLockSilverCard",
+      "description": "The real silver X0 card art (front), used everywhere CyLock shows a card.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockSilverCard",
+        "exportName": "CyLockSilverCard",
+        "filePath": "src/components/CyLockSilverCard/CyLockSilverCard.tsx",
+        "props": {
+          "number": {
+            "name": "number",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                }
+              ]
+            },
+            "description": "Card number, 1–4.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "CyLockSilverCardProps",
+              "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockSilverCardProps",
+                "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Portrait width in px. Height follows the card ratio.",
+            "defaultValue": {
+              "value": "124"
+            },
+            "parent": {
+              "name": "CyLockSilverCardProps",
+              "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockSilverCardProps",
+                "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"portrait\" | \"landscape\"",
+              "value": [
+                {
+                  "value": "\"portrait\""
+                },
+                {
+                  "value": "\"landscape\""
+                }
+              ]
+            },
+            "description": "`landscape` turns the card 90° (chip on the left), as in Card Row.",
+            "defaultValue": {
+              "value": "'portrait'"
+            },
+            "parent": {
+              "name": "CyLockSilverCardProps",
+              "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockSilverCardProps",
+                "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+              }
+            ]
+          },
+          "shadow": {
+            "name": "shadow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Drop shadow under the card. Default true.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CyLockSilverCardProps",
+              "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockSilverCardProps",
+                "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+              }
+            ]
+          },
+          "shadowOpacity": {
+            "name": "shadowOpacity",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Shadow opacity.",
+            "defaultValue": {
+              "value": "0.22"
+            },
+            "parent": {
+              "name": "CyLockSilverCardProps",
+              "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockSilverCardProps",
+                "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockSilverCardProps",
+              "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockSilverCardProps",
+                "fileName": "src/components/CyLockSilverCard/CyLockSilverCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "number": {
+          "name": "number",
+          "description": "Card number, 1–4.",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Portrait width in px. Height follows the card ratio.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "124"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "`landscape` turns the card 90° (chip on the left), as in Card Row.",
+          "type": {
+            "required": false,
+            "raw": "\"portrait\" | \"landscape\"",
+            "name": "enum",
+            "value": [
+              "portrait",
+              "landscape"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"portrait\" | \"landscape\""
+            },
+            "defaultValue": {
+              "summary": "'portrait'"
+            }
+          }
+        },
+        "shadow": {
+          "name": "shadow",
+          "description": "Drop shadow under the card. Default true.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "shadowOpacity": {
+          "name": "shadowOpacity",
+          "description": "Shadow opacity.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0.22"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

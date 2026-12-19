@@ -1,0 +1,61 @@
+{
+  "components": {
+    "components-lists-list-group": {
+      "id": "components-lists-list-group",
+      "name": "ListGroup",
+      "path": "./src/components/ListGroup/ListGroup.stories.tsx",
+      "import": "import { Group, ListGroup, ListRow, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { sampleCoins } from '../ListRow/coins';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-lists-list-group--playground": {
+          "id": "components-lists-list-group--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <ListGroup\n    parent={{ image: sampleCoins.ethereum, title: 'Ethereum 1', value: '3.12 ETH', valueSecondary: '$9,840.12' }}\n    onExpandedChange={fn()}\n  >\n    <>\n      <ListRow type=\"asset\" variant=\"subAccount\" image={sampleCoins.usdc} title=\"USDC\" value=\"3,500.02 USDC\" valueSecondary=\"$3,500.02\" />\n      <ListRow type=\"asset\" variant=\"subAccount\" image={sampleCoins.tether} title=\"Tether\" value=\"120.00 USDT\" valueSecondary=\"$120.00\" />\n    </>\n  </ListGroup>\n);",
+          "template": [
+            "const Playground = () => (\n  <ListGroup",
+            {
+              "kind": "attr",
+              "arg": "parent",
+              "text": "\n    parent={{ image: sampleCoins.ethereum, title: 'Ethereum 1', value: '3.12 ETH', valueSecondary: '$9,840.12' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onExpandedChange",
+              "text": "\n    onExpandedChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "parent",
+                "onExpandedChange",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <ListRow type=\"asset\" variant=\"subAccount\" image={sampleCoins.usdc} title=\"USDC\" value=\"3,500.02 USDC\" valueSecondary=\"$3,500.02\" />\n      <ListRow type=\"asset\" variant=\"subAccount\" image={sampleCoins.tether} title=\"Tether\" value=\"120.00 USDT\" valueSecondary=\"$120.00\" />\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ListGroup>\n);"
+          ]
+        },
+        "components-lists-list-group--overview": {
+          "id": "components-lists-list-group--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group direction=\"column\">\n      <Specimen label=\"Open\" style={{ alignItems: 'stretch' }}><ListGroup parent={parent} expanded>{tokens}</ListGroup></Specimen>\n      <Specimen label=\"Closed\" style={{ alignItems: 'stretch' }}><ListGroup parent={parent} expanded={false}>{tokens}</ListGroup></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group direction=\"column\">\n      <Specimen label=\"Open\" style={{ alignItems: 'stretch' }}><ListGroup parent={parent} expanded>{tokens}</ListGroup></Specimen>\n      <Specimen label=\"Closed\" style={{ alignItems: 'stretch' }}><ListGroup parent={parent} expanded={false}>{tokens}</ListGroup></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

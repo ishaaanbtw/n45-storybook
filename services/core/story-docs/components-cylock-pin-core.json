@@ -1,0 +1,81 @@
+{
+  "components": {
+    "components-cylock-pin-core": {
+      "id": "components-cylock-pin-core",
+      "name": "CyLockPinCore",
+      "path": "./src/components/CyLockPinCore/CyLockPinCore.stories.tsx",
+      "import": "import { CyLockPinCore, Group, Phone, Showcase } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-cylock-pin-core--playground": {
+          "id": "components-cylock-pin-core--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <CyLockPinCore\n    state=\"default\"\n    stepNumber={1}\n    title=\"Enter PIN for Main Wallet\"\n    maxLength={8}\n    onChangePin={fn()}\n    onComplete={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <CyLockPinCore",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stepNumber",
+              "text": "\n    stepNumber={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Enter PIN for Main Wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChangePin",
+              "text": "\n    onChangePin={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onComplete",
+              "text": "\n    onComplete={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "stepNumber",
+                "title",
+                "maxLength",
+                "onChangePin",
+                "onComplete"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cylock-pin-core--overview": {
+          "id": "components-cylock-pin-core--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"First entry\" direction=\"column\">\n      <CyLockPinCore />\n    </Group>\n    <Group title=\"After a wrong PIN\" direction=\"column\">\n      <CyLockPinCore state=\"withNotice\" pin=\"1234\" />\n    </Group>\n    <Group title=\"Set a new PIN\" direction=\"column\">\n      <CyLockPinCore state=\"confirm\" stepNumber={2} title=\"Set a PIN for Main Wallet\" pin=\"12345678\" confirmPin=\"1234\" />\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"First entry\" direction=\"column\">\n      <CyLockPinCore />\n    </Group>\n    <Group title=\"After a wrong PIN\" direction=\"column\">\n      <CyLockPinCore state=\"withNotice\" pin=\"1234\" />\n    </Group>\n    <Group title=\"Set a new PIN\" direction=\"column\">\n      <CyLockPinCore state=\"confirm\" stepNumber={2} title=\"Set a PIN for Main Wallet\" pin=\"12345678\" confirmPin=\"1234\" />\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

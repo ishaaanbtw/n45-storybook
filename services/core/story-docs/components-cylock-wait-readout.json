@@ -1,0 +1,130 @@
+{
+  "components": {
+    "components-cylock-wait-readout": {
+      "id": "components-cylock-wait-readout",
+      "name": "CyLockWaitReadout",
+      "path": "./src/components/CyLockWaitReadout/CyLockWaitReadout.stories.tsx",
+      "import": "import { CyLockWaitReadout, Group, Phone, Showcase } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-cylock-wait-readout--playground": {
+          "id": "components-cylock-wait-readout--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <CyLockWaitReadout\n    label=\"Next attempt ready around\"\n    time=\"9:40 PM\"\n    detail=\"about 1 h · progress is saved as it goes\"\n    stage=\"waiting\"\n    onReady={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <CyLockWaitReadout",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Next attempt ready around\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "time",
+              "text": "\n    time=\"9:40 PM\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"about 1 h · progress is saved as it goes\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stage",
+              "text": "\n    stage=\"waiting\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReady",
+              "text": "\n    onReady={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "time",
+                "detail",
+                "stage",
+                "onReady"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cylock-wait-readout--overview": {
+          "id": "components-cylock-wait-readout--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Short wait\" direction=\"column\">\n      <CyLockWaitReadout stage=\"waiting\" label=\"Ready in\" time=\"2:14\" detail=\"62% saved\" />\n    </Group>\n    <Group title=\"Long wait\" direction=\"column\">\n      <CyLockWaitReadout stage=\"waiting\" time=\"Oct 21, 9:40 AM\" detail=\"about 36 h · progress is saved as it goes\" />\n    </Group>\n    <Group title=\"Ready\" direction=\"column\">\n      <CyLockWaitReadout stage=\"ready\" label=\"Next attempt\" time=\"Ready\" detail=\"Tap your card to try your PIN\" />\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Short wait\" direction=\"column\">\n      <CyLockWaitReadout stage=\"waiting\" label=\"Ready in\" time=\"2:14\" detail=\"62% saved\" />\n    </Group>\n    <Group title=\"Long wait\" direction=\"column\">\n      <CyLockWaitReadout stage=\"waiting\" time=\"Oct 21, 9:40 AM\" detail=\"about 36 h · progress is saved as it goes\" />\n    </Group>\n    <Group title=\"Ready\" direction=\"column\">\n      <CyLockWaitReadout stage=\"ready\" label=\"Next attempt\" time=\"Ready\" detail=\"Tap your card to try your PIN\" />\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-cylock-wait-readout--live-countdown": {
+          "id": "components-cylock-wait-readout--live-countdown",
+          "name": "Live Countdown",
+          "snippet": "const LiveCountdown = () => {\n  const [t] = React.useState(() => ({ start: Date.now() - 52000, end: Date.now() + 8000 }));\n  return <CyLockWaitReadout\n    label={undefined}\n    time={undefined}\n    detail={undefined}\n    stage={undefined}\n    onReady={fn()}\n    startedAt={t.start}\n    readyAt={t.end}\n  />;\n};",
+          "template": [
+            "const LiveCountdown = () => {\n  const [t] = React.useState(() => ({ start: Date.now() - 52000, end: Date.now() + 8000 }));\n  return <CyLockWaitReadout",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "time",
+              "text": "\n    time={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stage",
+              "text": "\n    stage={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReady",
+              "text": "\n    onReady={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "startedAt",
+                "readyAt",
+                "label",
+                "time",
+                "detail",
+                "stage",
+                "onReady"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    startedAt={t.start}\n    readyAt={t.end}\n  />;\n};"
+          ],
+          "description": "A live countdown that finishes in 8 seconds, then switches to Ready."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

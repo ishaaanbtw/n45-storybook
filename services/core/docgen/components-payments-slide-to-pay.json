@@ -1,0 +1,436 @@
+{
+  "components": {
+    "components-payments-slide-to-pay": {
+      "id": "components-payments-slide-to-pay",
+      "path": "./src/components/SlideToPay/SlideToPay.stories.tsx",
+      "name": "SlideToPay",
+      "description": "A slide-to-confirm control for payments and other irreversible actions. The user drags the thumb\nto the end of the track; releasing past the threshold fires `onComplete`, otherwise it springs back.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SlideToPay",
+        "exportName": "SlideToPay",
+        "filePath": "src/components/SlideToPay/SlideToPay.tsx",
+        "props": {
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"pay\" | \"confirm\" | \"send\" | \"swap\"",
+              "value": [
+                {
+                  "value": "\"pay\""
+                },
+                {
+                  "value": "\"confirm\""
+                },
+                {
+                  "value": "\"send\""
+                },
+                {
+                  "value": "\"swap\""
+                }
+              ]
+            },
+            "description": "What the slider confirms. Sets the default label.",
+            "defaultValue": {
+              "value": "'pay'"
+            },
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Track label. Defaults from `action`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "processingLabel": {
+            "name": "processingLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label while processing.",
+            "defaultValue": {
+              "value": "'Processing...'"
+            },
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "successLabel": {
+            "name": "successLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label on success.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "onComplete": {
+            "name": "onComplete",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when the thumb is released past `threshold`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"idle\" | \"processing\" | \"success\"",
+              "value": [
+                {
+                  "value": "\"idle\""
+                },
+                {
+                  "value": "\"processing\""
+                },
+                {
+                  "value": "\"success\""
+                }
+              ]
+            },
+            "description": "Set by the parent after completion. `idle` resets the thumb.",
+            "defaultValue": {
+              "value": "'idle'"
+            },
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "threshold": {
+            "name": "threshold",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Share of the track to pass, 0 to 1.",
+            "defaultValue": {
+              "value": "0.85"
+            },
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "forceState": {
+            "name": "forceState",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"hover\" | \"dragging\" | \"snapZone\" | \"processing\" | \"success\" | \"disabled\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"dragging\""
+                },
+                {
+                  "value": "\"snapZone\""
+                },
+                {
+                  "value": "\"processing\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"disabled\""
+                }
+              ]
+            },
+            "description": "Pin a visual state, for docs and tests.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlideToPayProps",
+              "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SlideToPayProps",
+                "fileName": "src/components/SlideToPay/SlideToPay.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "action": {
+          "name": "action",
+          "description": "What the slider confirms. Sets the default label.",
+          "type": {
+            "required": false,
+            "raw": "\"pay\" | \"confirm\" | \"send\" | \"swap\"",
+            "name": "enum",
+            "value": [
+              "pay",
+              "confirm",
+              "send",
+              "swap"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"pay\" | \"confirm\" | \"send\" | \"swap\""
+            },
+            "defaultValue": {
+              "summary": "'pay'"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Track label. Defaults from `action`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "processingLabel": {
+          "name": "processingLabel",
+          "description": "Label while processing.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Processing...'"
+            }
+          }
+        },
+        "successLabel": {
+          "name": "successLabel",
+          "description": "Label on success.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onComplete": {
+          "name": "onComplete",
+          "description": "Called when the thumb is released past `threshold`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Set by the parent after completion. `idle` resets the thumb.",
+          "type": {
+            "required": false,
+            "raw": "\"idle\" | \"processing\" | \"success\"",
+            "name": "enum",
+            "value": [
+              "idle",
+              "processing",
+              "success"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"idle\" | \"processing\" | \"success\""
+            },
+            "defaultValue": {
+              "summary": "'idle'"
+            }
+          }
+        },
+        "threshold": {
+          "name": "threshold",
+          "description": "Share of the track to pass, 0 to 1.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0.85"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "forceState": {
+          "name": "forceState",
+          "description": "Pin a visual state, for docs and tests.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"hover\" | \"dragging\" | \"snapZone\" | \"processing\" | \"success\" | \"disabled\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "hover",
+              "dragging",
+              "snapZone",
+              "processing",
+              "success",
+              "disabled"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"hover\" | \"dragging\" | \"snapZone\" | \"processing\" | \"success\" | \"disabled\""
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

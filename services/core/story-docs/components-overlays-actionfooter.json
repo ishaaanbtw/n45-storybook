@@ -1,0 +1,114 @@
+{
+  "components": {
+    "components-overlays-actionfooter": {
+      "id": "components-overlays-actionfooter",
+      "name": "ActionFooter",
+      "path": "./src/components/ActionFooter/ActionFooter.stories.tsx",
+      "import": "import { ActionFooter, Group, HomeIndicator, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-overlays-actionfooter--playground": {
+          "id": "components-overlays-actionfooter--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <ActionFooter\n    label=\"Continue\"\n    type=\"primary\"\n    onPress={fn()}\n    onSecondaryPress={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <ActionFooter",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Continue\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSecondaryPress",
+              "text": "\n    onSecondaryPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "type",
+                "onPress",
+                "onSecondaryPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-overlays-actionfooter--overview": {
+          "id": "components-overlays-actionfooter--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Variants\" direction=\"column\" gap={32}>\n      <Specimen label=\"Default\" style={full}><ActionFooter label=\"Continue\" /></Specimen>\n      <Specimen label=\"With arrow\" style={full}><ActionFooter label=\"Review transaction\" showRightArrow /></Specimen>\n      <Specimen label=\"With secondary\" style={full}><ActionFooter label=\"Back up now\" secondaryLabel=\"Skip for now\" /></Specimen>\n      <Specimen label=\"Disabled\" style={full}><ActionFooter label=\"Continue\" disabled /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Variants\" direction=\"column\" gap={32}>\n      <Specimen label=\"Default\" style={full}><ActionFooter label=\"Continue\" /></Specimen>\n      <Specimen label=\"With arrow\" style={full}><ActionFooter label=\"Review transaction\" showRightArrow /></Specimen>\n      <Specimen label=\"With secondary\" style={full}><ActionFooter label=\"Back up now\" secondaryLabel=\"Skip for now\" /></Specimen>\n      <Specimen label=\"Disabled\" style={full}><ActionFooter label=\"Continue\" disabled /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-overlays-actionfooter--on-screen": {
+          "id": "components-overlays-actionfooter--on-screen",
+          "name": "On Screen",
+          "snippet": "const OnScreen = () => <Phone>\n  <View style={{ height: 320, justifyContent: 'flex-end' }}>\n    <ActionFooter\n      label=\"Send 0.0026 BTC\"\n      type=\"primary\"\n      onPress={fn()}\n      onSecondaryPress={fn()}\n    />\n    <HomeIndicator />\n  </View>\n</Phone>;",
+          "template": [
+            "const OnScreen = () => <Phone>\n  <View style={{ height: 320, justifyContent: 'flex-end' }}>\n    <ActionFooter",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Send 0.0026 BTC\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n      type=\"primary\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n      onPress={fn()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSecondaryPress",
+              "text": "\n      onSecondaryPress={fn()}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "type",
+                "onPress",
+                "onSecondaryPress"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    />\n    <HomeIndicator />\n  </View>\n</Phone>;"
+          ],
+          "description": "At the bottom of a screen, above the home indicator."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

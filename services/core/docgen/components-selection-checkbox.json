@@ -1,0 +1,883 @@
+{
+  "components": {
+    "components-selection-checkbox": {
+      "id": "components-selection-checkbox",
+      "path": "./src/components/Checkbox/Checkbox.stories.tsx",
+      "name": "Checkbox",
+      "description": "Square 24px checkbox for multi-select lists (e.g. choosing accounts to import).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Checkbox",
+        "exportName": "Checkbox",
+        "filePath": "src/components/Checkbox/Checkbox.tsx",
+        "props": {
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Checked state (controlled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial state when uncontrolled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(checked: boolean) => void"
+            },
+            "description": "Called with the new checked state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the press behavior is disabled.",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name; use the text of the row it sits in.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/Checkbox/Checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/Checkbox/Checkbox.tsx"
+              }
+            ]
+          },
+          "cancelable": {
+            "name": "cancelable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether a press gesture can be interrupted by a parent gesture such as a\nscroll event. Defaults to true.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "delayHoverIn": {
+            "name": "delayHoverIn",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Duration to wait after hover in before calling `onHoverIn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "delayHoverOut": {
+            "name": "delayHoverOut",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Duration to wait after hover out before calling `onHoverOut`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "delayLongPress": {
+            "name": "delayLongPress",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Duration (in milliseconds) from `onPressIn` before `onLongPress` is called.",
+            "defaultValue": {
+              "value": "`500`"
+            },
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "hitSlop": {
+            "name": "hitSlop",
+            "required": false,
+            "type": {
+              "name": "RectOrSize | undefined"
+            },
+            "description": "Additional distance outside of this view in which a press is detected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "pressRetentionOffset": {
+            "name": "pressRetentionOffset",
+            "required": false,
+            "type": {
+              "name": "RectOrSize | undefined"
+            },
+            "description": "Additional distance outside of this view in which a touch is considered a\npress before `onPressOut` is triggered.",
+            "defaultValue": {
+              "value": "`{bottom: 30, left: 20, right: 20, top: 20}`"
+            },
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "onLayout": {
+            "name": "onLayout",
+            "required": false,
+            "type": {
+              "name": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+            },
+            "description": "Called when this view's layout changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "onHoverIn": {
+            "name": "onHoverIn",
+            "required": false,
+            "type": {
+              "name": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+            },
+            "description": "Called when the hover is activated.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "onHoverOut": {
+            "name": "onHoverOut",
+            "required": false,
+            "type": {
+              "name": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+            },
+            "description": "Called when the hover is deactivated.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "onLongPress": {
+            "name": "onLongPress",
+            "required": false,
+            "type": {
+              "name": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+            },
+            "description": "Called if the time after `onPressIn` lasts longer than `delayLongPress`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "onPressIn": {
+            "name": "onPressIn",
+            "required": false,
+            "type": {
+              "name": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+            },
+            "description": "Called immediately when a touch is engaged, before `onPressOut` and\n`onPress`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "onPressMove": {
+            "name": "onPressMove",
+            "required": false,
+            "type": {
+              "name": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+            },
+            "description": "Called when the press location moves.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "onPressOut": {
+            "name": "onPressOut",
+            "required": false,
+            "type": {
+              "name": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+            },
+            "description": "Called when a touch is released.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "blockNativeResponder": {
+            "name": "blockNativeResponder",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether to prevent any other native components from becoming responder\nwhile this pressable is responder.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "testID": {
+            "name": "testID",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Identifier used to find this view in tests.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "android_disableSound": {
+            "name": "android_disableSound",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, doesn't play Android system sound on press.",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "android_ripple": {
+            "name": "android_ripple",
+            "required": false,
+            "type": {
+              "name": "PressableAndroidRippleConfig"
+            },
+            "description": "Enables the Android ripple effect and configures its properties.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "testOnly_pressed": {
+            "name": "testOnly_pressed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Used only for documentation or testing (e.g. snapshot testing).",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          },
+          "unstable_pressDelay": {
+            "name": "unstable_pressDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Duration (in milliseconds) to wait after press down before calling\n`onPressIn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PressableBaseProps",
+              "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/react-native/types_generated/Libraries/Components/Pressable/Pressable.d.ts"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/react-native/types_generated/Libraries/Components/View/ViewAccessibility.d.ts",
+            "types": [
+              "AccessibilityPropsCore",
+              "AccessibilityPropsIOS",
+              "AccessibilityPropsAndroid"
+            ],
+            "count": 32
+          },
+          {
+            "fileName": "node_modules/react-native/types_generated/Libraries/Components/View/ViewPropTypes.d.ts",
+            "types": [
+              "PointerEventProps",
+              "GestureResponderHandlers",
+              "ViewPropsAndroid",
+              "TouchEventProps",
+              "ViewBaseProps",
+              "DirectEventProps",
+              "FocusEventProps",
+              "KeyEventProps",
+              "ViewPropsIOS"
+            ],
+            "count": 74
+          }
+        ]
+      },
+      "argTypes": {
+        "checked": {
+          "name": "checked",
+          "description": "Checked state (controlled).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "Initial state when uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called with the new checked state.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(checked: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(checked: boolean) => void"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the press behavior is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "Accessible name; use the text of the row it sits in.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        },
+        "cancelable": {
+          "name": "cancelable",
+          "description": "Whether a press gesture can be interrupted by a parent gesture such as a\nscroll event. Defaults to true.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "delayHoverIn": {
+          "name": "delayHoverIn",
+          "description": "Duration to wait after hover in before calling `onHoverIn`.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "delayHoverOut": {
+          "name": "delayHoverOut",
+          "description": "Duration to wait after hover out before calling `onHoverOut`.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "delayLongPress": {
+          "name": "delayLongPress",
+          "description": "Duration (in milliseconds) from `onPressIn` before `onLongPress` is called.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "`500`"
+            }
+          }
+        },
+        "hitSlop": {
+          "name": "hitSlop",
+          "description": "Additional distance outside of this view in which a press is detected.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RectOrSize | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "RectOrSize | undefined"
+            }
+          }
+        },
+        "pressRetentionOffset": {
+          "name": "pressRetentionOffset",
+          "description": "Additional distance outside of this view in which a touch is considered a\npress before `onPressOut` is triggered.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RectOrSize | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "RectOrSize | undefined"
+            },
+            "defaultValue": {
+              "summary": "`{bottom: 30, left: 20, right: 20, top: 20}`"
+            }
+          }
+        },
+        "onLayout": {
+          "name": "onLayout",
+          "description": "Called when this view's layout changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+            }
+          }
+        },
+        "onHoverIn": {
+          "name": "onHoverIn",
+          "description": "Called when the hover is activated.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+            }
+          }
+        },
+        "onHoverOut": {
+          "name": "onHoverOut",
+          "description": "Called when the hover is deactivated.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>) => unknown"
+            }
+          }
+        },
+        "onLongPress": {
+          "name": "onLongPress",
+          "description": "Called if the time after `onPressIn` lasts longer than `delayLongPress`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+            }
+          }
+        },
+        "onPressIn": {
+          "name": "onPressIn",
+          "description": "Called immediately when a touch is engaged, before `onPressOut` and\n`onPress`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+            }
+          }
+        },
+        "onPressMove": {
+          "name": "onPressMove",
+          "description": "Called when the press location moves.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+            }
+          }
+        },
+        "onPressOut": {
+          "name": "onPressOut",
+          "description": "Called when a touch is released.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Readonly<Omit<Readonly<{ bubbles: boolean | undefined; cancelable: boolean | undefined; currentTarget: number | ReactNativeElement; defaultPrevented: boolean | undefined; ... 11 more ...; type: string | undefined; }>, \"touchHistory\"> & { ...; }>) => unknown"
+            }
+          }
+        },
+        "blockNativeResponder": {
+          "name": "blockNativeResponder",
+          "description": "Whether to prevent any other native components from becoming responder\nwhile this pressable is responder.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "testID": {
+          "name": "testID",
+          "description": "Identifier used to find this view in tests.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "android_disableSound": {
+          "name": "android_disableSound",
+          "description": "If true, doesn't play Android system sound on press.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "android_ripple": {
+          "name": "android_ripple",
+          "description": "Enables the Android ripple effect and configures its properties.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PressableAndroidRippleConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "PressableAndroidRippleConfig"
+            }
+          }
+        },
+        "testOnly_pressed": {
+          "name": "testOnly_pressed",
+          "description": "Used only for documentation or testing (e.g. snapshot testing).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "unstable_pressDelay": {
+          "name": "unstable_pressDelay",
+          "description": "Duration (in milliseconds) to wait after press down before calling\n`onPressIn`.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

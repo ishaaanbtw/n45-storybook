@@ -1,0 +1,195 @@
+{
+  "components": {
+    "components-content-bullet-list": {
+      "id": "components-content-bullet-list",
+      "path": "./src/components/BulletList/BulletList.stories.tsx",
+      "name": "BulletList",
+      "description": "A short list with an optional heading.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BulletList",
+        "exportName": "BulletList",
+        "filePath": "src/components/BulletList/BulletList.tsx",
+        "props": {
+          "heading": {
+            "name": "heading",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Heading above the list.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletListProps",
+              "fileName": "src/components/BulletList/BulletList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListProps",
+                "fileName": "src/components/BulletList/BulletList.tsx"
+              }
+            ]
+          },
+          "showHeading": {
+            "name": "showHeading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the heading.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BulletListProps",
+              "fileName": "src/components/BulletList/BulletList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListProps",
+                "fileName": "src/components/BulletList/BulletList.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": false,
+            "type": {
+              "name": "(BulletListItemProps & { key?: string | undefined; })[]",
+              "element": {
+                "name": "BulletListItemProps & { key?: string | undefined; }"
+              }
+            },
+            "description": "Rows as data.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletListProps",
+              "fileName": "src/components/BulletList/BulletList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListProps",
+                "fileName": "src/components/BulletList/BulletList.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Or pass `<BulletListItem />` elements directly.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletListProps",
+              "fileName": "src/components/BulletList/BulletList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListProps",
+                "fileName": "src/components/BulletList/BulletList.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletListProps",
+              "fileName": "src/components/BulletList/BulletList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListProps",
+                "fileName": "src/components/BulletList/BulletList.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "heading": {
+          "name": "heading",
+          "description": "Heading above the list.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "showHeading": {
+          "name": "showHeading",
+          "description": "Show the heading.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "Rows as data.",
+          "type": {
+            "required": false,
+            "raw": "(BulletListItemProps & { key?: string | undefined; })[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BulletListItemProps & { key?: string | undefined; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(BulletListItemProps & { key?: string | undefined; })[]"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Or pass `<BulletListItem />` elements directly.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

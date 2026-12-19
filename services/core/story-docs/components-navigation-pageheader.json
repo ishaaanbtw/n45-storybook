@@ -1,0 +1,88 @@
+{
+  "components": {
+    "components-navigation-pageheader": {
+      "id": "components-navigation-pageheader",
+      "name": "PageHeader",
+      "path": "./src/components/PageHeader/PageHeader.stories.tsx",
+      "import": "import { Group, PageHeader, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-navigation-pageheader--playground": {
+          "id": "components-navigation-pageheader--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <PageHeader\n    title=\"Portfolio\"\n    leftIcon=\"scan\"\n    rightIcon=\"notification\"\n    leftLabel=\"Scan\"\n    rightLabel=\"Notifications\"\n    onLeftPress={fn()}\n    onRightPress={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <PageHeader",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Portfolio\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leftIcon",
+              "text": "\n    leftIcon=\"scan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightIcon",
+              "text": "\n    rightIcon=\"notification\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leftLabel",
+              "text": "\n    leftLabel=\"Scan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightLabel",
+              "text": "\n    rightLabel=\"Notifications\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onLeftPress",
+              "text": "\n    onLeftPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRightPress",
+              "text": "\n    onRightPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "leftIcon",
+                "rightIcon",
+                "leftLabel",
+                "rightLabel",
+                "onLeftPress",
+                "onRightPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-navigation-pageheader--overview": {
+          "id": "components-navigation-pageheader--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Actions\" direction=\"column\" gap={28}>\n      <Specimen label=\"Both sides\" style={{ alignItems: 'stretch' }}><PageHeader title=\"Portfolio\" leftIcon=\"scan\" rightIcon=\"notification\" /></Specimen>\n      <Specimen label=\"Right only\" style={{ alignItems: 'stretch' }}><PageHeader title=\"Wallets\" rightIcon=\"add\" /></Specimen>\n      <Specimen label=\"Title only\" style={{ alignItems: 'stretch' }}><PageHeader title=\"Settings\" /></Specimen>\n    </Group>\n    <Group title=\"Padding\" direction=\"column\" gap={28}>\n      <Specimen label=\"inset (20pt sides)\" style={{ alignItems: 'stretch' }}><PageHeader title=\"Portfolio\" leftIcon=\"scan\" rightIcon=\"notification\" inset /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Actions\" direction=\"column\" gap={28}>\n      <Specimen label=\"Both sides\" style={{ alignItems: 'stretch' }}><PageHeader title=\"Portfolio\" leftIcon=\"scan\" rightIcon=\"notification\" /></Specimen>\n      <Specimen label=\"Right only\" style={{ alignItems: 'stretch' }}><PageHeader title=\"Wallets\" rightIcon=\"add\" /></Specimen>\n      <Specimen label=\"Title only\" style={{ alignItems: 'stretch' }}><PageHeader title=\"Settings\" /></Specimen>\n    </Group>\n    <Group title=\"Padding\" direction=\"column\" gap={28}>\n      <Specimen label=\"inset (20pt sides)\" style={{ alignItems: 'stretch' }}><PageHeader title=\"Portfolio\" leftIcon=\"scan\" rightIcon=\"notification\" inset /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

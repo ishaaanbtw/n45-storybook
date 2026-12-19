@@ -1,0 +1,384 @@
+{
+  "components": {
+    "components-feedback-snackbar": {
+      "id": "components-feedback-snackbar",
+      "path": "./src/components/Snackbar/Snackbar.stories.tsx",
+      "name": "Snackbar",
+      "description": "Brief, non-blocking message at the bottom of the screen, e.g. \"Address copied\".\nColoured types add a left accent bar. Optional action button and close button; can auto-dismiss.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Snackbar",
+        "exportName": "Snackbar",
+        "filePath": "src/components/Snackbar/Snackbar.tsx",
+        "props": {
+          "message": {
+            "name": "message",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Message.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"info\" | \"warning\" | \"success\" | \"danger\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"danger\""
+                }
+              ]
+            },
+            "description": "Accent bar and action colour.",
+            "defaultValue": {
+              "value": "'neutral'"
+            },
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Smaller second line.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "actionLabel": {
+            "name": "actionLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Action label. Shows the action when set.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "onAction": {
+            "name": "onAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Action press.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "showClose": {
+            "name": "showClose",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the close button.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "visible": {
+            "name": "visible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shown or hidden. Animates in and out.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "duration": {
+            "name": "duration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Auto-dismiss after this many ms.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called on close or when the duration ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "message": {
+          "name": "message",
+          "description": "Message.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "Accent bar and action colour.",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"info\" | \"warning\" | \"success\" | \"danger\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "info",
+              "warning",
+              "success",
+              "danger"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"info\" | \"warning\" | \"success\" | \"danger\""
+            },
+            "defaultValue": {
+              "summary": "'neutral'"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Smaller second line.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "actionLabel": {
+          "name": "actionLabel",
+          "description": "Action label. Shows the action when set.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onAction": {
+          "name": "onAction",
+          "description": "Action press.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "showClose": {
+          "name": "showClose",
+          "description": "Show the close button.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "visible": {
+          "name": "visible",
+          "description": "Shown or hidden. Animates in and out.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "duration": {
+          "name": "duration",
+          "description": "Auto-dismiss after this many ms.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Called on close or when the duration ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

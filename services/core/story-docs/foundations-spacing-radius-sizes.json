@@ -1,0 +1,45 @@
+{
+  "components": {
+    "foundations-spacing-radius-sizes": {
+      "id": "foundations-spacing-radius-sizes",
+      "name": "Spacing,Radius&Sizes",
+      "path": "./src/foundations/Spacing.stories.tsx",
+      "import": "import { Text } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "foundations-spacing-radius-sizes--spacing": {
+          "id": "foundations-spacing-radius-sizes--spacing",
+          "name": "Spacing",
+          "snippet": "const Spacing = () => <View style={{ gap: 8 }}>{Object.entries(spacing).map(([k, v]) => <Row key={k} label={`spacing[${k}]`} value={`${v}px`}><View style={{ width: v, height: 16, backgroundColor: colors.accent.primary, borderRadius: 2 }} /></Row>)}</View>;",
+          "template": [
+            "const Spacing = () => <View style={{ gap: 8 }}>{Object.entries(spacing).map(([k, v]) => <Row key={k} label={`spacing[${k}]`} value={`${v}px`}><View style={{ width: v, height: 16, backgroundColor: colors.accent.primary, borderRadius: 2 }} /></Row>)}</View>;"
+          ]
+        },
+        "foundations-spacing-radius-sizes--radius": {
+          "id": "foundations-spacing-radius-sizes--radius",
+          "name": "Radius",
+          "snippet": "const Radius = () => <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 24 }}>{Object.entries(radius).map(([k, v]) => <View key={k} style={{ alignItems: 'center', gap: 8 }}><View style={{ width: 72, height: 72, borderRadius: Math.min(v, 36), backgroundColor: colors.surface.interactive, borderWidth: 1, borderColor: colors.border.strong }} /><Text variant=\"captionSemibold\">{`radius.${k}`}</Text><Text variant=\"captionRegular\" color={colors.text.secondary}>{v === 9999 ? 'full' : `${v}px`}</Text></View>)}</View>;",
+          "template": [
+            "const Radius = () => <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 24 }}>{Object.entries(radius).map(([k, v]) => <View key={k} style={{ alignItems: 'center', gap: 8 }}><View style={{ width: 72, height: 72, borderRadius: Math.min(v, 36), backgroundColor: colors.surface.interactive, borderWidth: 1, borderColor: colors.border.strong }} /><Text variant=\"captionSemibold\">{`radius.${k}`}</Text><Text variant=\"captionRegular\" color={colors.text.secondary}>{v === 9999 ? 'full' : `${v}px`}</Text></View>)}</View>;"
+          ]
+        },
+        "foundations-spacing-radius-sizes--icon-sizes": {
+          "id": "foundations-spacing-radius-sizes--icon-sizes",
+          "name": "Icon Sizes",
+          "snippet": "const IconSizes = () => <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 24 }}>{Object.entries(iconSize).map(([k, v]) => <View key={k} style={{ alignItems: 'center', gap: 8 }}><View style={{ width: v, height: v, backgroundColor: colors.surface.bold, borderRadius: 4 }} /><Text variant=\"captionSemibold\">{k}</Text><Text variant=\"captionRegular\" color={colors.text.secondary}>{`${v}px`}</Text></View>)}</View>;",
+          "template": [
+            "const IconSizes = () => <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 24 }}>{Object.entries(iconSize).map(([k, v]) => <View key={k} style={{ alignItems: 'center', gap: 8 }}><View style={{ width: v, height: v, backgroundColor: colors.surface.bold, borderRadius: 4 }} /><Text variant=\"captionSemibold\">{k}</Text><Text variant=\"captionRegular\" color={colors.text.secondary}>{`${v}px`}</Text></View>)}</View>;"
+          ]
+        },
+        "foundations-spacing-radius-sizes--elevation": {
+          "id": "foundations-spacing-radius-sizes--elevation",
+          "name": "Elevation",
+          "snippet": "const Elevation = () => <Row label=\"elevation.coin\" value=\"0 1 4 rgba(0,0,0,.35)\"><View style={{ width: 64, height: 64, borderRadius: 32, backgroundColor: colors.surface.interactive, ...elevation.coin }} /></Row>;",
+          "template": [
+            "const Elevation = () => <Row label=\"elevation.coin\" value=\"0 1 4 rgba(0,0,0,.35)\"><View style={{ width: 64, height: 64, borderRadius: 32, backgroundColor: colors.surface.interactive, ...elevation.coin }} /></Row>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "path": "./src/foundations/Typography.stories.tsx",
+      "name": "Typography",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/foundations/Typography.stories.tsx: (7:0)\n> 7 | const meta = {\n    | ^\n\n./src/foundations/Typography.stories.tsx:\nimport type { Meta, StoryObj } from '@storybook/react-native-web-vite';\nimport React from 'react';\nimport { View } from 'react-native';\nimport { Text } from '../components/Text';\nimport { colors, typography, typographyFigmaNames, type TypographyVariant } from '../tokens';\n\nconst meta = {\n  title: 'Foundations/Typography',\n  parameters: {\n    layout: 'padded',\n    controls: { disable: true },\n    docs: { description: { component:\n      'Two families: **Host Grotesk** for numbers, headings and labels; **Plus Jakarta Sans** for body copy, captions and overlines.\\n\\n' +\n      'Each Figma text style is a `variant` of `<Text>`:\\n\\n```tsx\\nimport { Text, colors } from \\'@n45/design-system\\';\\n<Text variant=\"headingLgBold\">Portfolio</Text>\\n<Text variant=\"bodySmRegular\" color={colors.text.secondary}>Updated just now</Text>\\n```\\n\\n' +\n      'On iOS/Android, bundle the font files named `HostGrotesk-<Weight>` and `PlusJakartaSans-<Weight>` (e.g. with expo-font); `<Text>` picks the right one.' } },\n  },\n} satisfies Meta;\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const Scale: Story = {\n  render: () => (\n    <View style={{ gap: 20 }}>\n      {(Object.keys(typography) as TypographyVariant[]).map((v) => {\n        const t = typography[v] as { fontFamily: string; fontWeight: string; fontSize: number; lineHeight?: number; letterSpacing?: number };\n        return (\n          <View key={v} style={{ flexDirection: 'row', alignItems: 'center', gap: 24, borderBottomWidth: 1, borderColor: colors.border.subtle, paddingBottom: 16 }}>\n            <View style={{ width: 240 }}>\n              <Text variant=\"captionSemibold\">{v}</Text>\n              <Text variant=\"captionRegular\" color={colors.text.secondary}>{typographyFigmaNames[v]}</Text>\n              <Text variant=\"captionRegular\" color={colors.text.tertiary}>{`${t.fontFamily} ${t.fontWeight} · ${t.fontSize}/${t.lineHeight ?? 'auto'}${t.letterSpacing ? ` · ${t.letterSpacing}` : ''}`}</Text>\n            </View>\n            <Text variant={v} style={{ flex: 1 }}>{v.startsWith('numeric') ? '$12,480.50' : 'Your keys, your crypto'}</Text>\n          </View>\n        );\n      })}\n    </View>\n  ),\n};\n"
+      }
+    }
+  }
+}

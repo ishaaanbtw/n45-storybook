@@ -1,0 +1,74 @@
+{
+  "components": {
+    "components-payments-address-field": {
+      "id": "components-payments-address-field",
+      "name": "AddressField",
+      "path": "./src/components/AddressField/AddressField.stories.tsx",
+      "import": "import { AddressField, Group, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-payments-address-field--playground": {
+          "id": "components-payments-address-field--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <AddressField\n    address=\"bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh\"\n    label=\"Your Bitcoin address\"\n    network=\"Bitcoin network\"\n    display=\"wrap\"\n    onCopy={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <AddressField",
+            {
+              "kind": "attr",
+              "arg": "address",
+              "text": "\n    address=\"bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Your Bitcoin address\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "network",
+              "text": "\n    network=\"Bitcoin network\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "display",
+              "text": "\n    display=\"wrap\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCopy",
+              "text": "\n    onCopy={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "address",
+                "label",
+                "network",
+                "display",
+                "onCopy"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-payments-address-field--overview": {
+          "id": "components-payments-address-field--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Display\" direction=\"column\" gap={24}>\n      <Specimen label=\"Wrapped\" style={{ alignItems: 'stretch' }}><AddressField address={address} network=\"Bitcoin network\" onCopy={fn()} /></Specimen>\n      <Specimen label=\"Middle-truncated\" style={{ alignItems: 'stretch' }}><AddressField address={address} display=\"middle\" network=\"Bitcoin network\" onCopy={fn()} /></Specimen>\n      <Specimen label=\"No network, no copy\" style={{ alignItems: 'stretch' }}><AddressField address={address} display=\"middle\" /></Specimen>\n    </Group>\n    <Group title=\"States\" direction=\"column\" gap={24}>\n      <Specimen label=\"Copied\" style={{ alignItems: 'stretch' }}><AddressField address={address} network=\"Bitcoin network\" onCopy={fn()} forceCopied /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Display\" direction=\"column\" gap={24}>\n      <Specimen label=\"Wrapped\" style={{ alignItems: 'stretch' }}><AddressField address={address} network=\"Bitcoin network\" onCopy={fn()} /></Specimen>\n      <Specimen label=\"Middle-truncated\" style={{ alignItems: 'stretch' }}><AddressField address={address} display=\"middle\" network=\"Bitcoin network\" onCopy={fn()} /></Specimen>\n      <Specimen label=\"No network, no copy\" style={{ alignItems: 'stretch' }}><AddressField address={address} display=\"middle\" /></Specimen>\n    </Group>\n    <Group title=\"States\" direction=\"column\" gap={24}>\n      <Specimen label=\"Copied\" style={{ alignItems: 'stretch' }}><AddressField address={address} network=\"Bitcoin network\" onCopy={fn()} forceCopied /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

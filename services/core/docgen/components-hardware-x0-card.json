@@ -1,0 +1,223 @@
+{
+  "components": {
+    "components-hardware-x0-card": {
+      "id": "components-hardware-x0-card",
+      "path": "./src/components/X0Card/X0Card.stories.tsx",
+      "name": "X0Card",
+      "description": "One Cypherock X0 card, drawn at its true proportions with its number. Used in card-tap,\nbackup and verification flows to show which card is filled, pending, correct or wrong.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "X0Card",
+        "exportName": "X0Card",
+        "filePath": "src/components/X0Card/X0Card.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"filled\" | \"unfilled\" | \"correct\" | \"incorrect\" | \"loading\"",
+              "value": [
+                {
+                  "value": "\"filled\""
+                },
+                {
+                  "value": "\"unfilled\""
+                },
+                {
+                  "value": "\"correct\""
+                },
+                {
+                  "value": "\"incorrect\""
+                },
+                {
+                  "value": "\"loading\""
+                }
+              ]
+            },
+            "description": "Card state.",
+            "defaultValue": {
+              "value": "'filled'"
+            },
+            "parent": {
+              "name": "X0CardProps",
+              "fileName": "src/components/X0Card/X0Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "X0CardProps",
+                "fileName": "src/components/X0Card/X0Card.tsx"
+              }
+            ]
+          },
+          "number": {
+            "name": "number",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Card number printed top-left (1–4).",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "X0CardProps",
+              "fileName": "src/components/X0Card/X0Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "X0CardProps",
+                "fileName": "src/components/X0Card/X0Card.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Width in px. Height follows the card's true ratio.",
+            "defaultValue": {
+              "value": "120.31"
+            },
+            "parent": {
+              "name": "X0CardProps",
+              "fileName": "src/components/X0Card/X0Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "X0CardProps",
+                "fileName": "src/components/X0Card/X0Card.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Screen-reader label. Defaults to \"X0 card 2, loading\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "X0CardProps",
+              "fileName": "src/components/X0Card/X0Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "X0CardProps",
+                "fileName": "src/components/X0Card/X0Card.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "X0CardProps",
+              "fileName": "src/components/X0Card/X0Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "X0CardProps",
+                "fileName": "src/components/X0Card/X0Card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "Card state.",
+          "type": {
+            "required": false,
+            "raw": "\"filled\" | \"unfilled\" | \"correct\" | \"incorrect\" | \"loading\"",
+            "name": "enum",
+            "value": [
+              "filled",
+              "unfilled",
+              "correct",
+              "incorrect",
+              "loading"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"filled\" | \"unfilled\" | \"correct\" | \"incorrect\" | \"loading\""
+            },
+            "defaultValue": {
+              "summary": "'filled'"
+            }
+          }
+        },
+        "number": {
+          "name": "number",
+          "description": "Card number printed top-left (1–4).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Width in px. Height follows the card's true ratio.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "120.31"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "Screen-reader label. Defaults to \"X0 card 2, loading\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

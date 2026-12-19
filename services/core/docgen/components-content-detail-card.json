@@ -1,0 +1,232 @@
+{
+  "components": {
+    "components-content-detail-card": {
+      "id": "components-content-detail-card",
+      "path": "./src/components/DetailCard/DetailCard.stories.tsx",
+      "name": "DetailCard",
+      "description": "A card of transaction details with an optional personal note.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DetailCard",
+        "exportName": "DetailCard",
+        "filePath": "src/components/DetailCard/DetailCard.tsx",
+        "props": {
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "DetailCardRow[]",
+              "element": {
+                "name": "DetailCardRow"
+              }
+            },
+            "description": "Label and value rows.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DetailCardProps",
+              "fileName": "src/components/DetailCard/DetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DetailCardProps",
+                "fileName": "src/components/DetailCard/DetailCard.tsx"
+              }
+            ]
+          },
+          "note": {
+            "name": "note",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Personal note. Omit to hide it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DetailCardProps",
+              "fileName": "src/components/DetailCard/DetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DetailCardProps",
+                "fileName": "src/components/DetailCard/DetailCard.tsx"
+              }
+            ]
+          },
+          "noteLabel": {
+            "name": "noteLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Note section label.",
+            "defaultValue": {
+              "value": "'Personal Note'"
+            },
+            "parent": {
+              "name": "DetailCardProps",
+              "fileName": "src/components/DetailCard/DetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DetailCardProps",
+                "fileName": "src/components/DetailCard/DetailCard.tsx"
+              }
+            ]
+          },
+          "onEditNote": {
+            "name": "onEditNote",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Shows an edit button on the note.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DetailCardProps",
+              "fileName": "src/components/DetailCard/DetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DetailCardProps",
+                "fileName": "src/components/DetailCard/DetailCard.tsx"
+              }
+            ]
+          },
+          "inset": {
+            "name": "inset",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Adds the standard 20pt (`spacing[5]`) horizontal padding inside the card. Default `false`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DetailCardProps",
+              "fileName": "src/components/DetailCard/DetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DetailCardProps",
+                "fileName": "src/components/DetailCard/DetailCard.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DetailCardProps",
+              "fileName": "src/components/DetailCard/DetailCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DetailCardProps",
+                "fileName": "src/components/DetailCard/DetailCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "rows": {
+          "name": "rows",
+          "description": "Label and value rows.",
+          "type": {
+            "required": true,
+            "raw": "DetailCardRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DetailCardRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "DetailCardRow[]"
+            }
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "Personal note. Omit to hide it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "noteLabel": {
+          "name": "noteLabel",
+          "description": "Note section label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Personal Note'"
+            }
+          }
+        },
+        "onEditNote": {
+          "name": "onEditNote",
+          "description": "Shows an edit button on the note.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "inset": {
+          "name": "inset",
+          "description": "Adds the standard 20pt (`spacing[5]`) horizontal padding inside the card. Default `false`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

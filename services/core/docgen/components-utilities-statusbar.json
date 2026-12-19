@@ -1,0 +1,127 @@
+{
+  "components": {
+    "components-utilities-statusbar": {
+      "id": "components-utilities-statusbar",
+      "path": "./src/components/StatusBar/StatusBar.stories.tsx",
+      "name": "StatusBar",
+      "description": "iOS status bar (time, cellular, Wi-Fi, battery) for mockups and Storybook screens.\nNot for production apps: the OS draws the real one.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatusBar",
+        "exportName": "StatusBar",
+        "filePath": "src/components/StatusBar/StatusBar.tsx",
+        "props": {
+          "time": {
+            "name": "time",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Clock text.",
+            "defaultValue": {
+              "value": "'9:41'"
+            },
+            "parent": {
+              "name": "StatusBarProps",
+              "fileName": "src/components/StatusBar/StatusBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StatusBarProps",
+                "fileName": "src/components/StatusBar/StatusBar.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Colour of the time and glyphs.",
+            "defaultValue": {
+              "value": "\"#f5f5f5\""
+            },
+            "parent": {
+              "name": "StatusBarProps",
+              "fileName": "src/components/StatusBar/StatusBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StatusBarProps",
+                "fileName": "src/components/StatusBar/StatusBar.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatusBarProps",
+              "fileName": "src/components/StatusBar/StatusBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "StatusBarProps",
+                "fileName": "src/components/StatusBar/StatusBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "time": {
+          "name": "time",
+          "description": "Clock text.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'9:41'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Colour of the time and glyphs.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"#f5f5f5\""
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

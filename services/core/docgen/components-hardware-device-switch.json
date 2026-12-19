@@ -1,0 +1,215 @@
+{
+  "components": {
+    "components-hardware-device-switch": {
+      "id": "components-hardware-device-switch",
+      "path": "./src/components/DeviceSwitch/DeviceSwitch.stories.tsx",
+      "name": "DeviceSwitch",
+      "description": "Device glyph button in the onboarding device picker: X1 Vault or X0 cards in a glass pill.\nFor a connection status use DeviceIndicator instead.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DeviceSwitch",
+        "exportName": "DeviceSwitch",
+        "filePath": "src/components/DeviceSwitch/DeviceSwitch.tsx",
+        "props": {
+          "device": {
+            "name": "device",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"x1\" | \"x0\"",
+              "value": [
+                {
+                  "value": "\"x1\""
+                },
+                {
+                  "value": "\"x0\""
+                }
+              ]
+            },
+            "description": "Device shown: X1 Vault or X0 cards.",
+            "defaultValue": {
+              "value": "'x1'"
+            },
+            "parent": {
+              "name": "DeviceSwitchProps",
+              "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceSwitchProps",
+                "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+              }
+            ]
+          },
+          "onPress": {
+            "name": "onPress",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when pressed, e.g. to switch to the other device.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DeviceSwitchProps",
+              "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceSwitchProps",
+                "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Screen-reader label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DeviceSwitchProps",
+              "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceSwitchProps",
+                "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+              }
+            ]
+          },
+          "forceState": {
+            "name": "forceState",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"pressed\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"pressed\""
+                }
+              ]
+            },
+            "description": "Pin a visual state, for docs and tests.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DeviceSwitchProps",
+              "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceSwitchProps",
+                "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DeviceSwitchProps",
+              "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceSwitchProps",
+                "fileName": "src/components/DeviceSwitch/DeviceSwitch.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "device": {
+          "name": "device",
+          "description": "Device shown: X1 Vault or X0 cards.",
+          "type": {
+            "required": false,
+            "raw": "\"x1\" | \"x0\"",
+            "name": "enum",
+            "value": [
+              "x1",
+              "x0"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"x1\" | \"x0\""
+            },
+            "defaultValue": {
+              "summary": "'x1'"
+            }
+          }
+        },
+        "onPress": {
+          "name": "onPress",
+          "description": "Called when pressed, e.g. to switch to the other device.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "Screen-reader label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "forceState": {
+          "name": "forceState",
+          "description": "Pin a visual state, for docs and tests.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"pressed\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "pressed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"pressed\""
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

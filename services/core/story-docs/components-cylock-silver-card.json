@@ -1,0 +1,67 @@
+{
+  "components": {
+    "components-cylock-silver-card": {
+      "id": "components-cylock-silver-card",
+      "name": "CyLockSilverCard",
+      "path": "./src/components/CyLockSilverCard/CyLockSilverCard.stories.tsx",
+      "import": "import { CyLockSilverCard, Group, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-cylock-silver-card--playground": {
+          "id": "components-cylock-silver-card--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <CyLockSilverCard number={2} width={124} orientation=\"portrait\" shadow />\n);",
+          "template": [
+            "const Playground = () => (\n  <CyLockSilverCard",
+            {
+              "kind": "attr",
+              "arg": "number",
+              "text": " number={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={124}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": " orientation=\"portrait\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shadow",
+              "text": " shadow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "number",
+                "width",
+                "orientation",
+                "shadow"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-cylock-silver-card--overview": {
+          "id": "components-cylock-silver-card--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"The four cards\" gap={20}>\n      {([1, 2, 3, 4] as const).map((n) => <CyLockSilverCard key={n} number={n} width={88} />)}\n    </Group>\n    <Group title=\"Sizes in use\" gap={32}>\n      <Specimen label=\"Hero\"><CyLockSilverCard number={2} width={124} /></Specimen>\n      <Specimen label=\"Identity\"><CyLockSilverCard number={2} width={62} shadowOpacity={0.45} /></Specimen>\n      <Specimen label=\"Row\"><CyLockSilverCard number={2} width={48} orientation=\"landscape\" shadowOpacity={0.5} /></Specimen>\n      <Specimen label=\"Attempt\"><CyLockSilverCard number={2} width={26} /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"The four cards\" gap={20}>\n      {([1, 2, 3, 4] as const).map((n) => <CyLockSilverCard key={n} number={n} width={88} />)}\n    </Group>\n    <Group title=\"Sizes in use\" gap={32}>\n      <Specimen label=\"Hero\"><CyLockSilverCard number={2} width={124} /></Specimen>\n      <Specimen label=\"Identity\"><CyLockSilverCard number={2} width={62} shadowOpacity={0.45} /></Specimen>\n      <Specimen label=\"Row\"><CyLockSilverCard number={2} width={48} orientation=\"landscape\" shadowOpacity={0.5} /></Specimen>\n      <Specimen label=\"Attempt\"><CyLockSilverCard number={2} width={26} /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

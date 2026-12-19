@@ -1,0 +1,60 @@
+{
+  "components": {
+    "components-feedback-emptystate": {
+      "id": "components-feedback-emptystate",
+      "name": "EmptyState",
+      "path": "./src/components/EmptyState/EmptyState.stories.tsx",
+      "import": "import { EmptyState, Group, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-feedback-emptystate--playground": {
+          "id": "components-feedback-emptystate--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <EmptyState type=\"assets\" onAction={fn()} showAction />\n);",
+          "template": [
+            "const Playground = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"assets\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAction",
+              "text": " onAction={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showAction",
+              "text": " showAction",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "onAction",
+                "showAction"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-feedback-emptystate--overview": {
+          "id": "components-feedback-emptystate--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\">\n      <Specimen label=\"Assets\" style={card}><EmptyState type=\"assets\" /></Specimen>\n      <Specimen label=\"Wallets\" style={card}><EmptyState type=\"wallets\" /></Specimen>\n    </Group>\n    <Group title=\"Custom copy\">\n      <Specimen label=\"Activity\" style={card}>\n        <EmptyState title=\"No transactions\" description={'Your activity will\\nshow up here'} actionLabel=\"Receive\" actionIcon=\"arrow_down\" />\n      </Specimen>\n      <Specimen label=\"Without action\" style={card}><EmptyState type=\"wallets\" showAction={false} /></Specimen>\n    </Group>\n    <Group title=\"Fills its container\">\n      <Specimen label=\"335pt content area\" style={{ width: 335 }}><EmptyState type=\"assets\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\">\n      <Specimen label=\"Assets\" style={card}><EmptyState type=\"assets\" /></Specimen>\n      <Specimen label=\"Wallets\" style={card}><EmptyState type=\"wallets\" /></Specimen>\n    </Group>\n    <Group title=\"Custom copy\">\n      <Specimen label=\"Activity\" style={card}>\n        <EmptyState title=\"No transactions\" description={'Your activity will\\nshow up here'} actionLabel=\"Receive\" actionIcon=\"arrow_down\" />\n      </Specimen>\n      <Specimen label=\"Without action\" style={card}><EmptyState type=\"wallets\" showAction={false} /></Specimen>\n    </Group>\n    <Group title=\"Fills its container\">\n      <Specimen label=\"335pt content area\" style={{ width: 335 }}><EmptyState type=\"assets\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

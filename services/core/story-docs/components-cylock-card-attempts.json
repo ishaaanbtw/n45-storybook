@@ -1,0 +1,74 @@
+{
+  "components": {
+    "components-cylock-card-attempts": {
+      "id": "components-cylock-card-attempts",
+      "name": "CyLockCardAttempts",
+      "path": "./src/components/CyLockCardAttempts/CyLockCardAttempts.stories.tsx",
+      "import": "import { CyLockCardAttempts, Group, Phone, Showcase } from '@n45/design-system';",
+      "stories": {
+        "components-cylock-card-attempts--playground": {
+          "id": "components-cylock-card-attempts--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <CyLockCardAttempts heading=\"Attempts on your cards\" />\n);",
+          "template": [
+            "const Playground = () => (\n  <CyLockCardAttempts",
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": " heading=\"Attempts on your cards\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-cylock-card-attempts--overview": {
+          "id": "components-cylock-card-attempts--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"One card is low\" direction=\"column\">\n      <CyLockCardAttempts />\n    </Group>\n    <Group title=\"After a wrong PIN\" direction=\"column\">\n      <CyLockCardAttempts heading=\"Card 2 has 2 attempts left\" cards={[{ attempts: 3 }, { attempts: 2, highlight: true }, { attempts: 3 }, { attempts: 3 }]} />\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"One card is low\" direction=\"column\">\n      <CyLockCardAttempts />\n    </Group>\n    <Group title=\"After a wrong PIN\" direction=\"column\">\n      <CyLockCardAttempts heading=\"Card 2 has 2 attempts left\" cards={[{ attempts: 3 }, { attempts: 2, highlight: true }, { attempts: 3 }, { attempts: 3 }]} />\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-cylock-card-attempts--interactive": {
+          "id": "components-cylock-card-attempts--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => {\n  const [sel, setSel] = useState<CyLockCardNumber>(1);\n  const attempts = [1, 3, 2, 3] as const;\n  return (\n    <CyLockCardAttempts\n      heading=\"Attempts on your cards\"\n      cards={attempts.map((a, i) => ({ attempts: a, highlight: i + 1 === sel }))}\n      onCardPress={setSel}\n    />\n  );\n};",
+          "template": [
+            "const Interactive = () => {\n  const [sel, setSel] = useState<CyLockCardNumber>(1);\n  const attempts = [1, 3, 2, 3] as const;\n  return (\n    <CyLockCardAttempts",
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": "\n      heading=\"Attempts on your cards\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cards",
+                "onCardPress",
+                "heading"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      cards={attempts.map((a, i) => ({ attempts: a, highlight: i + 1 === sel }))}\n      onCardPress={setSel}\n    />\n  );\n};"
+          ],
+          "description": "Tap a card to highlight it."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

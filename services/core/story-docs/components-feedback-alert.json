@@ -1,0 +1,81 @@
+{
+  "components": {
+    "components-feedback-alert": {
+      "id": "components-feedback-alert",
+      "name": "Alert",
+      "path": "./src/components/Alert/Alert.stories.tsx",
+      "import": "import { Alert, Group, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "components-feedback-alert--playground": {
+          "id": "components-feedback-alert--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Alert\n    type=\"inline\"\n    status=\"info\"\n    message=\"Back up your PIN somewhere safe.\"\n    title=\"New wallet setup\"\n    emphasis=\"Wallet names cannot be changed once created.\"\n    showEmphasis\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"inline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"info\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "message",
+              "text": "\n    message=\"Back up your PIN somewhere safe.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"New wallet setup\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emphasis",
+              "text": "\n    emphasis=\"Wallet names cannot be changed once created.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showEmphasis",
+              "text": "\n    showEmphasis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "status",
+                "message",
+                "title",
+                "emphasis",
+                "showEmphasis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-feedback-alert--overview": {
+          "id": "components-feedback-alert--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Status\" direction=\"column\" gap={24}>\n      <Specimen label=\"Info\" style={full}><Alert status=\"info\" message=\"Network fees are higher than usual.\" /></Specimen>\n      <Specimen label=\"Warning\" style={full}><Alert status=\"warning\" message=\"Back up your PIN somewhere safe.\" /></Specimen>\n      <Specimen label=\"Success\" style={full}><Alert status=\"success\" message=\"Wallet backed up on all 4 cards.\" /></Specimen>\n      <Specimen label=\"Error\" style={full}><Alert status=\"error\" message=\"Card 2 could not be read. Try again.\" /></Specimen>\n      <Specimen label=\"Neutral\" style={full}><Alert status=\"neutral\" message=\"Prices update every 30 seconds.\" /></Specimen>\n    </Group>\n    <Group title=\"Cards\" direction=\"column\" gap={24}>\n      <Specimen label=\"Card\" style={full}>\n        <Alert type=\"card\" message=\"You are about to create a new wallet on your X0 cards.\" emphasis=\"Wallet names cannot be changed once created.\" />\n      </Specimen>\n      <Specimen label=\"Card with title\" style={full}>\n        <Alert type=\"cardWithTitle\" title=\"New wallet setup\" message=\"You are about to create a new wallet on your X0 cards.\" emphasis=\"Wallet names cannot be changed once created.\" />\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Status\" direction=\"column\" gap={24}>\n      <Specimen label=\"Info\" style={full}><Alert status=\"info\" message=\"Network fees are higher than usual.\" /></Specimen>\n      <Specimen label=\"Warning\" style={full}><Alert status=\"warning\" message=\"Back up your PIN somewhere safe.\" /></Specimen>\n      <Specimen label=\"Success\" style={full}><Alert status=\"success\" message=\"Wallet backed up on all 4 cards.\" /></Specimen>\n      <Specimen label=\"Error\" style={full}><Alert status=\"error\" message=\"Card 2 could not be read. Try again.\" /></Specimen>\n      <Specimen label=\"Neutral\" style={full}><Alert status=\"neutral\" message=\"Prices update every 30 seconds.\" /></Specimen>\n    </Group>\n    <Group title=\"Cards\" direction=\"column\" gap={24}>\n      <Specimen label=\"Card\" style={full}>\n        <Alert type=\"card\" message=\"You are about to create a new wallet on your X0 cards.\" emphasis=\"Wallet names cannot be changed once created.\" />\n      </Specimen>\n      <Specimen label=\"Card with title\" style={full}>\n        <Alert type=\"cardWithTitle\" title=\"New wallet setup\" message=\"You are about to create a new wallet on your X0 cards.\" emphasis=\"Wallet names cannot be changed once created.\" />\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

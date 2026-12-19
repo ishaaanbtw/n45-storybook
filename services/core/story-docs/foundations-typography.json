@@ -1,0 +1,21 @@
+{
+  "components": {
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "Typography",
+      "path": "./src/foundations/Typography.stories.tsx",
+      "import": "import { Text } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "foundations-typography--scale": {
+          "id": "foundations-typography--scale",
+          "name": "Scale",
+          "snippet": "const Scale = () => (\n  <View style={{ gap: 20 }}>\n    {(Object.keys(typography) as TypographyVariant[]).map((v) => {\n      const t = typography[v] as { fontFamily: string; fontWeight: string; fontSize: number; lineHeight?: number; letterSpacing?: number };\n      return (\n        <View key={v} style={{ flexDirection: 'row', alignItems: 'center', gap: 24, borderBottomWidth: 1, borderColor: colors.border.subtle, paddingBottom: 16 }}>\n          <View style={{ width: 240 }}>\n            <Text variant=\"captionSemibold\">{v}</Text>\n            <Text variant=\"captionRegular\" color={colors.text.secondary}>{typographyFigmaNames[v]}</Text>\n            <Text variant=\"captionRegular\" color={colors.text.tertiary}>{`${t.fontFamily} ${t.fontWeight} · ${t.fontSize}/${t.lineHeight ?? 'auto'}${t.letterSpacing ? ` · ${t.letterSpacing}` : ''}`}</Text>\n          </View>\n          <Text variant={v} style={{ flex: 1 }}>{v.startsWith('numeric') ? '$12,480.50' : 'Your keys, your crypto'}</Text>\n        </View>\n      );\n    })}\n  </View>\n);",
+          "template": [
+            "const Scale = () => (\n  <View style={{ gap: 20 }}>\n    {(Object.keys(typography) as TypographyVariant[]).map((v) => {\n      const t = typography[v] as { fontFamily: string; fontWeight: string; fontSize: number; lineHeight?: number; letterSpacing?: number };\n      return (\n        <View key={v} style={{ flexDirection: 'row', alignItems: 'center', gap: 24, borderBottomWidth: 1, borderColor: colors.border.subtle, paddingBottom: 16 }}>\n          <View style={{ width: 240 }}>\n            <Text variant=\"captionSemibold\">{v}</Text>\n            <Text variant=\"captionRegular\" color={colors.text.secondary}>{typographyFigmaNames[v]}</Text>\n            <Text variant=\"captionRegular\" color={colors.text.tertiary}>{`${t.fontFamily} ${t.fontWeight} · ${t.fontSize}/${t.lineHeight ?? 'auto'}${t.letterSpacing ? ` · ${t.letterSpacing}` : ''}`}</Text>\n          </View>\n          <Text variant={v} style={{ flex: 1 }}>{v.startsWith('numeric') ? '$12,480.50' : 'Your keys, your crypto'}</Text>\n        </View>\n      );\n    })}\n  </View>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

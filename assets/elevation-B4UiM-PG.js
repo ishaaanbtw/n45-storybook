@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-CRPlNszT.js";var t;function n(){return(n=e((()=>{t={coin:{shadowColor:`#000000`,shadowOpacity:.35,shadowRadius:4,shadowOffset:{width:0,height:1},elevation:2}}})))()}export{n,t};

@@ -1,0 +1,181 @@
+{
+  "components": {
+    "components-cylock-card-identity": {
+      "id": "components-cylock-card-identity",
+      "path": "./src/components/CyLockCardIdentity/CyLockCardIdentity.stories.tsx",
+      "name": "CyLockCardIdentity",
+      "description": "The card being asked for in CyLock flows: X0 card art, lock, card label and guidance.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockCardIdentity",
+        "exportName": "CyLockCardIdentity",
+        "filePath": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx",
+        "props": {
+          "cardNumber": {
+            "name": "cardNumber",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                }
+              ]
+            },
+            "description": "Which X0 card is being asked for (1-4). Sets the card art number.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "CyLockCardIdentityProps",
+              "fileName": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardIdentityProps",
+                "fileName": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx"
+              }
+            ]
+          },
+          "cardLabel": {
+            "name": "cardLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Card name next to the lock. Defaults to \"Card 2\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardIdentityProps",
+              "fileName": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardIdentityProps",
+                "fileName": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx"
+              }
+            ]
+          },
+          "supportingCopy": {
+            "name": "supportingCopy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Guidance under the name.",
+            "defaultValue": {
+              "value": "'Unlock with this card only'"
+            },
+            "parent": {
+              "name": "CyLockCardIdentityProps",
+              "fileName": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardIdentityProps",
+                "fileName": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardIdentityProps",
+              "fileName": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardIdentityProps",
+                "fileName": "src/components/CyLockCardIdentity/CyLockCardIdentity.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "cardNumber": {
+          "name": "cardNumber",
+          "description": "Which X0 card is being asked for (1-4). Sets the card art number.",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "cardLabel": {
+          "name": "cardLabel",
+          "description": "Card name next to the lock. Defaults to \"Card 2\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "supportingCopy": {
+          "name": "supportingCopy",
+          "description": "Guidance under the name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Unlock with this card only'"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

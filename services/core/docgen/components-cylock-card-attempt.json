@@ -1,0 +1,273 @@
+{
+  "components": {
+    "components-cylock-card-attempt": {
+      "id": "components-cylock-card-attempt",
+      "path": "./src/components/CyLockCardAttempt/CyLockCardAttempt.stories.tsx",
+      "name": "CyLockCardAttempt",
+      "description": "One card in the \"Attempts on your cards\" strip: card art, attempts-left dots and label.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockCardAttempt",
+        "exportName": "CyLockCardAttempt",
+        "filePath": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx",
+        "props": {
+          "cardNumber": {
+            "name": "cardNumber",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                }
+              ]
+            },
+            "description": "Which X0 card (1-4). Sets the card art number.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "CyLockCardAttemptProps",
+              "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptProps",
+                "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label under the card. Defaults to \"Card 1\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardAttemptProps",
+              "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptProps",
+                "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+              }
+            ]
+          },
+          "attempts": {
+            "name": "attempts",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "0 | 1 | 2 | 3",
+              "value": [
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                }
+              ]
+            },
+            "description": "PIN attempts left on this card.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "CyLockCardAttemptProps",
+              "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptProps",
+                "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+              }
+            ]
+          },
+          "highlight": {
+            "name": "highlight",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Highlight the card the message is about.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CyLockCardAttemptProps",
+              "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptProps",
+                "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+              }
+            ]
+          },
+          "onPress": {
+            "name": "onPress",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Makes the tile tappable.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardAttemptProps",
+              "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptProps",
+                "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardAttemptProps",
+              "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptProps",
+                "fileName": "src/components/CyLockCardAttempt/CyLockCardAttempt.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "cardNumber": {
+          "name": "cardNumber",
+          "description": "Which X0 card (1-4). Sets the card art number.",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Label under the card. Defaults to \"Card 1\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "attempts": {
+          "name": "attempts",
+          "description": "PIN attempts left on this card.",
+          "type": {
+            "required": false,
+            "raw": "0 | 1 | 2 | 3",
+            "name": "enum",
+            "value": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "0 | 1 | 2 | 3"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "highlight": {
+          "name": "highlight",
+          "description": "Highlight the card the message is about.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onPress": {
+          "name": "onPress",
+          "description": "Makes the tile tappable.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

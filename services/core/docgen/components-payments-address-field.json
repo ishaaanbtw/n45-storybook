@@ -1,0 +1,344 @@
+{
+  "components": {
+    "components-payments-address-field": {
+      "id": "components-payments-address-field",
+      "path": "./src/components/AddressField/AddressField.stories.tsx",
+      "name": "AddressField",
+      "description": "Shows a receive address with a copy button that briefly confirms \"Copied\".\nUse it under a `QRCode` on Receive screens, or anywhere a user must copy an address.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AddressField",
+        "exportName": "AddressField",
+        "filePath": "src/components/AddressField/AddressField.tsx",
+        "props": {
+          "address": {
+            "name": "address",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Crypto address to show.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label above the address. Default `Address`.",
+            "defaultValue": {
+              "value": "'Address'"
+            },
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          },
+          "network": {
+            "name": "network",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Network caption under the address, e.g. `Bitcoin network`. Omit to hide it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          },
+          "display": {
+            "name": "display",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"wrap\" | \"middle\"",
+              "value": [
+                {
+                  "value": "\"wrap\""
+                },
+                {
+                  "value": "\"middle\""
+                }
+              ]
+            },
+            "description": "`wrap` shows the whole address over several lines; `middle` shortens it to one line (`bc1qxy…0wlh`). Default `wrap`.",
+            "defaultValue": {
+              "value": "'wrap'"
+            },
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          },
+          "truncateChars": {
+            "name": "truncateChars",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Characters kept on each side when `display=\"middle\"`. Default 8.",
+            "defaultValue": {
+              "value": "8"
+            },
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          },
+          "onCopy": {
+            "name": "onCopy",
+            "required": false,
+            "type": {
+              "name": "(address: string) => void"
+            },
+            "description": "Called with the address when copy is pressed. Do the clipboard write here. Omit to hide the copy button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          },
+          "copiedDuration": {
+            "name": "copiedDuration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "How long the \"Copied\" confirmation stays, in ms. Default 1500.",
+            "defaultValue": {
+              "value": "1500"
+            },
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          },
+          "forceCopied": {
+            "name": "forceCopied",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Pin the copy button in its copied state (for docs and visual tests).",
+            "defaultValue": null,
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AddressFieldProps",
+              "fileName": "src/components/AddressField/AddressField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AddressFieldProps",
+                "fileName": "src/components/AddressField/AddressField.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "address": {
+          "name": "address",
+          "description": "Crypto address to show.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Label above the address. Default `Address`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Address'"
+            }
+          }
+        },
+        "network": {
+          "name": "network",
+          "description": "Network caption under the address, e.g. `Bitcoin network`. Omit to hide it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "display": {
+          "name": "display",
+          "description": "`wrap` shows the whole address over several lines; `middle` shortens it to one line (`bc1qxy…0wlh`). Default `wrap`.",
+          "type": {
+            "required": false,
+            "raw": "\"wrap\" | \"middle\"",
+            "name": "enum",
+            "value": [
+              "wrap",
+              "middle"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"wrap\" | \"middle\""
+            },
+            "defaultValue": {
+              "summary": "'wrap'"
+            }
+          }
+        },
+        "truncateChars": {
+          "name": "truncateChars",
+          "description": "Characters kept on each side when `display=\"middle\"`. Default 8.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            }
+          }
+        },
+        "onCopy": {
+          "name": "onCopy",
+          "description": "Called with the address when copy is pressed. Do the clipboard write here. Omit to hide the copy button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(address: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(address: string) => void"
+            }
+          }
+        },
+        "copiedDuration": {
+          "name": "copiedDuration",
+          "description": "How long the \"Copied\" confirmation stays, in ms. Default 1500.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1500"
+            }
+          }
+        },
+        "forceCopied": {
+          "name": "forceCopied",
+          "description": "Pin the copy button in its copied state (for docs and visual tests).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

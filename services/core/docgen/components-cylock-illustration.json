@@ -1,0 +1,148 @@
+{
+  "components": {
+    "components-cylock-illustration": {
+      "id": "components-cylock-illustration",
+      "path": "./src/components/CyLockIllustration/CyLockIllustration.stories.tsx",
+      "name": "CyLockIllustration",
+      "description": "CyLock illustrations in the silver glass X0 style: Locked, Waiting, Ready, Unlocked and a 40px Mini glyph.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockIllustration",
+        "exportName": "CyLockIllustration",
+        "filePath": "src/components/CyLockIllustration/CyLockIllustration.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"locked\" | \"waiting\" | \"ready\" | \"unlocked\" | \"mini\"",
+              "value": [
+                {
+                  "value": "\"locked\""
+                },
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"ready\""
+                },
+                {
+                  "value": "\"unlocked\""
+                },
+                {
+                  "value": "\"mini\""
+                }
+              ]
+            },
+            "description": "Which moment of the CyLock journey to show.",
+            "defaultValue": {
+              "value": "'locked'"
+            },
+            "parent": {
+              "name": "CyLockIllustrationProps",
+              "fileName": "src/components/CyLockIllustration/CyLockIllustration.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockIllustrationProps",
+                "fileName": "src/components/CyLockIllustration/CyLockIllustration.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Width in px. Height keeps the art's ratio.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockIllustrationProps",
+              "fileName": "src/components/CyLockIllustration/CyLockIllustration.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockIllustrationProps",
+                "fileName": "src/components/CyLockIllustration/CyLockIllustration.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ImageStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockIllustrationProps",
+              "fileName": "src/components/CyLockIllustration/CyLockIllustration.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockIllustrationProps",
+                "fileName": "src/components/CyLockIllustration/CyLockIllustration.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "Which moment of the CyLock journey to show.",
+          "type": {
+            "required": false,
+            "raw": "\"locked\" | \"waiting\" | \"ready\" | \"unlocked\" | \"mini\"",
+            "name": "enum",
+            "value": [
+              "locked",
+              "waiting",
+              "ready",
+              "unlocked",
+              "mini"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"locked\" | \"waiting\" | \"ready\" | \"unlocked\" | \"mini\""
+            },
+            "defaultValue": {
+              "summary": "'locked'"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Width in px. Height keeps the art's ratio.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ImageStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ImageStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

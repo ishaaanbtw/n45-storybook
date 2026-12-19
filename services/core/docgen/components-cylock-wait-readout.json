@@ -1,0 +1,294 @@
+{
+  "components": {
+    "components-cylock-wait-readout": {
+      "id": "components-cylock-wait-readout",
+      "path": "./src/components/CyLockWaitReadout/CyLockWaitReadout.stories.tsx",
+      "name": "CyLockWaitReadout",
+      "description": "Big wait readout for Wallet Locked and Lock Details: label, large time, detail, and a three-step\njourney (Locked → Security wait → Try PIN).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockWaitReadout",
+        "exportName": "CyLockWaitReadout",
+        "filePath": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Small line above the time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitReadoutProps",
+              "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitReadoutProps",
+                "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+              }
+            ]
+          },
+          "time": {
+            "name": "time",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The big readout.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitReadoutProps",
+              "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitReadoutProps",
+                "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+              }
+            ]
+          },
+          "detail": {
+            "name": "detail",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Line under the time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitReadoutProps",
+              "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitReadoutProps",
+                "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+              }
+            ]
+          },
+          "stage": {
+            "name": "stage",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"waiting\" | \"ready\"",
+              "value": [
+                {
+                  "value": "\"waiting\""
+                },
+                {
+                  "value": "\"ready\""
+                }
+              ]
+            },
+            "description": "Waiting or ready. Inferred from `readyAt` if unset.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitReadoutProps",
+              "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitReadoutProps",
+                "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+              }
+            ]
+          },
+          "readyAt": {
+            "name": "readyAt",
+            "required": false,
+            "type": {
+              "name": "DateLike | undefined"
+            },
+            "description": "When the next attempt opens. Makes it a live countdown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitReadoutProps",
+              "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitReadoutProps",
+                "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+              }
+            ]
+          },
+          "startedAt": {
+            "name": "startedAt",
+            "required": false,
+            "type": {
+              "name": "DateLike | undefined"
+            },
+            "description": "When the wait started. Adds \"% saved\" to the detail.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitReadoutProps",
+              "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitReadoutProps",
+                "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+              }
+            ]
+          },
+          "onReady": {
+            "name": "onReady",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called once when the countdown reaches zero.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitReadoutProps",
+              "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitReadoutProps",
+                "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitReadoutProps",
+              "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitReadoutProps",
+                "fileName": "src/components/CyLockWaitReadout/CyLockWaitReadout.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Small line above the time.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "time": {
+          "name": "time",
+          "description": "The big readout.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "detail": {
+          "name": "detail",
+          "description": "Line under the time.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "stage": {
+          "name": "stage",
+          "description": "Waiting or ready. Inferred from `readyAt` if unset.",
+          "type": {
+            "required": false,
+            "raw": "\"waiting\" | \"ready\"",
+            "name": "enum",
+            "value": [
+              "waiting",
+              "ready"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"waiting\" | \"ready\""
+            }
+          }
+        },
+        "readyAt": {
+          "name": "readyAt",
+          "description": "When the next attempt opens. Makes it a live countdown.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DateLike | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "DateLike | undefined"
+            }
+          }
+        },
+        "startedAt": {
+          "name": "startedAt",
+          "description": "When the wait started. Adds \"% saved\" to the detail.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DateLike | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "DateLike | undefined"
+            }
+          }
+        },
+        "onReady": {
+          "name": "onReady",
+          "description": "Called once when the countdown reaches zero.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

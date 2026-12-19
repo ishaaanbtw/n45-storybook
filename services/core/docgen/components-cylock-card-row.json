@@ -1,0 +1,356 @@
+{
+  "components": {
+    "components-cylock-card-row": {
+      "id": "components-cylock-card-row",
+      "path": "./src/components/CyLockCardRow/CyLockCardRow.stories.tsx",
+      "name": "CyLockCardRow",
+      "description": "Which card unlocks the wallet, on a glass row: landscape X0 card thumb, label, guidance,\nPIN attempt dots and a trailing lock. Used on Lock Details (replaces Card Identity there).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockCardRow",
+        "exportName": "CyLockCardRow",
+        "filePath": "src/components/CyLockCardRow/CyLockCardRow.tsx",
+        "props": {
+          "cardNumber": {
+            "name": "cardNumber",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                }
+              ]
+            },
+            "description": "Which X0 card unlocks the wallet (1-4).",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          },
+          "cardLabel": {
+            "name": "cardLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Card name. Default \"Card <n>\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          },
+          "supportingCopy": {
+            "name": "supportingCopy",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Guidance line. Default \"Only Card <n> can unlock <walletName>\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          },
+          "walletName": {
+            "name": "walletName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Wallet name used in the default supporting copy.",
+            "defaultValue": {
+              "value": "'Main Wallet'"
+            },
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          },
+          "attemptsLeft": {
+            "name": "attemptsLeft",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "PIN attempts left on this card (filled dots = available, outline = used).",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          },
+          "totalAttempts": {
+            "name": "totalAttempts",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Total attempts per card. Default 3.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          },
+          "attemptsLabel": {
+            "name": "attemptsLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text next to the dots. Default \"<left> of <total> attempts left\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          },
+          "locked": {
+            "name": "locked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the trailing glass lock badge. Default true.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardRowProps",
+              "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardRowProps",
+                "fileName": "src/components/CyLockCardRow/CyLockCardRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "cardNumber": {
+          "name": "cardNumber",
+          "description": "Which X0 card unlocks the wallet (1-4).",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "cardLabel": {
+          "name": "cardLabel",
+          "description": "Card name. Default \"Card <n>\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "supportingCopy": {
+          "name": "supportingCopy",
+          "description": "Guidance line. Default \"Only Card <n> can unlock <walletName>\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "walletName": {
+          "name": "walletName",
+          "description": "Wallet name used in the default supporting copy.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Main Wallet'"
+            }
+          }
+        },
+        "attemptsLeft": {
+          "name": "attemptsLeft",
+          "description": "PIN attempts left on this card (filled dots = available, outline = used).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "totalAttempts": {
+          "name": "totalAttempts",
+          "description": "Total attempts per card. Default 3.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "attemptsLabel": {
+          "name": "attemptsLabel",
+          "description": "Text next to the dots. Default \"<left> of <total> attempts left\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "locked": {
+          "name": "locked",
+          "description": "Show the trailing glass lock badge. Default true.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "components": {
+    "components-marketing-website-story-illustration": {
+      "id": "components-marketing-website-story-illustration",
+      "path": "./src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.stories.tsx",
+      "name": "WebsiteStoryIllustration",
+      "description": "The five website story illustrations explaining how X0 protects a key, from splitting it to a signed transaction.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "WebsiteStoryIllustration",
+        "exportName": "WebsiteStoryIllustration",
+        "filePath": "src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.tsx",
+        "props": {
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2 | 3 | 4 | 5",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "Story step, 1–5.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "WebsiteStoryIllustrationProps",
+              "fileName": "src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WebsiteStoryIllustrationProps",
+                "fileName": "src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Width in px. Height keeps the art's ratio.",
+            "defaultValue": {
+              "value": "390"
+            },
+            "parent": {
+              "name": "WebsiteStoryIllustrationProps",
+              "fileName": "src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WebsiteStoryIllustrationProps",
+                "fileName": "src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ImageStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WebsiteStoryIllustrationProps",
+              "fileName": "src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WebsiteStoryIllustrationProps",
+                "fileName": "src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "step": {
+          "name": "step",
+          "description": "Story step, 1–5.",
+          "type": {
+            "required": false,
+            "raw": "1 | 2 | 3 | 4 | 5",
+            "name": "enum",
+            "value": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2 | 3 | 4 | 5"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Width in px. Height keeps the art's ratio.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "390"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ImageStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ImageStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "components": {
+    "components-feedback-snackbar": {
+      "id": "components-feedback-snackbar",
+      "name": "Snackbar",
+      "path": "./src/components/Snackbar/Snackbar.stories.tsx",
+      "import": "import { Button, Group, Showcase, Snackbar, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-feedback-snackbar--playground": {
+          "id": "components-feedback-snackbar--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Snackbar\n    message=\"Address copied\"\n    type=\"neutral\"\n    showClose\n    visible\n    onClose={fn()}\n    onAction={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <Snackbar",
+            {
+              "kind": "attr",
+              "arg": "message",
+              "text": "\n    message=\"Address copied\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"neutral\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n    visible",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAction",
+              "text": "\n    onAction={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "message",
+                "type",
+                "showClose",
+                "visible",
+                "onClose",
+                "onAction"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-feedback-snackbar--overview": {
+          "id": "components-feedback-snackbar--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\" direction=\"column\" gap={24}>\n      <Specimen label=\"Neutral\" style={full}><Snackbar message=\"Address copied\" /></Specimen>\n      <Specimen label=\"Info\" style={full}><Snackbar type=\"info\" message=\"Syncing your wallets\" /></Specimen>\n      <Specimen label=\"Warning\" style={full}><Snackbar type=\"warning\" message=\"Network is congested\" /></Specimen>\n      <Specimen label=\"Success\" style={full}><Snackbar type=\"success\" message=\"Transaction sent\" /></Specimen>\n      <Specimen label=\"Danger\" style={full}><Snackbar type=\"danger\" message=\"Transaction failed\" /></Specimen>\n    </Group>\n    <Group title=\"Content\" direction=\"column\" gap={24}>\n      <Specimen label=\"With action\" style={full}><Snackbar type=\"info\" message=\"Wallet removed\" actionLabel=\"Undo\" /></Specimen>\n      <Specimen label=\"With description\" style={full}>\n        <Snackbar type=\"success\" message=\"Transaction sent\" description=\"0.002655 BTC to 3HyC3…fKf3459\" />\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\" direction=\"column\" gap={24}>\n      <Specimen label=\"Neutral\" style={full}><Snackbar message=\"Address copied\" /></Specimen>\n      <Specimen label=\"Info\" style={full}><Snackbar type=\"info\" message=\"Syncing your wallets\" /></Specimen>\n      <Specimen label=\"Warning\" style={full}><Snackbar type=\"warning\" message=\"Network is congested\" /></Specimen>\n      <Specimen label=\"Success\" style={full}><Snackbar type=\"success\" message=\"Transaction sent\" /></Specimen>\n      <Specimen label=\"Danger\" style={full}><Snackbar type=\"danger\" message=\"Transaction failed\" /></Specimen>\n    </Group>\n    <Group title=\"Content\" direction=\"column\" gap={24}>\n      <Specimen label=\"With action\" style={full}><Snackbar type=\"info\" message=\"Wallet removed\" actionLabel=\"Undo\" /></Specimen>\n      <Specimen label=\"With description\" style={full}>\n        <Snackbar type=\"success\" message=\"Transaction sent\" description=\"0.002655 BTC to 3HyC3…fKf3459\" />\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-feedback-snackbar--auto-dismiss": {
+          "id": "components-feedback-snackbar--auto-dismiss",
+          "name": "Auto Dismiss",
+          "snippet": "const AutoDismiss = (args) => {\n  const [shown, setShown] = useState(false);\n  return (\n    <View style={{ gap: 24, minHeight: 140 }}>\n      <Button label=\"Copy address\" type=\"secondary\" shape=\"pill\" size=\"small\" leftIcon=\"copy\" onPress={() => setShown(true)} />\n      <Snackbar\n        message=\"Address copied\"\n        type=\"success\"\n        showClose\n        onAction={fn()}\n        duration={3000}\n        visible={shown}\n        onClose={() => { setShown(false); args.onClose?.(); }}\n      />\n    </View>\n  );\n};",
+          "template": [
+            "const AutoDismiss = (args) => {\n  const [shown, setShown] = useState(false);\n  return (\n    <View style={{ gap: 24, minHeight: 140 }}>\n      <Button label=\"Copy address\" type=\"secondary\" shape=\"pill\" size=\"small\" leftIcon=\"copy\" onPress={() => setShown(true)} />\n      <Snackbar",
+            {
+              "kind": "attr",
+              "arg": "message",
+              "text": "\n        message=\"Address copied\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n        type=\"success\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n        showClose",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAction",
+              "text": "\n        onAction={fn()}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "duration",
+              "text": "\n        duration={3000}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "visible",
+                "onClose",
+                "message",
+                "type",
+                "showClose",
+                "onAction",
+                "duration"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        visible={shown}\n        onClose={() => { setShown(false); args.onClose?.(); }}\n      />\n    </View>\n  );\n};"
+          ],
+          "description": "Press the button: the snackbar appears and hides itself after 3 seconds."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

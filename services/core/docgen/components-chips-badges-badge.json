@@ -1,0 +1,180 @@
+{
+  "components": {
+    "components-chips-badges-badge": {
+      "id": "components-chips-badges-badge",
+      "path": "./src/components/Badge/Badge.stories.tsx",
+      "name": "Badge",
+      "description": "Small non-interactive label pill: price change, wallet status or a count.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Badge",
+        "exportName": "Badge",
+        "filePath": "src/components/Badge/Badge.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text shown in the badge.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgeProps",
+              "fileName": "src/components/Badge/Badge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BadgeProps",
+                "fileName": "src/components/Badge/Badge.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"changeUp\" | \"changeDown\" | \"changeFlat\" | \"status\" | \"count\"",
+              "value": [
+                {
+                  "value": "\"changeUp\""
+                },
+                {
+                  "value": "\"changeDown\""
+                },
+                {
+                  "value": "\"changeFlat\""
+                },
+                {
+                  "value": "\"status\""
+                },
+                {
+                  "value": "\"count\""
+                }
+              ]
+            },
+            "description": "Price change (up, down or flat), wallet status, or count.",
+            "defaultValue": {
+              "value": "'changeUp'"
+            },
+            "parent": {
+              "name": "BadgeProps",
+              "fileName": "src/components/Badge/Badge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BadgeProps",
+                "fileName": "src/components/Badge/Badge.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgeProps",
+              "fileName": "src/components/Badge/Badge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BadgeProps",
+                "fileName": "src/components/Badge/Badge.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgeProps",
+              "fileName": "src/components/Badge/Badge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BadgeProps",
+                "fileName": "src/components/Badge/Badge.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Text shown in the badge.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "Price change (up, down or flat), wallet status, or count.",
+          "type": {
+            "required": false,
+            "raw": "\"changeUp\" | \"changeDown\" | \"changeFlat\" | \"status\" | \"count\"",
+            "name": "enum",
+            "value": [
+              "changeUp",
+              "changeDown",
+              "changeFlat",
+              "status",
+              "count"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"changeUp\" | \"changeDown\" | \"changeFlat\" | \"status\" | \"count\""
+            },
+            "defaultValue": {
+              "summary": "'changeUp'"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

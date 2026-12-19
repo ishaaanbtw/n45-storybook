@@ -1,0 +1,60 @@
+{
+  "components": {
+    "components-content-bullet-list": {
+      "id": "components-content-bullet-list",
+      "name": "BulletList",
+      "path": "./src/components/BulletList/BulletList.stories.tsx",
+      "import": "import { BulletList, BulletListItem, Group, Phone, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-content-bullet-list--playground": {
+          "id": "components-content-bullet-list--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <BulletList\n    heading=\"PIN requirements\"\n    showHeading\n    items={[{ text: '4 to 8 characters' }, { text: 'Letters and numbers allowed' }, { text: 'Avoid repeating digits like 1111' }]}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <BulletList",
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": "\n    heading=\"PIN requirements\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHeading",
+              "text": "\n    showHeading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[{ text: '4 to 8 characters' }, { text: 'Letters and numbers allowed' }, { text: 'Avoid repeating digits like 1111' }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading",
+                "showHeading",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-content-bullet-list--overview": {
+          "id": "components-content-bullet-list--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group direction=\"column\" gap={40}>\n      <Specimen label=\"Requirements\" style={{ alignItems: 'stretch' }}>\n        <BulletList heading=\"PIN requirements\" items={[{ text: '4 to 8 characters' }, { text: 'Letters and numbers allowed' }]} />\n      </Specimen>\n      <Specimen label=\"Checklist\" style={{ alignItems: 'stretch' }}>\n        <BulletList\n          heading=\"Before you start\"\n          items={[\n            { marker: 'check', color: 'success', text: 'X0 Vault is charged' },\n            { marker: 'check', color: 'success', text: 'All four X1 cards are with you' },\n            { marker: 'check', color: 'neutral', text: 'You are somewhere private' },\n          ]}\n        />\n      </Specimen>\n      <Specimen label=\"Steps\" style={{ alignItems: 'stretch' }}>\n        <BulletList>\n          <BulletListItem marker=\"number\" number=\"1.\" color=\"neutral\" text=\"Open the Cypherock app\" />\n          <BulletListItem marker=\"number\" number=\"2.\" color=\"neutral\" text=\"Connect your X0 Vault\" />\n          <BulletListItem marker=\"number\" number=\"3.\" color=\"neutral\" text=\"Tap a card when asked\" />\n        </BulletList>\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group direction=\"column\" gap={40}>\n      <Specimen label=\"Requirements\" style={{ alignItems: 'stretch' }}>\n        <BulletList heading=\"PIN requirements\" items={[{ text: '4 to 8 characters' }, { text: 'Letters and numbers allowed' }]} />\n      </Specimen>\n      <Specimen label=\"Checklist\" style={{ alignItems: 'stretch' }}>\n        <BulletList\n          heading=\"Before you start\"\n          items={[\n            { marker: 'check', color: 'success', text: 'X0 Vault is charged' },\n            { marker: 'check', color: 'success', text: 'All four X1 cards are with you' },\n            { marker: 'check', color: 'neutral', text: 'You are somewhere private' },\n          ]}\n        />\n      </Specimen>\n      <Specimen label=\"Steps\" style={{ alignItems: 'stretch' }}>\n        <BulletList>\n          <BulletListItem marker=\"number\" number=\"1.\" color=\"neutral\" text=\"Open the Cypherock app\" />\n          <BulletListItem marker=\"number\" number=\"2.\" color=\"neutral\" text=\"Connect your X0 Vault\" />\n          <BulletListItem marker=\"number\" number=\"3.\" color=\"neutral\" text=\"Tap a card when asked\" />\n        </BulletList>\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

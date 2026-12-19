@@ -1,0 +1,134 @@
+{
+  "components": {
+    "components-actions-button": {
+      "id": "components-actions-button",
+      "name": "Button",
+      "path": "./src/components/Button/Button.stories.tsx",
+      "import": "import { Button, Group, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-actions-button--playground": {
+          "id": "components-actions-button--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Button\n    label=\"Continue\"\n    type=\"primary\"\n    shape=\"rectangle\"\n    size=\"default\"\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Continue\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": "\n    shape=\"rectangle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "type",
+                "shape",
+                "size",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-actions-button--overview": {
+          "id": "components-actions-button--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\">\n      <Specimen label=\"Primary\"><Button label=\"Continue\" /></Specimen>\n      <Specimen label=\"Secondary\"><Button label=\"Continue\" type=\"secondary\" /></Specimen>\n      <Specimen label=\"Tertiary\"><Button label=\"Skip\" type=\"tertiary\" /></Specimen>\n    </Group>\n    <Group title=\"Shape & size\">\n      <Specimen label=\"Pill\"><Button label=\"Continue\" shape=\"pill\" /></Specimen>\n      <Specimen label=\"Small\"><Button label=\"Edit\" type=\"secondary\" shape=\"pill\" size=\"small\" /></Specimen>\n      <Specimen label=\"With icons\"><Button label=\"Add wallet\" leftIcon=\"add\" showRightArrow /></Specimen>\n    </Group>\n    <Group title=\"States\">\n      <Specimen label=\"Hover\"><Button label=\"Continue\" forceState=\"hover\" /></Specimen>\n      <Specimen label=\"Pressed\"><Button label=\"Continue\" forceState=\"pressed\" /></Specimen>\n      <Specimen label=\"Disabled\"><Button label=\"Continue\" disabled /></Specimen>\n    </Group>\n    <Group title=\"Alignment (style wins)\">\n      <Specimen label=\"alignSelf: center\">\n        <View style={{ width: 240, paddingVertical: 8, borderWidth: 1, borderColor: colors.border.default, borderStyle: 'dashed' }}>\n          <Button label=\"Centered\" type=\"secondary\" style={{ alignSelf: 'center' }} />\n        </View>\n      </Specimen>\n      <Specimen label=\"alignSelf: flex-end\">\n        <View style={{ width: 240, paddingVertical: 8, borderWidth: 1, borderColor: colors.border.default, borderStyle: 'dashed' }}>\n          <Button label=\"End\" type=\"secondary\" style={{ alignSelf: 'flex-end' }} />\n        </View>\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\">\n      <Specimen label=\"Primary\"><Button label=\"Continue\" /></Specimen>\n      <Specimen label=\"Secondary\"><Button label=\"Continue\" type=\"secondary\" /></Specimen>\n      <Specimen label=\"Tertiary\"><Button label=\"Skip\" type=\"tertiary\" /></Specimen>\n    </Group>\n    <Group title=\"Shape & size\">\n      <Specimen label=\"Pill\"><Button label=\"Continue\" shape=\"pill\" /></Specimen>\n      <Specimen label=\"Small\"><Button label=\"Edit\" type=\"secondary\" shape=\"pill\" size=\"small\" /></Specimen>\n      <Specimen label=\"With icons\"><Button label=\"Add wallet\" leftIcon=\"add\" showRightArrow /></Specimen>\n    </Group>\n    <Group title=\"States\">\n      <Specimen label=\"Hover\"><Button label=\"Continue\" forceState=\"hover\" /></Specimen>\n      <Specimen label=\"Pressed\"><Button label=\"Continue\" forceState=\"pressed\" /></Specimen>\n      <Specimen label=\"Disabled\"><Button label=\"Continue\" disabled /></Specimen>\n    </Group>\n    <Group title=\"Alignment (style wins)\">\n      <Specimen label=\"alignSelf: center\">\n        <View style={{ width: 240, paddingVertical: 8, borderWidth: 1, borderColor: colors.border.default, borderStyle: 'dashed' }}>\n          <Button label=\"Centered\" type=\"secondary\" style={{ alignSelf: 'center' }} />\n        </View>\n      </Specimen>\n      <Specimen label=\"alignSelf: flex-end\">\n        <View style={{ width: 240, paddingVertical: 8, borderWidth: 1, borderColor: colors.border.default, borderStyle: 'dashed' }}>\n          <Button label=\"End\" type=\"secondary\" style={{ alignSelf: 'flex-end' }} />\n        </View>\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-actions-button--full-width": {
+          "id": "components-actions-button--full-width",
+          "name": "Full Width",
+          "snippet": "const FullWidth = () => (\n  <Button\n    label=\"Continue\"\n    type=\"primary\"\n    shape=\"pill\"\n    size=\"default\"\n    onPress={fn()}\n    fullWidth\n  />\n);",
+          "template": [
+            "const FullWidth = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Continue\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": "\n    shape=\"pill\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n    fullWidth",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "type",
+                "shape",
+                "size",
+                "onPress",
+                "fullWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

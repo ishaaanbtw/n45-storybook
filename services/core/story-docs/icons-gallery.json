@@ -1,0 +1,21 @@
+{
+  "components": {
+    "icons-gallery": {
+      "id": "icons-gallery",
+      "name": "Gallery",
+      "path": "./src/icons/IconGallery.stories.tsx",
+      "import": "import { Icon, Text } from '@n45/design-system';\nimport { Pressable, TextInput, View } from 'react-native';",
+      "stories": {
+        "icons-gallery--gallery": {
+          "id": "icons-gallery--gallery",
+          "name": "All icons",
+          "snippet": "const Gallery_ = () => <Gallery />;",
+          "template": [
+            "const Gallery_ = () => <Gallery />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

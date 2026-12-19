@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-hardware-card-visualization": {
+      "id": "components-hardware-card-visualization",
+      "name": "CardVisualization",
+      "path": "./src/components/CardVisualization/CardVisualization.stories.tsx",
+      "import": "import { CardVisualization, Group, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-hardware-card-visualization--playground": {
+          "id": "components-hardware-card-visualization--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <CardVisualization state=\"default\" />;",
+          "template": [
+            "const Playground = () => <CardVisualization",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hardware-card-visualization--overview": {
+          "id": "components-hardware-card-visualization--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Tap states\" gap={24}>\n      <Specimen label=\"Waiting for tap\"><CardVisualization state=\"default\" /></Specimen>\n      <Specimen label=\"Reading\"><CardVisualization state=\"active\" /></Specimen>\n    </Group>\n    <Group gap={24}>\n      <Specimen label=\"Couldn’t read\"><CardVisualization state=\"error\" /></Specimen>\n      <Specimen label=\"Done\"><CardVisualization state=\"finished\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Tap states\" gap={24}>\n      <Specimen label=\"Waiting for tap\"><CardVisualization state=\"default\" /></Specimen>\n      <Specimen label=\"Reading\"><CardVisualization state=\"active\" /></Specimen>\n    </Group>\n    <Group gap={24}>\n      <Specimen label=\"Couldn’t read\"><CardVisualization state=\"error\" /></Specimen>\n      <Specimen label=\"Done\"><CardVisualization state=\"finished\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,95 @@
+{
+  "components": {
+    "components-navigation-navigationbar": {
+      "id": "components-navigation-navigationbar",
+      "name": "NavigationBar",
+      "path": "./src/components/NavigationBar/NavigationBar.stories.tsx",
+      "import": "import { Group, NavigationBar, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-navigation-navigationbar--playground": {
+          "id": "components-navigation-navigationbar--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <NavigationBar defaultActiveIndex={0} showLabels onChange={fn()} />\n);",
+          "template": [
+            "const Playground = () => (\n  <NavigationBar",
+            {
+              "kind": "attr",
+              "arg": "defaultActiveIndex",
+              "text": " defaultActiveIndex={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLabels",
+              "text": " showLabels",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultActiveIndex",
+                "showLabels",
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-navigation-navigationbar--overview": {
+          "id": "components-navigation-navigationbar--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Tabs\" direction=\"column\">\n      <Specimen label=\"Five tabs\" style={{ alignItems: 'stretch' }}><NavigationBar tabs={defaultNavigationTabs} activeIndex={0} /></Specimen>\n      <Specimen label=\"Four tabs\" style={{ alignItems: 'stretch' }}><NavigationBar activeIndex={0} /></Specimen>\n      <Specimen label=\"Three tabs\" style={{ alignItems: 'stretch' }}><NavigationBar tabs={defaultNavigationTabs.slice(0, 3)} activeIndex={1} /></Specimen>\n    </Group>\n    <Group title=\"Labels\" direction=\"column\">\n      <Specimen label=\"Icons only\" style={{ alignItems: 'stretch' }}><NavigationBar activeIndex={2} showLabels={false} /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Tabs\" direction=\"column\">\n      <Specimen label=\"Five tabs\" style={{ alignItems: 'stretch' }}><NavigationBar tabs={defaultNavigationTabs} activeIndex={0} /></Specimen>\n      <Specimen label=\"Four tabs\" style={{ alignItems: 'stretch' }}><NavigationBar activeIndex={0} /></Specimen>\n      <Specimen label=\"Three tabs\" style={{ alignItems: 'stretch' }}><NavigationBar tabs={defaultNavigationTabs.slice(0, 3)} activeIndex={1} /></Specimen>\n    </Group>\n    <Group title=\"Labels\" direction=\"column\">\n      <Specimen label=\"Icons only\" style={{ alignItems: 'stretch' }}><NavigationBar activeIndex={2} showLabels={false} /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-navigation-navigationbar--controlled": {
+          "id": "components-navigation-navigationbar--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = (args) => {\n  const [tab, setTab] = useState(1);\n  return (\n    <Specimen label={`Selected: ${defaultNavigationTabs[tab].label}`} style={{ alignItems: 'stretch' }}>\n      <NavigationBar\n        defaultActiveIndex={0}\n        showLabels\n        activeIndex={tab}\n        onChange={(i) => { setTab(i); args.onChange?.(i); }}\n      />\n    </Specimen>\n  );\n};",
+          "template": [
+            "const Controlled = (args) => {\n  const [tab, setTab] = useState(1);\n  return (\n    <Specimen label={`Selected: ${defaultNavigationTabs[tab].label}`} style={{ alignItems: 'stretch' }}>\n      <NavigationBar",
+            {
+              "kind": "attr",
+              "arg": "defaultActiveIndex",
+              "text": "\n        defaultActiveIndex={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLabels",
+              "text": "\n        showLabels",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "activeIndex",
+                "onChange",
+                "defaultActiveIndex",
+                "showLabels"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        activeIndex={tab}\n        onChange={(i) => { setTab(i); args.onChange?.(i); }}\n      />\n    </Specimen>\n  );\n};"
+          ],
+          "description": "The screen owns the selected tab."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

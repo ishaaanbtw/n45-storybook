@@ -1,0 +1,74 @@
+{
+  "components": {
+    "components-hardware-device-switch": {
+      "id": "components-hardware-device-switch",
+      "name": "DeviceSwitch",
+      "path": "./src/components/DeviceSwitch/DeviceSwitch.stories.tsx",
+      "import": "import { DeviceSwitch, Group, Showcase, Specimen } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-hardware-device-switch--playground": {
+          "id": "components-hardware-device-switch--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <DeviceSwitch device=\"x1\" onPress={fn()} />;",
+          "template": [
+            "const Playground = () => <DeviceSwitch",
+            {
+              "kind": "attr",
+              "arg": "device",
+              "text": " device=\"x1\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": " onPress={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "device",
+                "onPress"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hardware-device-switch--overview": {
+          "id": "components-hardware-device-switch--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Devices\">\n      <Specimen label=\"X1 Vault\"><DeviceSwitch device=\"x1\" /></Specimen>\n      <Specimen label=\"X0 cards\"><DeviceSwitch device=\"x0\" /></Specimen>\n    </Group>\n    <Group title=\"States\">\n      <Specimen label=\"Default\"><DeviceSwitch device=\"x1\" forceState=\"default\" /></Specimen>\n      <Specimen label=\"Pressed\"><DeviceSwitch device=\"x1\" forceState=\"pressed\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Devices\">\n      <Specimen label=\"X1 Vault\"><DeviceSwitch device=\"x1\" /></Specimen>\n      <Specimen label=\"X0 cards\"><DeviceSwitch device=\"x0\" /></Specimen>\n    </Group>\n    <Group title=\"States\">\n      <Specimen label=\"Default\"><DeviceSwitch device=\"x1\" forceState=\"default\" /></Specimen>\n      <Specimen label=\"Pressed\"><DeviceSwitch device=\"x1\" forceState=\"pressed\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-hardware-device-switch--interactive": {
+          "id": "components-hardware-device-switch--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = (args) => {\n  const [device, setDevice] = useState<CypherockDevice>('x1');\n  return <DeviceSwitch\n    device={device}\n    onPress={() => { args.onPress?.(); setDevice(device === 'x1' ? 'x0' : 'x1'); }}\n  />;\n};",
+          "template": [
+            "const Interactive = (args) => {\n  const [device, setDevice] = useState<CypherockDevice>('x1');\n  return <DeviceSwitch",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "device",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    device={device}\n    onPress={() => { args.onPress?.(); setDevice(device === 'x1' ? 'x0' : 'x1'); }}\n  />;\n};"
+          ],
+          "description": "Press to switch between X1 and X0."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,76 @@
+{
+  "components": {
+    "components-payments-slide-to-pay": {
+      "id": "components-payments-slide-to-pay",
+      "name": "SlideToPay",
+      "path": "./src/components/SlideToPay/SlideToPay.stories.tsx",
+      "import": "import { Button, Group, Phone, Showcase, SlideToPay, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-payments-slide-to-pay--playground": {
+          "id": "components-payments-slide-to-pay--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <SlideToPay action=\"pay\" status=\"idle\" threshold={0.85} onComplete={fn()} />\n);",
+          "template": [
+            "const Playground = () => (\n  <SlideToPay",
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": " action=\"pay\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"idle\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "threshold",
+              "text": " threshold={0.85}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onComplete",
+              "text": " onComplete={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "action",
+                "status",
+                "threshold",
+                "onComplete"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-payments-slide-to-pay--overview": {
+          "id": "components-payments-slide-to-pay--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Actions\" direction=\"column\" gap={24}>\n      <Specimen label=\"Pay\" style={wide}><SlideToPay action=\"pay\" /></Specimen>\n      <Specimen label=\"Send\" style={wide}><SlideToPay action=\"send\" /></Specimen>\n      <Specimen label=\"Swap\" style={wide}><SlideToPay action=\"swap\" /></Specimen>\n    </Group>\n    <Group title=\"States\" direction=\"column\" gap={24}>\n      <Specimen label=\"Dragging\" style={wide}><SlideToPay forceState=\"dragging\" /></Specimen>\n      <Specimen label=\"Release to confirm\" style={wide}><SlideToPay forceState=\"snapZone\" /></Specimen>\n      <Specimen label=\"Processing\" style={wide}><SlideToPay forceState=\"processing\" /></Specimen>\n      <Specimen label=\"Success\" style={wide}><SlideToPay forceState=\"success\" /></Specimen>\n      <Specimen label=\"Disabled\" style={wide}><SlideToPay disabled /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Actions\" direction=\"column\" gap={24}>\n      <Specimen label=\"Pay\" style={wide}><SlideToPay action=\"pay\" /></Specimen>\n      <Specimen label=\"Send\" style={wide}><SlideToPay action=\"send\" /></Specimen>\n      <Specimen label=\"Swap\" style={wide}><SlideToPay action=\"swap\" /></Specimen>\n    </Group>\n    <Group title=\"States\" direction=\"column\" gap={24}>\n      <Specimen label=\"Dragging\" style={wide}><SlideToPay forceState=\"dragging\" /></Specimen>\n      <Specimen label=\"Release to confirm\" style={wide}><SlideToPay forceState=\"snapZone\" /></Specimen>\n      <Specimen label=\"Processing\" style={wide}><SlideToPay forceState=\"processing\" /></Specimen>\n      <Specimen label=\"Success\" style={wide}><SlideToPay forceState=\"success\" /></Specimen>\n      <Specimen label=\"Disabled\" style={wide}><SlideToPay disabled /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-payments-slide-to-pay--interactive": {
+          "id": "components-payments-slide-to-pay--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = function Render() {\n  const [status, setStatus] = useState<SlideToPayStatus>('idle');\n  return (\n    <View style={{ gap: 24, alignItems: 'flex-start' }}>\n      <View style={{ alignSelf: 'stretch' }}>\n        <SlideToPay\n          status={status}\n          onComplete={() => {\n            setStatus('processing');\n            setTimeout(() => setStatus('success'), 1500);\n          }}\n        />\n      </View>\n      <Button label=\"Reset\" type=\"tertiary\" size=\"small\" onPress={() => setStatus('idle')} />\n    </View>\n  );\n};",
+          "template": [
+            "const Interactive = function Render() {\n  const [status, setStatus] = useState<SlideToPayStatus>('idle');\n  return (\n    <View style={{ gap: 24, alignItems: 'flex-start' }}>\n      <View style={{ alignSelf: 'stretch' }}>\n        <SlideToPay\n          status={status}\n          onComplete={() => {\n            setStatus('processing');\n            setTimeout(() => setStatus('success'), 1500);\n          }}\n        />\n      </View>\n      <Button label=\"Reset\" type=\"tertiary\" size=\"small\" onPress={() => setStatus('idle')} />\n    </View>\n  );\n};"
+          ],
+          "description": "Slide to the end: it processes, then succeeds."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

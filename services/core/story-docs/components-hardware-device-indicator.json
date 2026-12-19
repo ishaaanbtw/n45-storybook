@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-hardware-device-indicator": {
+      "id": "components-hardware-device-indicator",
+      "name": "DeviceIndicator",
+      "path": "./src/components/DeviceIndicator/DeviceIndicator.stories.tsx",
+      "import": "import { DeviceIndicator, Group, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-hardware-device-indicator--playground": {
+          "id": "components-hardware-device-indicator--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <DeviceIndicator device=\"x1\" state=\"connected\" />;",
+          "template": [
+            "const Playground = () => <DeviceIndicator",
+            {
+              "kind": "attr",
+              "arg": "device",
+              "text": " device=\"x1\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"connected\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "device",
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hardware-device-indicator--overview": {
+          "id": "components-hardware-device-indicator--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"X1 Vault\">\n      <Specimen label=\"Paired\"><DeviceIndicator device=\"x1\" /></Specimen>\n      <Specimen label=\"Connected\"><DeviceIndicator device=\"x1\" state=\"connected\" /></Specimen>\n      <Specimen label=\"Disconnected\"><DeviceIndicator device=\"x1\" state=\"disconnected\" /></Specimen>\n    </Group>\n    <Group title=\"X0 cards\">\n      <Specimen label=\"Paired\"><DeviceIndicator device=\"x0\" /></Specimen>\n      <Specimen label=\"Connected\"><DeviceIndicator device=\"x0\" state=\"connected\" /></Specimen>\n      <Specimen label=\"Disconnected\"><DeviceIndicator device=\"x0\" state=\"disconnected\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"X1 Vault\">\n      <Specimen label=\"Paired\"><DeviceIndicator device=\"x1\" /></Specimen>\n      <Specimen label=\"Connected\"><DeviceIndicator device=\"x1\" state=\"connected\" /></Specimen>\n      <Specimen label=\"Disconnected\"><DeviceIndicator device=\"x1\" state=\"disconnected\" /></Specimen>\n    </Group>\n    <Group title=\"X0 cards\">\n      <Specimen label=\"Paired\"><DeviceIndicator device=\"x0\" /></Specimen>\n      <Specimen label=\"Connected\"><DeviceIndicator device=\"x0\" state=\"connected\" /></Specimen>\n      <Specimen label=\"Disconnected\"><DeviceIndicator device=\"x0\" state=\"disconnected\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,76 @@
+{
+  "components": {
+    "components-chips-badges-filter-chip": {
+      "id": "components-chips-badges-filter-chip",
+      "name": "FilterChip",
+      "path": "./src/components/FilterChip/FilterChip.stories.tsx",
+      "import": "import { FilterChip, Group, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-chips-badges-filter-chip--playground": {
+          "id": "components-chips-badges-filter-chip--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <FilterChip\n    label=\"Watchlist\"\n    type=\"labelOnly\"\n    onChange={fn()}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <FilterChip",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Watchlist\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"labelOnly\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "type",
+                "onChange",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-chips-badges-filter-chip--overview": {
+          "id": "components-chips-badges-filter-chip--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Inactive\"><FilterChip label=\"Gainers\" forceState=\"inactive\" /></Specimen>\n      <Specimen label=\"Active\"><FilterChip label=\"Watchlist\" forceState=\"active\" /></Specimen>\n      <Specimen label=\"Disabled\"><FilterChip label=\"Losers\" disabled /></Specimen>\n    </Group>\n    <Group title=\"Icon only\">\n      <Specimen label=\"Inactive\"><FilterChip type=\"iconOnly\" icon=\"add\" label=\"Add filter\" forceState=\"inactive\" /></Specimen>\n      <Specimen label=\"Active\"><FilterChip type=\"iconOnly\" icon=\"add\" label=\"Add filter\" forceState=\"active\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Inactive\"><FilterChip label=\"Gainers\" forceState=\"inactive\" /></Specimen>\n      <Specimen label=\"Active\"><FilterChip label=\"Watchlist\" forceState=\"active\" /></Specimen>\n      <Specimen label=\"Disabled\"><FilterChip label=\"Losers\" disabled /></Specimen>\n    </Group>\n    <Group title=\"Icon only\">\n      <Specimen label=\"Inactive\"><FilterChip type=\"iconOnly\" icon=\"add\" label=\"Add filter\" forceState=\"inactive\" /></Specimen>\n      <Specimen label=\"Active\"><FilterChip type=\"iconOnly\" icon=\"add\" label=\"Add filter\" forceState=\"active\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-chips-badges-filter-chip--filter-bar": {
+          "id": "components-chips-badges-filter-chip--filter-bar",
+          "name": "Filter Bar",
+          "snippet": "const FilterBar = () => (\n  <View style={{ flexDirection: 'row', gap: 8 }}>\n    <FilterChip type=\"iconOnly\" icon=\"add\" label=\"Add filter\" />\n    <FilterChip label=\"Watchlist\" defaultActive />\n    <FilterChip label=\"Gainers\" />\n    <FilterChip label=\"Losers\" />\n  </View>\n);",
+          "template": [
+            "const FilterBar = () => (\n  <View style={{ flexDirection: 'row', gap: 8 }}>\n    <FilterChip type=\"iconOnly\" icon=\"add\" label=\"Add filter\" />\n    <FilterChip label=\"Watchlist\" defaultActive />\n    <FilterChip label=\"Gainers\" />\n    <FilterChip label=\"Losers\" />\n  </View>\n);"
+          ],
+          "description": "A filter bar above a token list. Tap chips to combine filters."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

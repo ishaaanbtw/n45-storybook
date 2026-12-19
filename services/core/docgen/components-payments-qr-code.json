@@ -1,0 +1,320 @@
+{
+  "components": {
+    "components-payments-qr-code": {
+      "id": "components-payments-qr-code",
+      "path": "./src/components/QRCode/QRCode.stories.tsx",
+      "name": "QRCode",
+      "description": "A scannable QR code drawn as a single SVG path, inside a rounded light plate with a quiet zone.\nUse it on Receive screens to share an address or payment request; pair with `AddressField`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "QRCode",
+        "exportName": "QRCode",
+        "filePath": "src/components/QRCode/QRCode.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text to encode, e.g. a wallet address or a `bitcoin:` payment URI.",
+            "defaultValue": null,
+            "parent": {
+              "name": "QRCodeProps",
+              "fileName": "src/components/QRCode/QRCode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QRCodeProps",
+                "fileName": "src/components/QRCode/QRCode.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Width and height of the code itself in pt, without the container padding. Default 200.",
+            "defaultValue": {
+              "value": "200"
+            },
+            "parent": {
+              "name": "QRCodeProps",
+              "fileName": "src/components/QRCode/QRCode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QRCodeProps",
+                "fileName": "src/components/QRCode/QRCode.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Module (dark square) colour. Default `colors.background.base`.",
+            "defaultValue": {
+              "value": "\"#000000\""
+            },
+            "parent": {
+              "name": "QRCodeProps",
+              "fileName": "src/components/QRCode/QRCode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QRCodeProps",
+                "fileName": "src/components/QRCode/QRCode.tsx"
+              }
+            ]
+          },
+          "background": {
+            "name": "background",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Background behind the modules. Must contrast with `color`. Default `colors.text.primary`.",
+            "defaultValue": {
+              "value": "\"#f5f5f7\""
+            },
+            "parent": {
+              "name": "QRCodeProps",
+              "fileName": "src/components/QRCode/QRCode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QRCodeProps",
+                "fileName": "src/components/QRCode/QRCode.tsx"
+              }
+            ]
+          },
+          "errorCorrection": {
+            "name": "errorCorrection",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"L\" | \"M\" | \"Q\" | \"H\"",
+              "value": [
+                {
+                  "value": "\"L\""
+                },
+                {
+                  "value": "\"M\""
+                },
+                {
+                  "value": "\"Q\""
+                },
+                {
+                  "value": "\"H\""
+                }
+              ]
+            },
+            "description": "Error correction level. Default `M`, or `H` when a `logo` is set.",
+            "defaultValue": null,
+            "parent": {
+              "name": "QRCodeProps",
+              "fileName": "src/components/QRCode/QRCode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QRCodeProps",
+                "fileName": "src/components/QRCode/QRCode.tsx"
+              }
+            ]
+          },
+          "logo": {
+            "name": "logo",
+            "required": false,
+            "type": {
+              "name": "ImageSource | undefined"
+            },
+            "description": "Optional logo centred on a background plate. Covers ~20% of the code; error correction defaults to H when set.",
+            "defaultValue": null,
+            "parent": {
+              "name": "QRCodeProps",
+              "fileName": "src/components/QRCode/QRCode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QRCodeProps",
+                "fileName": "src/components/QRCode/QRCode.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Screen-reader label. Default `QR code`.",
+            "defaultValue": {
+              "value": "'QR code'"
+            },
+            "parent": {
+              "name": "QRCodeProps",
+              "fileName": "src/components/QRCode/QRCode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QRCodeProps",
+                "fileName": "src/components/QRCode/QRCode.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QRCodeProps",
+              "fileName": "src/components/QRCode/QRCode.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QRCodeProps",
+                "fileName": "src/components/QRCode/QRCode.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Text to encode, e.g. a wallet address or a `bitcoin:` payment URI.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Width and height of the code itself in pt, without the container padding. Default 200.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "200"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Module (dark square) colour. Default `colors.background.base`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"#000000\""
+            }
+          }
+        },
+        "background": {
+          "name": "background",
+          "description": "Background behind the modules. Must contrast with `color`. Default `colors.text.primary`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"#f5f5f7\""
+            }
+          }
+        },
+        "errorCorrection": {
+          "name": "errorCorrection",
+          "description": "Error correction level. Default `M`, or `H` when a `logo` is set.",
+          "type": {
+            "required": false,
+            "raw": "\"L\" | \"M\" | \"Q\" | \"H\"",
+            "name": "enum",
+            "value": [
+              "L",
+              "M",
+              "Q",
+              "H"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"L\" | \"M\" | \"Q\" | \"H\""
+            }
+          }
+        },
+        "logo": {
+          "name": "logo",
+          "description": "Optional logo centred on a background plate. Covers ~20% of the code; error correction defaults to H when set.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ImageSource | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ImageSource | undefined"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "Screen-reader label. Default `QR code`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'QR code'"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

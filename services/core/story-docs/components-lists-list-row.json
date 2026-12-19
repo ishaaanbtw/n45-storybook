@@ -1,0 +1,111 @@
+{
+  "components": {
+    "components-lists-list-row": {
+      "id": "components-lists-list-row",
+      "name": "ListRow",
+      "path": "./src/components/ListRow/ListRow.stories.tsx",
+      "import": "import { Group, ListRow, Phone, SettingsGroup, Showcase } from '@n45/design-system';\nimport { sampleCoins } from './coins';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-lists-list-row--playground": {
+          "id": "components-lists-list-row--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <ListRow\n    type=\"asset\"\n    variant=\"balanceTrailing\"\n    title=\"Bitcoin\"\n    subtitle=\"0.2140 BTC\"\n    value=\"0.2140 BTC\"\n    valueSecondary=\"$12,430.25\"\n    image={sampleCoins.bitcoin}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"asset\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"balanceTrailing\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Bitcoin\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"0.2140 BTC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"0.2140 BTC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueSecondary",
+              "text": "\n    valueSecondary=\"$12,430.25\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={sampleCoins.bitcoin}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "variant",
+                "title",
+                "subtitle",
+                "value",
+                "valueSecondary",
+                "image",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-lists-list-row--overview": {
+          "id": "components-lists-list-row--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Assets\" direction=\"column\" gap={8}>\n      <ListRow type=\"asset\" variant=\"balance\" image={sampleCoins.bitcoin} title=\"Bitcoin\" subtitle=\"0.2140 BTC\" />\n      <ListRow type=\"asset\" variant=\"balanceTrailing\" image={sampleCoins.ethereum} title=\"Ethereum\" value=\"3.12 ETH\" valueSecondary=\"$9,840.12\" />\n      <ListRow type=\"asset\" variant=\"market\" coinColor={palette.crypto.bitcoin} coinSymbol=\"₿\" title=\"Bitcoin\" ticker=\"BTC\" subtitle=\"24h vol $48.2B\" value=\"$61,420\" change=\"+2.4%\" />\n      <ListRow type=\"asset\" variant=\"market\" coinColor={palette.crypto.ethereum} coinSymbol=\"Ξ\" title=\"Ethereum\" ticker=\"ETH\" subtitle=\"24h vol $21.7B\" value=\"$3,154\" change=\"-0.6%\" changeDirection=\"down\" />\n      <ListRow type=\"asset\" variant=\"market\" coinColor={palette.crypto.tether} coinSymbol=\"₮\" title=\"Tether\" ticker=\"USDT\" subtitle=\"24h vol $62.1B\" value=\"$1.00\" change=\"0.0%\" changeDirection=\"flat\" />\n    </Group>\n    <Group title=\"Wallets\" direction=\"column\" gap={8}>\n      <ListRow type=\"wallet\" variant=\"primary\" title=\"Main wallet\" value=\"$12,430.25\" valueSecondary=\"26 assets\" onMorePress={fn()} />\n      <ListRow type=\"wallet\" variant=\"found\" title=\"Wallet 5\" subtitle=\"Found on card 4\" value=\"$4,250.80\" valueSecondary=\"14 assets\" />\n    </Group>\n    <Group title=\"Transactions\" direction=\"column\" gap={0}>\n      <ListRow type=\"transaction\" variant=\"swap\" title=\"Swap\" subtitle=\"BTC → ETH\" value=\"-0.021 BTC\" valueSecondary=\"$1,280.00\" />\n      <ListRow type=\"transaction\" variant=\"receive\" icon=\"arrow_down\" title=\"Received\" subtitle=\"From bc1q…ynyq\" value=\"+0.021 BTC\" valueSecondary=\"$1,280.00\" />\n    </Group>\n    <Group title=\"Accounts\" direction=\"column\" gap={8}>\n      <ListRow type=\"account\" variant=\"selected\" title=\"Bitcoin 1\" badge=\"Native SegWit\" subtitle=\"bc1q…ynyq\" value=\"$1,240.00\" />\n      <ListRow type=\"account\" variant=\"default\" title=\"Bitcoin 2\" badge=\"Taproot\" subtitle=\"bc1p…8kd2\" value=\"$0.00\" />\n    </Group>\n    <Group title=\"Details\" direction=\"column\" gap={0}>\n      <ListRow type=\"detail\" title=\"From\" value=\"Main wallet\" />\n      <ListRow type=\"detail\" title=\"Network fee\" value=\"0.00012 BTC\" valueSecondary=\"$7.40\" />\n    </Group>\n    <Group title=\"Option\" direction=\"column\">\n      <ListRow type=\"option\" icon=\"add_circle\" title=\"Create a new wallet\" subtitle=\"Generates a new secret recovery phrase.\" />\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Assets\" direction=\"column\" gap={8}>\n      <ListRow type=\"asset\" variant=\"balance\" image={sampleCoins.bitcoin} title=\"Bitcoin\" subtitle=\"0.2140 BTC\" />\n      <ListRow type=\"asset\" variant=\"balanceTrailing\" image={sampleCoins.ethereum} title=\"Ethereum\" value=\"3.12 ETH\" valueSecondary=\"$9,840.12\" />\n      <ListRow type=\"asset\" variant=\"market\" coinColor={palette.crypto.bitcoin} coinSymbol=\"₿\" title=\"Bitcoin\" ticker=\"BTC\" subtitle=\"24h vol $48.2B\" value=\"$61,420\" change=\"+2.4%\" />\n      <ListRow type=\"asset\" variant=\"market\" coinColor={palette.crypto.ethereum} coinSymbol=\"Ξ\" title=\"Ethereum\" ticker=\"ETH\" subtitle=\"24h vol $21.7B\" value=\"$3,154\" change=\"-0.6%\" changeDirection=\"down\" />\n      <ListRow type=\"asset\" variant=\"market\" coinColor={palette.crypto.tether} coinSymbol=\"₮\" title=\"Tether\" ticker=\"USDT\" subtitle=\"24h vol $62.1B\" value=\"$1.00\" change=\"0.0%\" changeDirection=\"flat\" />\n    </Group>\n    <Group title=\"Wallets\" direction=\"column\" gap={8}>\n      <ListRow type=\"wallet\" variant=\"primary\" title=\"Main wallet\" value=\"$12,430.25\" valueSecondary=\"26 assets\" onMorePress={fn()} />\n      <ListRow type=\"wallet\" variant=\"found\" title=\"Wallet 5\" subtitle=\"Found on card 4\" value=\"$4,250.80\" valueSecondary=\"14 assets\" />\n    </Group>\n    <Group title=\"Transactions\" direction=\"column\" gap={0}>\n      <ListRow type=\"transaction\" variant=\"swap\" title=\"Swap\" subtitle=\"BTC → ETH\" value=\"-0.021 BTC\" valueSecondary=\"$1,280.00\" />\n      <ListRow type=\"transaction\" variant=\"receive\" icon=\"arrow_down\" title=\"Received\" subtitle=\"From bc1q…ynyq\" value=\"+0.021 BTC\" valueSecondary=\"$1,280.00\" />\n    </Group>\n    <Group title=\"Accounts\" direction=\"column\" gap={8}>\n      <ListRow type=\"account\" variant=\"selected\" title=\"Bitcoin 1\" badge=\"Native SegWit\" subtitle=\"bc1q…ynyq\" value=\"$1,240.00\" />\n      <ListRow type=\"account\" variant=\"default\" title=\"Bitcoin 2\" badge=\"Taproot\" subtitle=\"bc1p…8kd2\" value=\"$0.00\" />\n    </Group>\n    <Group title=\"Details\" direction=\"column\" gap={0}>\n      <ListRow type=\"detail\" title=\"From\" value=\"Main wallet\" />\n      <ListRow type=\"detail\" title=\"Network fee\" value=\"0.00012 BTC\" valueSecondary=\"$7.40\" />\n    </Group>\n    <Group title=\"Option\" direction=\"column\">\n      <ListRow type=\"option\" icon=\"add_circle\" title=\"Create a new wallet\" subtitle=\"Generates a new secret recovery phrase.\" />\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-lists-list-row--settings": {
+          "id": "components-lists-list-row--settings",
+          "name": "Settings",
+          "snippet": "const Settings = function Render() {\n  const [on, setOn] = useState(true);\n  return (\n    <SettingsGroup>\n      <ListRow type=\"settings\" variant=\"toggle\" icon=\"lock\" title=\"App lock\" subtitle=\"Ask for authentication on open.\" toggleValue={on} onToggleChange={setOn} />\n      <ListRow type=\"settings\" variant=\"chevron\" icon=\"fingerprint\" title=\"Set passcode\" subtitle=\"Used to unlock the app.\" onPress={fn()} />\n      <ListRow type=\"settings\" variant=\"value\" icon=\"information\" title=\"Lock after\" value=\"1 minute\" onPress={fn()} />\n    </SettingsGroup>\n  );\n};",
+          "template": [
+            "const Settings = function Render() {\n  const [on, setOn] = useState(true);\n  return (\n    <SettingsGroup>\n      <ListRow type=\"settings\" variant=\"toggle\" icon=\"lock\" title=\"App lock\" subtitle=\"Ask for authentication on open.\" toggleValue={on} onToggleChange={setOn} />\n      <ListRow type=\"settings\" variant=\"chevron\" icon=\"fingerprint\" title=\"Set passcode\" subtitle=\"Used to unlock the app.\" onPress={fn()} />\n      <ListRow type=\"settings\" variant=\"value\" icon=\"information\" title=\"Lock after\" value=\"1 minute\" onPress={fn()} />\n    </SettingsGroup>\n  );\n};"
+          ]
+        },
+        "components-lists-list-row--select-accounts": {
+          "id": "components-lists-list-row--select-accounts",
+          "name": "Select Accounts",
+          "snippet": "const SelectAccounts = function Render() {\n  const [sel, setSel] = useState<Record<string, boolean>>({ a: true, b: false });\n  const row = (k: string, title: string, badge: string, subtitle: string, value: string) => (\n    <ListRow\n      key={k} type=\"account\" variant={sel[k] ? 'selected' : 'default'} title={title} badge={badge} subtitle={subtitle} value={value}\n      onPress={() => setSel((s) => ({ ...s, [k]: !s[k] }))}\n    />\n  );\n  return (\n    <Group direction=\"column\" gap={8}>\n      {row('a', 'Bitcoin 1', 'Native SegWit', 'bc1q…ynyq', '$1,240.00')}\n      {row('b', 'Bitcoin 2', 'Taproot', 'bc1p…8kd2', '$0.00')}\n    </Group>\n  );\n};",
+          "template": [
+            "const SelectAccounts = function Render() {\n  const [sel, setSel] = useState<Record<string, boolean>>({ a: true, b: false });\n  const row = (k: string, title: string, badge: string, subtitle: string, value: string) => (\n    <ListRow\n      key={k} type=\"account\" variant={sel[k] ? 'selected' : 'default'} title={title} badge={badge} subtitle={subtitle} value={value}\n      onPress={() => setSel((s) => ({ ...s, [k]: !s[k] }))}\n    />\n  );\n  return (\n    <Group direction=\"column\" gap={8}>\n      {row('a', 'Bitcoin 1', 'Native SegWit', 'bc1q…ynyq', '$1,240.00')}\n      {row('b', 'Bitcoin 2', 'Taproot', 'bc1p…8kd2', '$0.00')}\n    </Group>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-marketing-website-story-illustration": {
+      "id": "components-marketing-website-story-illustration",
+      "name": "WebsiteStoryIllustration",
+      "path": "./src/components/WebsiteStoryIllustration/WebsiteStoryIllustration.stories.tsx",
+      "import": "import { Group, Showcase, Specimen, WebsiteStoryIllustration } from '@n45/design-system';",
+      "stories": {
+        "components-marketing-website-story-illustration--playground": {
+          "id": "components-marketing-website-story-illustration--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <WebsiteStoryIllustration step={1} width={390} />;",
+          "template": [
+            "const Playground = () => <WebsiteStoryIllustration",
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": " step={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={390}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "step",
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-marketing-website-story-illustration--overview": {
+          "id": "components-marketing-website-story-illustration--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"The story, in order\" gap={32}>\n      {steps.map((s) => (\n        <Specimen key={s} label={`${s}  ${websiteStoryStepNames[s]}`}>\n          <WebsiteStoryIllustration step={s} width={300} />\n        </Specimen>\n      ))}\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"The story, in order\" gap={32}>\n      {steps.map((s) => (\n        <Specimen key={s} label={`${s}  ${websiteStoryStepNames[s]}`}>\n          <WebsiteStoryIllustration step={s} width={300} />\n        </Specimen>\n      ))}\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

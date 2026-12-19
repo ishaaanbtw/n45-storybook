@@ -1,0 +1,14 @@
+import{n as e,o as t}from"./rolldown-runtime-CRPlNszT.js";import{It as n,w as r}from"./iframe-DJWm_V9f.js";import{n as i,t as a}from"./Image-BZ7rHBD7.js";import{a as o,i as s,r as c,t as l}from"./Showcase-Co7HmXDs.js";var u;function d(){return(d=e((()=>{u=new URL(`step-1-splitting-BpBGDfdC.png`,import.meta.url).href})))()}var f;function p(){return(p=e((()=>{f=new URL(`step-2-storing-BHqFYihO.png`,import.meta.url).href})))()}var m;function h(){return(h=e((()=>{m=new URL(`step-3-distributing-DDvk2BAq.png`,import.meta.url).href})))()}var g;function _(){return(_=e((()=>{g=new URL(`step-4-transactions-DHXc3ql2.png`,import.meta.url).href})))()}var v;function y(){return(y=e((()=>{v=new URL(`step-5-success-Ck8Z-Yph.png`,import.meta.url).href})))()}var b,x,S,C;function w(){return(w=e((()=>{n(),i(),d(),p(),h(),_(),y(),b=r(),x={1:u,2:f,3:m,4:g,5:v},S={1:`Splitting the Key`,2:`Storing it`,3:`Distributing it`,4:`Making Transactions`,5:`Success`},C=({step:e=1,width:t=390,style:n})=>b.jsx(a,{source:x[e],style:[{width:t,height:t*260/390},n],resizeMode:`cover`,accessibilityRole:`image`,accessibilityLabel:`Step ${e}: ${S[e]}`})})))()}var T,E,D,O,k,A;function j(){return(j=e((()=>{n(),w(),o(),T=r(),E={title:`Components/Marketing/Website Story Illustration`,component:C,parameters:{design:{type:`figma`,url:`https://www.figma.com/design/7mnDEkJxliYQyZPZDOIWXc/N45-Design-System?node-id=972-3348`},docs:{description:{component:"Five illustrations that tell how X0 protects a key, from splitting it to a signed transaction. Use one per step, in order, on the website.\n\n```tsx\n<WebsiteStoryIllustration step={3} />\n```"}}},args:{step:1,width:390},argTypes:{step:{control:`inline-radio`,options:[1,2,3,4,5]},width:{control:{type:`range`,min:200,max:1170,step:10}}}},D={},O=[1,2,3,4,5],k={parameters:{controls:{disable:!0}},render:()=>T.jsx(c,{children:T.jsx(l,{title:`The story, in order`,gap:32,children:O.map(e=>T.jsx(s,{label:`${e}  ${S[e]}`,children:T.jsx(C,{step:e,width:300})},e))})})},A=[`Playground`,`Overview`],D.parameters={...D.parameters,docs:{...D.parameters?.docs,source:{originalSource:`{}`,...D.parameters?.docs?.source}}},k.parameters={...k.parameters,docs:{...k.parameters?.docs,source:{originalSource:`{
+  parameters: { controls: { disable: true } },
+  render: () => (
+    <Showcase>
+      <Group title="The story, in order" gap={32}>
+        {steps.map((s) => (
+          <Specimen key={s} label={\`\${s}  \${websiteStoryStepNames[s]}\`}>
+            <WebsiteStoryIllustration step={s} width={300} />
+          </Specimen>
+        ))}
+      </Group>
+    </Showcase>
+  ),
+}`,...k.parameters?.docs?.source}}}})))()}j();export{k as Overview,D as Playground,A as __namedExportsOrder,E as default};

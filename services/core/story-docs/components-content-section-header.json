@@ -1,0 +1,67 @@
+{
+  "components": {
+    "components-content-section-header": {
+      "id": "components-content-section-header",
+      "name": "SectionHeader",
+      "path": "./src/components/SectionHeader/SectionHeader.stories.tsx",
+      "import": "import { Group, Phone, SectionHeader, Showcase, Specimen } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-content-section-header--playground": {
+          "id": "components-content-section-header--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <SectionHeader\n    type=\"action\"\n    title=\"Recently used\"\n    trailingLabel=\"See all\"\n    onTrailingPress={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <SectionHeader",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"action\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Recently used\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trailingLabel",
+              "text": "\n    trailingLabel=\"See all\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTrailingPress",
+              "text": "\n    onTrailingPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "title",
+                "trailingLabel",
+                "onTrailingPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-content-section-header--overview": {
+          "id": "components-content-section-header--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Token lists\" direction=\"column\" gap={24}>\n      <Specimen label=\"Action\" style={wide}><SectionHeader type=\"action\" title=\"Recently used\" trailingLabel=\"See all\" onTrailingPress={fn()} /></Specimen>\n      <Specimen label=\"Sort\" style={wide}><SectionHeader type=\"sort\" title=\"All tokens\" trailingLabel=\"Market cap ↓\" onTrailingPress={fn()} /></Specimen>\n    </Group>\n    <Group title=\"Transaction history\" direction=\"column\" gap={24}>\n      <Specimen label=\"Filter\" style={wide}><SectionHeader type=\"filter\" title=\"Today\" trailingLabel=\"Filter\" onTrailingPress={fn()} /></Specimen>\n      <Specimen label=\"Count\" style={wide}><SectionHeader type=\"count\" title=\"Today\" trailingLabel=\"12 txns\" /></Specimen>\n      <Specimen label=\"Title\" style={wide}><SectionHeader type=\"title\" title=\"Yesterday\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Token lists\" direction=\"column\" gap={24}>\n      <Specimen label=\"Action\" style={wide}><SectionHeader type=\"action\" title=\"Recently used\" trailingLabel=\"See all\" onTrailingPress={fn()} /></Specimen>\n      <Specimen label=\"Sort\" style={wide}><SectionHeader type=\"sort\" title=\"All tokens\" trailingLabel=\"Market cap ↓\" onTrailingPress={fn()} /></Specimen>\n    </Group>\n    <Group title=\"Transaction history\" direction=\"column\" gap={24}>\n      <Specimen label=\"Filter\" style={wide}><SectionHeader type=\"filter\" title=\"Today\" trailingLabel=\"Filter\" onTrailingPress={fn()} /></Specimen>\n      <Specimen label=\"Count\" style={wide}><SectionHeader type=\"count\" title=\"Today\" trailingLabel=\"12 txns\" /></Specimen>\n      <Specimen label=\"Title\" style={wide}><SectionHeader type=\"title\" title=\"Yesterday\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

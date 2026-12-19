@@ -1,0 +1,595 @@
+{
+  "components": {
+    "components-cylock-pin-core": {
+      "id": "components-cylock-pin-core",
+      "path": "./src/components/CyLockPinCore/CyLockPinCore.stories.tsx",
+      "name": "CyLockPinCore",
+      "description": "The PIN entry block used in CyLock flows: numbered step heading, secure PIN field(s) with a reveal toggle,\nand an attempts-left warning. Digits only; calls `onComplete` when the PIN reaches `maxLength`\n(and, in Confirm, when both entries match).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockPinCore",
+        "exportName": "CyLockPinCore",
+        "filePath": "src/components/CyLockPinCore/CyLockPinCore.tsx",
+        "props": {
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"withNotice\" | \"confirm\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"withNotice\""
+                },
+                {
+                  "value": "\"confirm\""
+                }
+              ]
+            },
+            "description": "First entry, after a wrong PIN, or setting a new PIN.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "stepNumber": {
+            "name": "stepNumber",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Step number in the badge.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Step title.",
+            "defaultValue": {
+              "value": "'Enter PIN for Main Wallet'"
+            },
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Helper copy under the title (hidden in With Notice).",
+            "defaultValue": {
+              "value": "'Each card allows 3 PIN attempts. After that, Main Wallet locks.'"
+            },
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "pinLabel": {
+            "name": "pinLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label of the PIN field.",
+            "defaultValue": {
+              "value": "'Enter PIN'"
+            },
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "confirmLabel": {
+            "name": "confirmLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label of the second field in Confirm.",
+            "defaultValue": {
+              "value": "'Re-Enter PIN'"
+            },
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "notice": {
+            "name": "notice",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Warning message shown in With Notice.",
+            "defaultValue": {
+              "value": "'Card 1 has 1 attempt left. A wrong PIN on Card 1 will lock Main Wallet.'"
+            },
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "pin": {
+            "name": "pin",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "PIN value. Leave unset to let the component hold it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "onChangePin": {
+            "name": "onChangePin",
+            "required": false,
+            "type": {
+              "name": "(pin: string) => void"
+            },
+            "description": "Called with digits only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "confirmPin": {
+            "name": "confirmPin",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Re-entered PIN value (controlled, Confirm only).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "onChangeConfirmPin": {
+            "name": "onChangeConfirmPin",
+            "required": false,
+            "type": {
+              "name": "(pin: string) => void"
+            },
+            "description": "Called with digits only (Confirm only).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "maxLength": {
+            "name": "maxLength",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Max PIN length. Default 8.",
+            "defaultValue": {
+              "value": "8"
+            },
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "onComplete": {
+            "name": "onComplete",
+            "required": false,
+            "type": {
+              "name": "(pin: string) => void"
+            },
+            "description": "Called when the PIN is complete (both fields match in Confirm).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Focus the first field on mount.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "forceFocused": {
+            "name": "forceFocused",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Pin the focus look, for docs and tests.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockPinCoreProps",
+              "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockPinCoreProps",
+                "fileName": "src/components/CyLockPinCore/CyLockPinCore.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "state": {
+          "name": "state",
+          "description": "First entry, after a wrong PIN, or setting a new PIN.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"withNotice\" | \"confirm\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "withNotice",
+              "confirm"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"withNotice\" | \"confirm\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "stepNumber": {
+          "name": "stepNumber",
+          "description": "Step number in the badge.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Step title.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Enter PIN for Main Wallet'"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "Helper copy under the title (hidden in With Notice).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Each card allows 3 PIN attempts. After that, Main Wallet locks.'"
+            }
+          }
+        },
+        "pinLabel": {
+          "name": "pinLabel",
+          "description": "Label of the PIN field.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Enter PIN'"
+            }
+          }
+        },
+        "confirmLabel": {
+          "name": "confirmLabel",
+          "description": "Label of the second field in Confirm.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Re-Enter PIN'"
+            }
+          }
+        },
+        "notice": {
+          "name": "notice",
+          "description": "Warning message shown in With Notice.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Card 1 has 1 attempt left. A wrong PIN on Card 1 will lock Main Wallet.'"
+            }
+          }
+        },
+        "pin": {
+          "name": "pin",
+          "description": "PIN value. Leave unset to let the component hold it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChangePin": {
+          "name": "onChangePin",
+          "description": "Called with digits only.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pin: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pin: string) => void"
+            }
+          }
+        },
+        "confirmPin": {
+          "name": "confirmPin",
+          "description": "Re-entered PIN value (controlled, Confirm only).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChangeConfirmPin": {
+          "name": "onChangeConfirmPin",
+          "description": "Called with digits only (Confirm only).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pin: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pin: string) => void"
+            }
+          }
+        },
+        "maxLength": {
+          "name": "maxLength",
+          "description": "Max PIN length. Default 8.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            }
+          }
+        },
+        "onComplete": {
+          "name": "onComplete",
+          "description": "Called when the PIN is complete (both fields match in Confirm).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(pin: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(pin: string) => void"
+            }
+          }
+        },
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "Focus the first field on mount.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "forceFocused": {
+          "name": "forceFocused",
+          "description": "Pin the focus look, for docs and tests.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

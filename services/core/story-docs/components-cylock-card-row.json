@@ -1,0 +1,67 @@
+{
+  "components": {
+    "components-cylock-card-row": {
+      "id": "components-cylock-card-row",
+      "name": "CyLockCardRow",
+      "path": "./src/components/CyLockCardRow/CyLockCardRow.stories.tsx",
+      "import": "import { CyLockCardRow, Group, Phone, Showcase } from '@n45/design-system';",
+      "stories": {
+        "components-cylock-card-row--playground": {
+          "id": "components-cylock-card-row--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <CyLockCardRow\n    cardNumber={2}\n    walletName=\"Main Wallet\"\n    attemptsLeft={2}\n    locked\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <CyLockCardRow",
+            {
+              "kind": "attr",
+              "arg": "cardNumber",
+              "text": "\n    cardNumber={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "walletName",
+              "text": "\n    walletName=\"Main Wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "attemptsLeft",
+              "text": "\n    attemptsLeft={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locked",
+              "text": "\n    locked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cardNumber",
+                "walletName",
+                "attemptsLeft",
+                "locked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cylock-card-row--overview": {
+          "id": "components-cylock-card-row--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Locked\" direction=\"column\" gap={12}>\n      <CyLockCardRow attemptsLeft={2} />\n      <CyLockCardRow attemptsLeft={0} attemptsLabel=\"No attempts left\" />\n    </Group>\n    <Group title=\"Unlocked\" direction=\"column\">\n      <CyLockCardRow attemptsLeft={3} locked={false} supportingCopy=\"Card 2 unlocked Main Wallet\" />\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Locked\" direction=\"column\" gap={12}>\n      <CyLockCardRow attemptsLeft={2} />\n      <CyLockCardRow attemptsLeft={0} attemptsLabel=\"No attempts left\" />\n    </Group>\n    <Group title=\"Unlocked\" direction=\"column\">\n      <CyLockCardRow attemptsLeft={3} locked={false} supportingCopy=\"Card 2 unlocked Main Wallet\" />\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

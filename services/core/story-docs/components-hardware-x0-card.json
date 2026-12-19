@@ -1,0 +1,60 @@
+{
+  "components": {
+    "components-hardware-x0-card": {
+      "id": "components-hardware-x0-card",
+      "name": "X0Card",
+      "path": "./src/components/X0Card/X0Card.stories.tsx",
+      "import": "import { Group, Showcase, Specimen, X0Card } from '@n45/design-system';",
+      "stories": {
+        "components-hardware-x0-card--playground": {
+          "id": "components-hardware-x0-card--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <X0Card state=\"filled\" number={2} width={120} />;",
+          "template": [
+            "const Playground = () => <X0Card",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"filled\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "number",
+              "text": " number={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={120}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state",
+                "number",
+                "width"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-hardware-x0-card--overview": {
+          "id": "components-hardware-x0-card--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Filled\"><X0Card number={1} state=\"filled\" width={96} /></Specimen>\n      <Specimen label=\"Unfilled\"><X0Card number={1} state=\"unfilled\" width={96} /></Specimen>\n      <Specimen label=\"Reading\"><X0Card number={1} state=\"loading\" width={96} /></Specimen>\n      <Specimen label=\"Correct\"><X0Card number={1} state=\"correct\" width={96} /></Specimen>\n      <Specimen label=\"Incorrect\"><X0Card number={1} state=\"incorrect\" width={96} /></Specimen>\n    </Group>\n    <Group title=\"A set of four\" gap={12}>\n      <X0Card number={1} state=\"correct\" width={64} />\n      <X0Card number={2} state=\"correct\" width={64} />\n      <X0Card number={3} state=\"loading\" width={64} />\n      <X0Card number={4} state=\"unfilled\" width={64} />\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Filled\"><X0Card number={1} state=\"filled\" width={96} /></Specimen>\n      <Specimen label=\"Unfilled\"><X0Card number={1} state=\"unfilled\" width={96} /></Specimen>\n      <Specimen label=\"Reading\"><X0Card number={1} state=\"loading\" width={96} /></Specimen>\n      <Specimen label=\"Correct\"><X0Card number={1} state=\"correct\" width={96} /></Specimen>\n      <Specimen label=\"Incorrect\"><X0Card number={1} state=\"incorrect\" width={96} /></Specimen>\n    </Group>\n    <Group title=\"A set of four\" gap={12}>\n      <X0Card number={1} state=\"correct\" width={64} />\n      <X0Card number={2} state=\"correct\" width={64} />\n      <X0Card number={3} state=\"loading\" width={64} />\n      <X0Card number={4} state=\"unfilled\" width={64} />\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

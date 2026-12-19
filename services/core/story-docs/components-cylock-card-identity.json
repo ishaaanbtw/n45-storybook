@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-cylock-card-identity": {
+      "id": "components-cylock-card-identity",
+      "name": "CyLockCardIdentity",
+      "path": "./src/components/CyLockCardIdentity/CyLockCardIdentity.stories.tsx",
+      "import": "import { CyLockCardIdentity, Group, Phone, Showcase } from '@n45/design-system';",
+      "stories": {
+        "components-cylock-card-identity--playground": {
+          "id": "components-cylock-card-identity--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <CyLockCardIdentity\n    cardNumber={2}\n    supportingCopy=\"Unlock with this card only\"\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <CyLockCardIdentity",
+            {
+              "kind": "attr",
+              "arg": "cardNumber",
+              "text": "\n    cardNumber={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "supportingCopy",
+              "text": "\n    supportingCopy=\"Unlock with this card only\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cardNumber",
+                "supportingCopy"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-cylock-card-identity--overview": {
+          "id": "components-cylock-card-identity--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Unlock step\" direction=\"column\">\n      <CyLockCardIdentity cardNumber={2} />\n    </Group>\n    <Group title=\"Tap guidance\" direction=\"column\">\n      <CyLockCardIdentity cardNumber={4} supportingCopy=\"Hold Card 4 to the back of your phone\" />\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Unlock step\" direction=\"column\">\n      <CyLockCardIdentity cardNumber={2} />\n    </Group>\n    <Group title=\"Tap guidance\" direction=\"column\">\n      <CyLockCardIdentity cardNumber={4} supportingCopy=\"Hold Card 4 to the back of your phone\" />\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

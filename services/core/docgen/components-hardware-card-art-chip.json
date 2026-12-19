@@ -1,0 +1,90 @@
+{
+  "components": {
+    "components-hardware-card-art-chip": {
+      "id": "components-hardware-card-art-chip",
+      "path": "./src/components/CardArtChip/CardArtChip.stories.tsx",
+      "name": "CardArtChip",
+      "description": "EMV chip artwork for X0 card illustrations. Sits on a light card face.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CardArtChip",
+        "exportName": "CardArtChip",
+        "filePath": "src/components/CardArtChip/CardArtChip.tsx",
+        "props": {
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Width in px. Height keeps the chip's ratio.",
+            "defaultValue": {
+              "value": "56"
+            },
+            "parent": {
+              "name": "CardArtChipProps",
+              "fileName": "src/components/CardArtChip/CardArtChip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardArtChipProps",
+                "fileName": "src/components/CardArtChip/CardArtChip.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardArtChipProps",
+              "fileName": "src/components/CardArtChip/CardArtChip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardArtChipProps",
+                "fileName": "src/components/CardArtChip/CardArtChip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "width": {
+          "name": "width",
+          "description": "Width in px. Height keeps the chip's ratio.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "56"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

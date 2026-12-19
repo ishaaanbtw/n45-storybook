@@ -1,0 +1,95 @@
+{
+  "components": {
+    "components-content-instruction-step": {
+      "id": "components-content-instruction-step",
+      "name": "InstructionStep",
+      "path": "./src/components/InstructionStep/InstructionStep.stories.tsx",
+      "import": "import { Group, InstructionStep, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "components-content-instruction-step--playground": {
+          "id": "components-content-instruction-step--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <InstructionStep\n    variant=\"timeline\"\n    position=\"last\"\n    number={1}\n    icon=\"wallet_3\"\n    title=\"Enter your wallet PIN\"\n    description=\"You will be asked for the PIN and passphrase of the selected wallet.\"\n    showDescription\n    showIcon\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <InstructionStep",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"timeline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "position",
+              "text": "\n    position=\"last\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "number",
+              "text": "\n    number={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"wallet_3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Enter your wallet PIN\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"You will be asked for the PIN and passphrase of the selected wallet.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showDescription",
+              "text": "\n    showDescription",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showIcon",
+              "text": "\n    showIcon",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "position",
+                "number",
+                "icon",
+                "title",
+                "description",
+                "showDescription",
+                "showIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-content-instruction-step--overview": {
+          "id": "components-content-instruction-step--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Timeline\" direction=\"column\">\n      <View>\n        <InstructionStep number={1} icon=\"wallet_3\" title=\"Enter your wallet PIN\" description=\"You will be asked for the PIN and passphrase of the selected wallet.\" />\n        <InstructionStep number={2} icon=\"finger_tap\" title=\"Tap any X1 card\" description=\"Hold one of your cards to the X0 Vault to verify.\" />\n        <InstructionStep number={3} icon=\"delete\" position=\"last\" title=\"Wallet is deleted\" description=\"Once verified, the wallet and its data are removed from this device.\" />\n      </View>\n    </Group>\n    <Group title=\"Heading\" direction=\"column\">\n      <Specimen style={{ alignItems: 'stretch' }}>\n        <InstructionStep variant=\"heading\" number={1} title=\"Write down your recovery phrase\" description=\"Keep it offline, somewhere only you can reach.\" />\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Timeline\" direction=\"column\">\n      <View>\n        <InstructionStep number={1} icon=\"wallet_3\" title=\"Enter your wallet PIN\" description=\"You will be asked for the PIN and passphrase of the selected wallet.\" />\n        <InstructionStep number={2} icon=\"finger_tap\" title=\"Tap any X1 card\" description=\"Hold one of your cards to the X0 Vault to verify.\" />\n        <InstructionStep number={3} icon=\"delete\" position=\"last\" title=\"Wallet is deleted\" description=\"Once verified, the wallet and its data are removed from this device.\" />\n      </View>\n    </Group>\n    <Group title=\"Heading\" direction=\"column\">\n      <Specimen style={{ alignItems: 'stretch' }}>\n        <InstructionStep variant=\"heading\" number={1} title=\"Write down your recovery phrase\" description=\"Keep it offline, somewhere only you can reach.\" />\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

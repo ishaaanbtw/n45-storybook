@@ -1,0 +1,232 @@
+{
+  "components": {
+    "components-content-bullet-list-item": {
+      "id": "components-content-bullet-list-item",
+      "path": "./src/components/BulletListItem/BulletListItem.stories.tsx",
+      "name": "BulletListItem",
+      "description": "One row of a Bullet List: a marker (dot, number or check) plus wrapping text.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BulletListItem",
+        "exportName": "BulletListItem",
+        "filePath": "src/components/BulletListItem/BulletListItem.tsx",
+        "props": {
+          "text": {
+            "name": "text",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Row text. Wraps.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletListItemProps",
+              "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListItemProps",
+                "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+              }
+            ]
+          },
+          "marker": {
+            "name": "marker",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"dot\" | \"number\" | \"check\"",
+              "value": [
+                {
+                  "value": "\"dot\""
+                },
+                {
+                  "value": "\"number\""
+                },
+                {
+                  "value": "\"check\""
+                }
+              ]
+            },
+            "description": "Dot, number or check.",
+            "defaultValue": {
+              "value": "'dot'"
+            },
+            "parent": {
+              "name": "BulletListItemProps",
+              "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListItemProps",
+                "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"accent\" | \"neutral\" | \"success\"",
+              "value": [
+                {
+                  "value": "\"accent\""
+                },
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"success\""
+                }
+              ]
+            },
+            "description": "Marker colour.",
+            "defaultValue": {
+              "value": "'accent'"
+            },
+            "parent": {
+              "name": "BulletListItemProps",
+              "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListItemProps",
+                "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+              }
+            ]
+          },
+          "number": {
+            "name": "number",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Number marker label, e.g. `2.`.",
+            "defaultValue": {
+              "value": "'1.'"
+            },
+            "parent": {
+              "name": "BulletListItemProps",
+              "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListItemProps",
+                "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BulletListItemProps",
+              "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BulletListItemProps",
+                "fileName": "src/components/BulletListItem/BulletListItem.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "text": {
+          "name": "text",
+          "description": "Row text. Wraps.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "marker": {
+          "name": "marker",
+          "description": "Dot, number or check.",
+          "type": {
+            "required": false,
+            "raw": "\"dot\" | \"number\" | \"check\"",
+            "name": "enum",
+            "value": [
+              "dot",
+              "number",
+              "check"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dot\" | \"number\" | \"check\""
+            },
+            "defaultValue": {
+              "summary": "'dot'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Marker colour.",
+          "type": {
+            "required": false,
+            "raw": "\"accent\" | \"neutral\" | \"success\"",
+            "name": "enum",
+            "value": [
+              "accent",
+              "neutral",
+              "success"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"accent\" | \"neutral\" | \"success\""
+            },
+            "defaultValue": {
+              "summary": "'accent'"
+            }
+          }
+        },
+        "number": {
+          "name": "number",
+          "description": "Number marker label, e.g. `2.`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'1.'"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

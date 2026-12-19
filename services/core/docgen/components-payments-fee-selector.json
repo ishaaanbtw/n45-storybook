@@ -1,0 +1,537 @@
+{
+  "components": {
+    "components-payments-fee-selector": {
+      "id": "components-payments-fee-selector",
+      "path": "./src/components/FeeSelector/FeeSelector.stories.tsx",
+      "name": "FeeSelector",
+      "description": "Network fee picker: presets, a slider and the estimated cost. Controlled.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FeeSelector",
+        "exportName": "FeeSelector",
+        "filePath": "src/components/FeeSelector/FeeSelector.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"slow\" | \"standard\" | \"fast\" | \"custom\"",
+              "value": [
+                {
+                  "value": "\"slow\""
+                },
+                {
+                  "value": "\"standard\""
+                },
+                {
+                  "value": "\"fast\""
+                },
+                {
+                  "value": "\"custom\""
+                }
+              ]
+            },
+            "description": "Selected level. `custom` after a slider drag.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(level: FeeLevel) => void"
+            },
+            "description": "Called with the new level.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "sliderValue": {
+            "name": "sliderValue",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Slider position, 0 to 1. Defaults to the preset's.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "onSliderChange": {
+            "name": "onSliderChange",
+            "required": false,
+            "type": {
+              "name": "(position: number) => void"
+            },
+            "description": "Called while the slider is dragged.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Section label.",
+            "defaultValue": {
+              "value": "'Network Fees'"
+            },
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "presets": {
+            "name": "presets",
+            "required": false,
+            "type": {
+              "name": "FeePreset[]",
+              "element": {
+                "name": "FeePreset"
+              }
+            },
+            "description": "Preset chips.",
+            "defaultValue": {
+              "value": "[\n  { value: 'slow', label: 'Slow', position: 0.15 },\n  { value: 'standard', label: 'Standard', position: 0.48 },\n  { value: 'fast', label: 'Fast', position: 0.85 },\n]"
+            },
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "estimatedFee": {
+            "name": "estimatedFee",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Estimated fee in crypto.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "fiatEquivalent": {
+            "name": "fiatEquivalent",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Fee in fiat.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "showAlert": {
+            "name": "showAlert",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the fee note.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "alertStatus": {
+            "name": "alertStatus",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "Note style. Defaults by level.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "alertMessage": {
+            "name": "alertMessage",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Note text. Defaults by level.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "estimatedTime": {
+            "name": "estimatedTime",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Confirmation time, e.g. `~10 minutes`; shown as its own line in the summary.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "sliderLabels": {
+            "name": "sliderLabels",
+            "required": false,
+            "type": {
+              "name": "[string, string, string]"
+            },
+            "description": "Slider end labels.",
+            "defaultValue": {
+              "value": "['Min', 'Recommended', 'Max']"
+            },
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FeeSelectorProps",
+              "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FeeSelectorProps",
+                "fileName": "src/components/FeeSelector/FeeSelector.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Selected level. `custom` after a slider drag.",
+          "type": {
+            "required": true,
+            "raw": "\"slow\" | \"standard\" | \"fast\" | \"custom\"",
+            "name": "enum",
+            "value": [
+              "slow",
+              "standard",
+              "fast",
+              "custom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"slow\" | \"standard\" | \"fast\" | \"custom\""
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called with the new level.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(level: FeeLevel) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(level: FeeLevel) => void"
+            }
+          }
+        },
+        "sliderValue": {
+          "name": "sliderValue",
+          "description": "Slider position, 0 to 1. Defaults to the preset's.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onSliderChange": {
+          "name": "onSliderChange",
+          "description": "Called while the slider is dragged.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(position: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(position: number) => void"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Section label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Network Fees'"
+            }
+          }
+        },
+        "presets": {
+          "name": "presets",
+          "description": "Preset chips.",
+          "type": {
+            "required": false,
+            "raw": "FeePreset[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "FeePreset"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "FeePreset[]"
+            },
+            "defaultValue": {
+              "summary": "array",
+              "detail": "[\n  {\n    value: 'slow',\n    label: 'Slow',\n    position: 0.15\n  },\n  {\n    value: 'standard',\n    label: 'Standard',\n    position: 0.48\n  },\n  {\n    value: 'fast',\n    label: 'Fast',\n    position: 0.85\n  }\n]"
+            }
+          }
+        },
+        "estimatedFee": {
+          "name": "estimatedFee",
+          "description": "Estimated fee in crypto.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "fiatEquivalent": {
+          "name": "fiatEquivalent",
+          "description": "Fee in fiat.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "showAlert": {
+          "name": "showAlert",
+          "description": "Show the fee note.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "alertStatus": {
+          "name": "alertStatus",
+          "description": "Note style. Defaults by level.",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"warning\""
+            }
+          }
+        },
+        "alertMessage": {
+          "name": "alertMessage",
+          "description": "Note text. Defaults by level.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "estimatedTime": {
+          "name": "estimatedTime",
+          "description": "Confirmation time, e.g. `~10 minutes`; shown as its own line in the summary.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "sliderLabels": {
+          "name": "sliderLabels",
+          "description": "Slider end labels.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[string, string, string]"
+          },
+          "table": {
+            "type": {
+              "summary": "[string, string, string]"
+            },
+            "defaultValue": {
+              "summary": "['Min', 'Recommended', 'Max']"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

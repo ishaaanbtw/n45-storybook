@@ -1,0 +1,190 @@
+{
+  "components": {
+    "components-selection-segmented-control": {
+      "id": "components-selection-segmented-control",
+      "path": "./src/components/SegmentedControl/SegmentedControl.stories.tsx",
+      "name": "SegmentedControl",
+      "description": "Switch between 2–4 views of the same list (e.g. Tokens / Trending / Watchlist). Segments share the width equally.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SegmentedControl",
+        "exportName": "SegmentedControl",
+        "filePath": "src/components/SegmentedControl/SegmentedControl.tsx",
+        "props": {
+          "segments": {
+            "name": "segments",
+            "required": true,
+            "type": {
+              "name": "(string | SegmentedControlOption)[]",
+              "element": {
+                "name": "string | SegmentedControlOption"
+              }
+            },
+            "description": "Segments, left to right. A string is both label and value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Selected value (controlled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initially selected value (uncontrolled). Defaults to the first segment.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called with the tapped segment's value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProps",
+              "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SegmentedControlProps",
+                "fileName": "src/components/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "segments": {
+          "name": "segments",
+          "description": "Segments, left to right. A string is both label and value.",
+          "type": {
+            "required": true,
+            "raw": "(string | SegmentedControlOption)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "string | SegmentedControlOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(string | SegmentedControlOption)[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Selected value (controlled).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initially selected value (uncontrolled). Defaults to the first segment.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called with the tapped segment's value.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

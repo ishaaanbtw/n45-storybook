@@ -1,0 +1,18 @@
+{
+  "components": {
+    "introduction--docs": {
+      "id": "introduction--docs",
+      "name": "introduction--docs",
+      "docs": {
+        "introduction--docs": {
+          "id": "introduction--docs",
+          "name": "Docs",
+          "path": "./src/docs/Introduction.mdx",
+          "title": "Introduction",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"Introduction\" />\n\n# N45 Design System\n\nN45 is the design system behind Cypherock's apps: dark, precise and calm. This Storybook is the coded version of the [N45 Figma library](https://www.figma.com/design/7mnDEkJxliYQyZPZDOIWXc/N45-Design-System). Every component here is a working **React Native** component that runs on iOS, Android and the web.\n\n## What's inside\n\n| Section | What you'll find |\n| --- | --- |\n| **Foundations** | Colours (palette → semantic → component tokens), typography, spacing, radius, icon sizes, elevation |\n| **Components** | Every component from Figma, with all its variants, live controls, usage notes and a link to its Figma source |\n| **Icons** | All 751 icons in fill and unfilled styles, searchable |\n\n## Install\n\n```bash\nnpm install @n45/design-system react-native-svg\n```\n\nLoad the fonts **Host Grotesk** and **Plus Jakarta Sans** (Google Fonts). On native, register them per weight as `HostGrotesk-Regular | Medium | SemiBold | Bold` and `PlusJakartaSans-…`, for example with `expo-font`.\n\n## Use\n\n```tsx\nimport { Button, Text, Icon, colors, spacing } from '@n45/design-system';\n\nexport function Empty() {\n  return (\n    <View style={{ padding: spacing[4], gap: spacing[3], backgroundColor: colors.background.base }}>\n      <Icon name=\"wallet\" variant=\"unfilled\" size=\"xl\" color={colors.icon.secondary} />\n      <Text variant=\"headingMdSemibold\">No wallets yet</Text>\n      <Text variant=\"bodySmRegular\" color={colors.text.secondary}>Add one to get started.</Text>\n      <Button label=\"Add wallet\" leftIcon=\"add\" fullWidth onPress={addWallet} />\n    </View>\n  );\n}\n```\n\n## Principles\n\n- **Tokens, never hex.** Use `colors.*`, `spacing[*]`, `radius.*`. Semantic tokens say what a colour is for, so a redesign changes one file.\n- **One `<Text>` for all copy.** Pick a `variant`; it maps one-to-one to a Figma text style.\n- **Props mirror Figma.** A Figma property `Type=Secondary` is `type=\"secondary\"` in code; `Show Right Arrow` is `showRightArrow`.\n- **Figma is the source of truth.** Each component's page links to its Figma node. Tokens and icons are generated from Figma by scripts in `scripts/`.\n\n## For AI agents\n\nWhen generating UI with N45: import only from `@n45/design-system`; build screens from these components; use `colors`/`spacing`/`radius` tokens for anything custom; choose icons by name from the Icons gallery; keep screens dark (`colors.background.base`). Each component's docs page lists every prop with its type and description.\n",
+          "summary": "# N45 Design System N45 is the design system behind Cypherock's apps: dark, precise and ca..."
+        }
+      }
+    }
+  }
+}

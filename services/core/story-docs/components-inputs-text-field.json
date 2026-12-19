@@ -1,0 +1,261 @@
+{
+  "components": {
+    "components-inputs-text-field": {
+      "id": "components-inputs-text-field",
+      "name": "TextField",
+      "path": "./src/components/TextField/TextField.stories.tsx",
+      "import": "import { Group, Phone, Showcase, Specimen, TextField } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-inputs-text-field--playground": {
+          "id": "components-inputs-text-field--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <TextField\n    label=\"Amount\"\n    placeholder=\"0.00\"\n    rightText=\"ETH\"\n    type=\"field\"\n    keyboardType=\"decimal-pad\"\n    onChangeText={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Amount\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"0.00\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightText",
+              "text": "\n    rightText=\"ETH\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyboardType",
+              "text": "\n    keyboardType=\"decimal-pad\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChangeText",
+              "text": "\n    onChangeText={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "rightText",
+                "type",
+                "keyboardType",
+                "onChangeText"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-inputs-text-field--overview": {
+          "id": "components-inputs-text-field--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\">\n      <Field label=\"Field\"><TextField label=\"Amount\" placeholder=\"0.00\" rightText=\"ETH\" /></Field>\n      <Field label=\"Password\"><TextField label=\"Password\" placeholder=\"Enter password\" secure /></Field>\n      <Field label=\"Search bar\"><TextField type=\"searchBar\" placeholder=\"Search tokens\" /></Field>\n      <Field label=\"Text area\"><TextField type=\"textArea\" label=\"Note\" placeholder=\"Add a note for this transfer\" /></Field>\n    </Group>\n    <Group title=\"States\">\n      <Field label=\"Focused\"><TextField label=\"Amount\" placeholder=\"0.00\" rightText=\"ETH\" forceState=\"focused\" /></Field>\n      <Field label=\"Error\"><TextField label=\"Amount\" defaultValue=\"4.2\" rightText=\"ETH\" status=\"error\" helperText=\"Not enough ETH. Balance is 1.204\" /></Field>\n      <Field label=\"Success\"><TextField label=\"Wallet name\" defaultValue=\"Savings\" status=\"success\" helperText=\"Name is available\" /></Field>\n      <Field label=\"Loading\"><TextField label=\"Recipient\" defaultValue=\"vitalik.eth\" loading /></Field>\n      <Field label=\"Read only\"><TextField label=\"Network\" defaultValue=\"Ethereum\" readOnly /></Field>\n      <Field label=\"Disabled\"><TextField label=\"Amount\" placeholder=\"0.00\" rightText=\"ETH\" disabled /></Field>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\">\n      <Field label=\"Field\"><TextField label=\"Amount\" placeholder=\"0.00\" rightText=\"ETH\" /></Field>\n      <Field label=\"Password\"><TextField label=\"Password\" placeholder=\"Enter password\" secure /></Field>\n      <Field label=\"Search bar\"><TextField type=\"searchBar\" placeholder=\"Search tokens\" /></Field>\n      <Field label=\"Text area\"><TextField type=\"textArea\" label=\"Note\" placeholder=\"Add a note for this transfer\" /></Field>\n    </Group>\n    <Group title=\"States\">\n      <Field label=\"Focused\"><TextField label=\"Amount\" placeholder=\"0.00\" rightText=\"ETH\" forceState=\"focused\" /></Field>\n      <Field label=\"Error\"><TextField label=\"Amount\" defaultValue=\"4.2\" rightText=\"ETH\" status=\"error\" helperText=\"Not enough ETH. Balance is 1.204\" /></Field>\n      <Field label=\"Success\"><TextField label=\"Wallet name\" defaultValue=\"Savings\" status=\"success\" helperText=\"Name is available\" /></Field>\n      <Field label=\"Loading\"><TextField label=\"Recipient\" defaultValue=\"vitalik.eth\" loading /></Field>\n      <Field label=\"Read only\"><TextField label=\"Network\" defaultValue=\"Ethereum\" readOnly /></Field>\n      <Field label=\"Disabled\"><TextField label=\"Amount\" placeholder=\"0.00\" rightText=\"ETH\" disabled /></Field>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-inputs-text-field--character-count": {
+          "id": "components-inputs-text-field--character-count",
+          "name": "Character Count",
+          "snippet": "const CharacterCount = () => (\n  <TextField\n    label=\"Wallet name\"\n    placeholder=\"Name your wallet\"\n    rightText={undefined}\n    type=\"field\"\n    keyboardType=\"default\"\n    onChangeText={fn()}\n    showCharacterCount\n    maxLength={20}\n    defaultValue=\"Cold storage\"\n    helperText=\"Only you can see this\"\n  />\n);",
+          "template": [
+            "const CharacterCount = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Wallet name\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Name your wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightText",
+              "text": "\n    rightText={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyboardType",
+              "text": "\n    keyboardType=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChangeText",
+              "text": "\n    onChangeText={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCharacterCount",
+              "text": "\n    showCharacterCount",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Cold storage\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helperText",
+              "text": "\n    helperText=\"Only you can see this\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "rightText",
+                "type",
+                "keyboardType",
+                "onChangeText",
+                "showCharacterCount",
+                "maxLength",
+                "defaultValue",
+                "helperText"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Live counter: type past 20 characters to see the over-limit state."
+        },
+        "components-inputs-text-field--with-apply": {
+          "id": "components-inputs-text-field--with-apply",
+          "name": "With Apply",
+          "snippet": "const WithApply = () => (\n  <TextField\n    label=\"Referral code\"\n    placeholder=\"Enter code\"\n    rightText={undefined}\n    type=\"field\"\n    keyboardType=\"default\"\n    onChangeText={fn()}\n    applyLabel=\"Apply\"\n    onApply={fn()}\n    onDismiss={fn()}\n  />\n);",
+          "template": [
+            "const WithApply = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Referral code\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Enter code\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightText",
+              "text": "\n    rightText={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"field\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "keyboardType",
+              "text": "\n    keyboardType=\"default\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChangeText",
+              "text": "\n    onChangeText={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "applyLabel",
+              "text": "\n    applyLabel=\"Apply\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onApply",
+              "text": "\n    onApply={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": "\n    onDismiss={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "rightText",
+                "type",
+                "keyboardType",
+                "onChangeText",
+                "applyLabel",
+                "onApply",
+                "onDismiss"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "An inline Apply action, for codes and quick confirms."
+        },
+        "components-inputs-text-field--form": {
+          "id": "components-inputs-text-field--form",
+          "name": "Form",
+          "snippet": "const Form = () => (\n  <Phone gap={20}>\n    <TextField label=\"Recipient\" placeholder=\"Address or ENS name\" />\n    <TextField label=\"Amount\" placeholder=\"0.00\" rightText=\"ETH\" keyboardType=\"decimal-pad\" helperText=\"Balance 1.204 ETH\" />\n    <TextField type=\"textArea\" label=\"Note\" placeholder=\"Optional\" />\n  </Phone>\n);",
+          "template": [
+            "const Form = () => (\n  <Phone gap={20}>\n    <TextField label=\"Recipient\" placeholder=\"Address or ENS name\" />\n    <TextField label=\"Amount\" placeholder=\"0.00\" rightText=\"ETH\" keyboardType=\"decimal-pad\" helperText=\"Balance 1.204 ETH\" />\n    <TextField type=\"textArea\" label=\"Note\" placeholder=\"Optional\" />\n  </Phone>\n);"
+          ],
+          "description": "A short form: fields stack 20px apart at phone width."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

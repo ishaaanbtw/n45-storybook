@@ -1,0 +1,215 @@
+{
+  "components": {
+    "components-cylock-wait-progress": {
+      "id": "components-cylock-wait-progress",
+      "path": "./src/components/CyLockWaitProgress/CyLockWaitProgress.stories.tsx",
+      "name": "CyLockWaitProgress",
+      "description": "Lockout countdown card: next attempt time, a progress bar and percent complete.\nPass `readyAt` + `startedAt` for a live countdown, or set `readyEstimate` / `progress` yourself.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockWaitProgress",
+        "exportName": "CyLockWaitProgress",
+        "filePath": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx",
+        "props": {
+          "readyEstimate": {
+            "name": "readyEstimate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Headline with the next attempt time. Built from `readyAt` if unset.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitProgressProps",
+              "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitProgressProps",
+                "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+              }
+            ]
+          },
+          "progress": {
+            "name": "progress",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Wait progress, 0–1. Computed from the dates if unset.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitProgressProps",
+              "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitProgressProps",
+                "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+              }
+            ]
+          },
+          "progressLabel": {
+            "name": "progressLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Caption under the bar. Defaults to \"50% complete\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitProgressProps",
+              "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitProgressProps",
+                "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+              }
+            ]
+          },
+          "readyAt": {
+            "name": "readyAt",
+            "required": false,
+            "type": {
+              "name": "DateLike | undefined"
+            },
+            "description": "When the next attempt opens. Makes it a live countdown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitProgressProps",
+              "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitProgressProps",
+                "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+              }
+            ]
+          },
+          "startedAt": {
+            "name": "startedAt",
+            "required": false,
+            "type": {
+              "name": "DateLike | undefined"
+            },
+            "description": "When the wait started.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitProgressProps",
+              "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitProgressProps",
+                "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockWaitProgressProps",
+              "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockWaitProgressProps",
+                "fileName": "src/components/CyLockWaitProgress/CyLockWaitProgress.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "readyEstimate": {
+          "name": "readyEstimate",
+          "description": "Headline with the next attempt time. Built from `readyAt` if unset.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "progress": {
+          "name": "progress",
+          "description": "Wait progress, 0–1. Computed from the dates if unset.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "progressLabel": {
+          "name": "progressLabel",
+          "description": "Caption under the bar. Defaults to \"50% complete\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "readyAt": {
+          "name": "readyAt",
+          "description": "When the next attempt opens. Makes it a live countdown.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DateLike | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "DateLike | undefined"
+            }
+          }
+        },
+        "startedAt": {
+          "name": "startedAt",
+          "description": "When the wait started.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DateLike | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "DateLike | undefined"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

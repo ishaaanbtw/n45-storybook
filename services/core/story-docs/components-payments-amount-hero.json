@@ -1,0 +1,81 @@
+{
+  "components": {
+    "components-payments-amount-hero": {
+      "id": "components-payments-amount-hero",
+      "name": "AmountHero",
+      "path": "./src/components/AmountHero/AmountHero.stories.tsx",
+      "import": "import { AmountHero, Group, Phone, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-payments-amount-hero--playground": {
+          "id": "components-payments-amount-hero--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <AmountHero\n    type=\"amount\"\n    amount=\"0.0021 BTC\"\n    fiatValue=\"≈ $130.25\"\n    status=\"Completed\"\n    statusTone=\"success\"\n    typeTag=\"Sent\"\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <AmountHero",
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"amount\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "amount",
+              "text": "\n    amount=\"0.0021 BTC\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fiatValue",
+              "text": "\n    fiatValue=\"≈ $130.25\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"Completed\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "statusTone",
+              "text": "\n    statusTone=\"success\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "typeTag",
+              "text": "\n    typeTag=\"Sent\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "type",
+                "amount",
+                "fiatValue",
+                "status",
+                "statusTone",
+                "typeTag"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-payments-amount-hero--overview": {
+          "id": "components-payments-amount-hero--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\" direction=\"column\" gap={24}>\n      <Specimen label=\"Amount\" style={wide}><AmountHero amount=\"0.0021 BTC\" fiatValue=\"≈ $130.25\" /></Specimen>\n      <Specimen label=\"Status\" style={wide}><AmountHero type=\"status\" amount=\"-0.025 BTC\" status=\"Completed\" typeTag=\"Sent\" /></Specimen>\n    </Group>\n    <Group title=\"Label & padding\" direction=\"column\" gap={24}>\n      <Specimen label=\"With label\" style={wide}><AmountHero label=\"Total balance\" amount=\"$48,213.56\" fiatValue=\"+$1,204.10 today\" /></Specimen>\n      <Specimen label=\"Unpadded (padded={false})\" style={wide}><AmountHero label=\"You send\" amount=\"0.0021 BTC\" fiatValue=\"≈ $130.25\" padded={false} /></Specimen>\n    </Group>\n    <Group title=\"Outcomes\" direction=\"column\" gap={24}>\n      <Specimen label=\"Pending\" style={wide}><AmountHero type=\"status\" amount=\"+0.40 ETH\" fiatValue=\"≈ $1,262.00\" status=\"Pending\" statusTone=\"warning\" typeTag=\"Received\" /></Specimen>\n      <Specimen label=\"Failed\" style={wide}><AmountHero type=\"status\" amount=\"-120 USDC\" fiatValue=\"≈ $120.00\" status=\"Failed\" statusTone=\"danger\" typeTag=\"Sent\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Types\" direction=\"column\" gap={24}>\n      <Specimen label=\"Amount\" style={wide}><AmountHero amount=\"0.0021 BTC\" fiatValue=\"≈ $130.25\" /></Specimen>\n      <Specimen label=\"Status\" style={wide}><AmountHero type=\"status\" amount=\"-0.025 BTC\" status=\"Completed\" typeTag=\"Sent\" /></Specimen>\n    </Group>\n    <Group title=\"Label & padding\" direction=\"column\" gap={24}>\n      <Specimen label=\"With label\" style={wide}><AmountHero label=\"Total balance\" amount=\"$48,213.56\" fiatValue=\"+$1,204.10 today\" /></Specimen>\n      <Specimen label=\"Unpadded (padded={false})\" style={wide}><AmountHero label=\"You send\" amount=\"0.0021 BTC\" fiatValue=\"≈ $130.25\" padded={false} /></Specimen>\n    </Group>\n    <Group title=\"Outcomes\" direction=\"column\" gap={24}>\n      <Specimen label=\"Pending\" style={wide}><AmountHero type=\"status\" amount=\"+0.40 ETH\" fiatValue=\"≈ $1,262.00\" status=\"Pending\" statusTone=\"warning\" typeTag=\"Received\" /></Specimen>\n      <Specimen label=\"Failed\" style={wide}><AmountHero type=\"status\" amount=\"-120 USDC\" fiatValue=\"≈ $120.00\" status=\"Failed\" statusTone=\"danger\" typeTag=\"Sent\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

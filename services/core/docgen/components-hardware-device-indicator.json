@@ -1,0 +1,191 @@
+{
+  "components": {
+    "components-hardware-device-indicator": {
+      "id": "components-hardware-device-indicator",
+      "path": "./src/components/DeviceIndicator/DeviceIndicator.stories.tsx",
+      "name": "DeviceIndicator",
+      "description": "Connection status of a Cypherock device (X1 Vault or X0 card stack) in a small glass pill.\nShown in the device picker and headers.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DeviceIndicator",
+        "exportName": "DeviceIndicator",
+        "filePath": "src/components/DeviceIndicator/DeviceIndicator.tsx",
+        "props": {
+          "device": {
+            "name": "device",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"x1\" | \"x0\"",
+              "value": [
+                {
+                  "value": "\"x1\""
+                },
+                {
+                  "value": "\"x0\""
+                }
+              ]
+            },
+            "description": "X1 Vault or X0 cards.",
+            "defaultValue": {
+              "value": "'x1'"
+            },
+            "parent": {
+              "name": "DeviceIndicatorProps",
+              "fileName": "src/components/DeviceIndicator/DeviceIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceIndicatorProps",
+                "fileName": "src/components/DeviceIndicator/DeviceIndicator.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"connected\" | \"disconnected\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"connected\""
+                },
+                {
+                  "value": "\"disconnected\""
+                }
+              ]
+            },
+            "description": "Connection status.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "DeviceIndicatorProps",
+              "fileName": "src/components/DeviceIndicator/DeviceIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceIndicatorProps",
+                "fileName": "src/components/DeviceIndicator/DeviceIndicator.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Screen-reader label. Defaults to e.g. \"X1 Vault, connected\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "DeviceIndicatorProps",
+              "fileName": "src/components/DeviceIndicator/DeviceIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceIndicatorProps",
+                "fileName": "src/components/DeviceIndicator/DeviceIndicator.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DeviceIndicatorProps",
+              "fileName": "src/components/DeviceIndicator/DeviceIndicator.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DeviceIndicatorProps",
+                "fileName": "src/components/DeviceIndicator/DeviceIndicator.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "device": {
+          "name": "device",
+          "description": "X1 Vault or X0 cards.",
+          "type": {
+            "required": false,
+            "raw": "\"x1\" | \"x0\"",
+            "name": "enum",
+            "value": [
+              "x1",
+              "x0"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"x1\" | \"x0\""
+            },
+            "defaultValue": {
+              "summary": "'x1'"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "Connection status.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"connected\" | \"disconnected\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "connected",
+              "disconnected"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"connected\" | \"disconnected\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "Screen-reader label. Defaults to e.g. \"X1 Vault, connected\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

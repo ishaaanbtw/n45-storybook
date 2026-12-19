@@ -1,0 +1,651 @@
+{
+  "components": {
+    "components-inputs-dropdown": {
+      "id": "components-inputs-dropdown",
+      "path": "./src/components/Dropdown/Dropdown.stories.tsx",
+      "name": "Dropdown",
+      "description": "Select one option from a short list. The trigger shows the current choice with a numbered visual;\nopening it reveals a menu of DropdownMenuItem rows, an optional header and a footer action.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Dropdown",
+        "exportName": "Dropdown",
+        "filePath": "src/components/Dropdown/Dropdown.tsx",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "DropdownOption[]",
+              "element": {
+                "name": "DropdownOption"
+              }
+            },
+            "description": "Menu options, up to about 6.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Selected option value (controlled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initially selected value (uncontrolled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string, option: DropdownOption) => void"
+            },
+            "description": "Called with the chosen option's value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the menu is open (controlled).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initially open (uncontrolled).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "Called when the menu opens or closes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Trigger text when nothing is selected.",
+            "defaultValue": {
+              "value": "'Option Label'"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "sublabel": {
+            "name": "sublabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Trigger second line when nothing is selected.",
+            "defaultValue": {
+              "value": "'Supporting text'"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "leadingVisual": {
+            "name": "leadingVisual",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text in the trigger's round visual when nothing is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "showLeadingVisual": {
+            "name": "showLeadingVisual",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Hide the round leading visual on the trigger.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "trailingIcon": {
+            "name": "trailingIcon",
+            "required": false,
+            "type": {
+              "name": "\"ad_circle\" | \"ad_circle_off\" | \"ad_rectangle\" | \"ad_rectangle_off\" | \"add\" | \"add_circle\" | \"add_circle_dash\" | \"add_square\" | \"ai\" | \"air_condition\" | \"air_condition_open\" | ... 741 more ... | undefined"
+            },
+            "description": "Trigger icon; null hides it.",
+            "defaultValue": {
+              "value": "'selector_vertical'"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "listHeader": {
+            "name": "listHeader",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "Header at the top of the menu; null hides it.",
+            "defaultValue": {
+              "value": "'SELECT OPTION'"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "showDividers": {
+            "name": "showDividers",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Hairlines between options.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "footerActionLabel": {
+            "name": "footerActionLabel",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "Footer action text; null hides it.",
+            "defaultValue": {
+              "value": "'Add New Option'"
+            },
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "onFooterAction": {
+            "name": "onFooterAction",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when the footer action is pressed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disable the trigger.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/Dropdown/Dropdown.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "Menu options, up to about 6.",
+          "type": {
+            "required": true,
+            "raw": "DropdownOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "DropdownOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "DropdownOption[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Selected option value (controlled).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initially selected value (uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called with the chosen option's value.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string, option: DropdownOption) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string, option: DropdownOption) => void"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the menu is open (controlled).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Initially open (uncontrolled).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "Called when the menu opens or closes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Trigger text when nothing is selected.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Option Label'"
+            }
+          }
+        },
+        "sublabel": {
+          "name": "sublabel",
+          "description": "Trigger second line when nothing is selected.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Supporting text'"
+            }
+          }
+        },
+        "leadingVisual": {
+          "name": "leadingVisual",
+          "description": "Text in the trigger's round visual when nothing is selected.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "showLeadingVisual": {
+          "name": "showLeadingVisual",
+          "description": "Hide the round leading visual on the trigger.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "trailingIcon": {
+          "name": "trailingIcon",
+          "description": "Trigger icon; null hides it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"ad_circle\" | \"ad_circle_off\" | \"ad_rectangle\" | \"ad_rectangle_off\" | \"add\" | \"add_circle\" | \"add_circle_dash\" | \"add_square\" | \"ai\" | \"air_condition\" | \"air_condition_open\" | ... 741 more ... | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"ad_circle\" | \"ad_circle_off\" | \"ad_rectangle\" | \"ad_rectangle_off\" | \"add\" | \"add_circle\" | \"add_circle_dash\" | \"add_square\" | \"ai\" | \"air_condition\" | \"air_condition_open\" | ... 741 more ... | undefined"
+            },
+            "defaultValue": {
+              "summary": "'selector_vertical'"
+            }
+          }
+        },
+        "listHeader": {
+          "name": "listHeader",
+          "description": "Header at the top of the menu; null hides it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'SELECT OPTION'"
+            }
+          }
+        },
+        "showDividers": {
+          "name": "showDividers",
+          "description": "Hairlines between options.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "footerActionLabel": {
+          "name": "footerActionLabel",
+          "description": "Footer action text; null hides it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'Add New Option'"
+            }
+          }
+        },
+        "onFooterAction": {
+          "name": "onFooterAction",
+          "description": "Called when the footer action is pressed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disable the trigger.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

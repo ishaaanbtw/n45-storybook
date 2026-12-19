@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-lists-settings-group": {
+      "id": "components-lists-settings-group",
+      "name": "SettingsGroup",
+      "path": "./src/components/SettingsGroup/SettingsGroup.stories.tsx",
+      "import": "import { Phone, SettingsGroup } from '@n45/design-system';",
+      "stories": {
+        "components-lists-settings-group--playground": {
+          "id": "components-lists-settings-group--playground",
+          "name": "Playground",
+          "snippet": "const Playground = function Render() {\n  const [on, setOn] = useState(true);\n  return (\n    <SettingsGroup\n      items={[\n        { variant: 'toggle', icon: 'lock', title: 'App lock', subtitle: 'Ask for authentication on open.', toggleValue: on, onToggleChange: setOn },\n        { variant: 'chevron', icon: 'fingerprint', title: 'Set passcode', subtitle: 'Used to unlock the app.', onPress: fn() },\n        { variant: 'value', icon: 'information', title: 'Lock after', value: '1 minute', onPress: fn() },\n      ]}\n    />\n  );\n};",
+          "template": [
+            "const Playground = function Render() {\n  const [on, setOn] = useState(true);\n  return (\n    <SettingsGroup\n      items={[\n        { variant: 'toggle', icon: 'lock', title: 'App lock', subtitle: 'Ask for authentication on open.', toggleValue: on, onToggleChange: setOn },\n        { variant: 'chevron', icon: 'fingerprint', title: 'Set passcode', subtitle: 'Used to unlock the app.', onPress: fn() },\n        { variant: 'value', icon: 'information', title: 'Lock after', value: '1 minute', onPress: fn() },\n      ]}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

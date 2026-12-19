@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-selection-segmented-control": {
+      "id": "components-selection-segmented-control",
+      "name": "SegmentedControl",
+      "path": "./src/components/SegmentedControl/SegmentedControl.stories.tsx",
+      "import": "import { Group, SegmentedControl, Showcase, Specimen } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-selection-segmented-control--playground": {
+          "id": "components-selection-segmented-control--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <SegmentedControl\n    segments={['Tokens', 'Trending', 'Watchlist']}\n    onChange={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <SegmentedControl",
+            {
+              "kind": "attr",
+              "arg": "segments",
+              "text": "\n    segments={['Tokens', 'Trending', 'Watchlist']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "segments",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-selection-segmented-control--overview": {
+          "id": "components-selection-segmented-control--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Segments\" direction=\"column\" gap={24}>\n      <Specimen label=\"Three\" style={{ alignItems: 'stretch' }}>\n        <SegmentedControl segments={['Tokens', 'Trending', 'Watchlist']} />\n      </Specimen>\n      <Specimen label=\"Two\" style={{ alignItems: 'stretch' }}>\n        <SegmentedControl segments={['Buy', 'Sell']} defaultValue=\"Sell\" />\n      </Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Segments\" direction=\"column\" gap={24}>\n      <Specimen label=\"Three\" style={{ alignItems: 'stretch' }}>\n        <SegmentedControl segments={['Tokens', 'Trending', 'Watchlist']} />\n      </Specimen>\n      <Specimen label=\"Two\" style={{ alignItems: 'stretch' }}>\n        <SegmentedControl segments={['Buy', 'Sell']} defaultValue=\"Sell\" />\n      </Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

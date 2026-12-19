@@ -1,0 +1,126 @@
+{
+  "components": {
+    "components-lists-settings-group": {
+      "id": "components-lists-settings-group",
+      "path": "./src/components/SettingsGroup/SettingsGroup.stories.tsx",
+      "name": "SettingsGroup",
+      "description": "A rounded card of settings rows, separated by dividers.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SettingsGroup",
+        "exportName": "SettingsGroup",
+        "filePath": "src/components/SettingsGroup/SettingsGroup.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": false,
+            "type": {
+              "name": "SettingsGroupItem[]",
+              "element": {
+                "name": "SettingsGroupItem"
+              }
+            },
+            "description": "Settings rows as data: toggle, chevron or value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsGroupProps",
+              "fileName": "src/components/SettingsGroup/SettingsGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsGroupProps",
+                "fileName": "src/components/SettingsGroup/SettingsGroup.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Or pass `<ListRow type=\"settings\" />` elements.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsGroupProps",
+              "fileName": "src/components/SettingsGroup/SettingsGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsGroupProps",
+                "fileName": "src/components/SettingsGroup/SettingsGroup.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsGroupProps",
+              "fileName": "src/components/SettingsGroup/SettingsGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsGroupProps",
+                "fileName": "src/components/SettingsGroup/SettingsGroup.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Settings rows as data: toggle, chevron or value.",
+          "type": {
+            "required": false,
+            "raw": "SettingsGroupItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SettingsGroupItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SettingsGroupItem[]"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Or pass `<ListRow type=\"settings\" />` elements.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

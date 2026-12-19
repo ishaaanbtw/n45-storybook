@@ -1,0 +1,60 @@
+{
+  "components": {
+    "components-content-detail-card": {
+      "id": "components-content-detail-card",
+      "name": "DetailCard",
+      "path": "./src/components/DetailCard/DetailCard.stories.tsx",
+      "import": "import { DetailCard, Group, Phone, Showcase, Specimen } from '@n45/design-system';\nimport { sampleCoins } from '../ListRow/coins';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-content-detail-card--playground": {
+          "id": "components-content-detail-card--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <DetailCard\n    rows={[\n      { label: 'From', value: 'Main wallet' },\n      { label: 'To', value: 'bc1q…8kd2', image: sampleCoins.bitcoin },\n      { label: 'Amount', value: '0.002120 BTC', valueSecondary: '≈ $130.25' },\n      { label: 'Network fee', value: '0.000124 BTC', valueSecondary: '≈ $7.62' },\n    ]}\n    note=\"Rent for March\"\n    onEditNote={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <DetailCard",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      { label: 'From', value: 'Main wallet' },\n      { label: 'To', value: 'bc1q…8kd2', image: sampleCoins.bitcoin },\n      { label: 'Amount', value: '0.002120 BTC', valueSecondary: '≈ $130.25' },\n      { label: 'Network fee', value: '0.000124 BTC', valueSecondary: '≈ $7.62' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note=\"Rent for March\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onEditNote",
+              "text": "\n    onEditNote={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "rows",
+                "note",
+                "onEditNote"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-content-detail-card--overview": {
+          "id": "components-content-detail-card--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group direction=\"column\" gap={40}>\n      <Specimen label=\"With note\" style={{ alignItems: 'stretch' }}><DetailCard rows={rows} note=\"Rent for March\" onEditNote={fn()} /></Specimen>\n      <Specimen label=\"Rows only\" style={{ alignItems: 'stretch' }}><DetailCard rows={rows.slice(0, 3)} /></Specimen>\n      <Specimen label=\"inset (20pt sides)\" style={{ alignItems: 'stretch' }}><DetailCard rows={rows} note=\"Rent for March\" onEditNote={fn()} inset /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group direction=\"column\" gap={40}>\n      <Specimen label=\"With note\" style={{ alignItems: 'stretch' }}><DetailCard rows={rows} note=\"Rent for March\" onEditNote={fn()} /></Specimen>\n      <Specimen label=\"Rows only\" style={{ alignItems: 'stretch' }}><DetailCard rows={rows.slice(0, 3)} /></Specimen>\n      <Specimen label=\"inset (20pt sides)\" style={{ alignItems: 'stretch' }}><DetailCard rows={rows} note=\"Rent for March\" onEditNote={fn()} inset /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-utilities-homeindicator": {
+      "id": "components-utilities-homeindicator",
+      "name": "HomeIndicator",
+      "path": "./src/components/HomeIndicator/HomeIndicator.stories.tsx",
+      "import": "import { HomeIndicator, Phone } from '@n45/design-system';",
+      "stories": {
+        "components-utilities-homeindicator--playground": {
+          "id": "components-utilities-homeindicator--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <HomeIndicator showFade />;",
+          "template": [
+            "const Playground = () => <HomeIndicator",
+            {
+              "kind": "attr",
+              "arg": "showFade",
+              "text": " showFade",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "showFade"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

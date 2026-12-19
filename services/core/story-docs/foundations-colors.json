@@ -1,0 +1,37 @@
+{
+  "components": {
+    "foundations-colors": {
+      "id": "foundations-colors",
+      "name": "Colors",
+      "path": "./src/foundations/Colors.stories.tsx",
+      "import": "import { SwatchGroup } from '@n45/design-system';\nimport { View } from 'react-native';",
+      "stories": {
+        "foundations-colors--palette": {
+          "id": "foundations-colors--palette",
+          "name": "Palette",
+          "snippet": "const Palette = () => <View>{Object.entries(palette).map(([k, v]) => <SwatchGroup key={k} title={k} path={`palette.${k}`} tokens={v} />)}</View>;",
+          "template": [
+            "const Palette = () => <View>{Object.entries(palette).map(([k, v]) => <SwatchGroup key={k} title={k} path={`palette.${k}`} tokens={v} />)}</View>;"
+          ]
+        },
+        "foundations-colors--semantic": {
+          "id": "foundations-colors--semantic",
+          "name": "Semantic",
+          "snippet": "const Semantic = () => <View>{Object.entries(colors).map(([k, v]) => <SwatchGroup key={k} title={k} path={`colors.${k}`} tokens={v} />)}</View>;",
+          "template": [
+            "const Semantic = () => <View>{Object.entries(colors).map(([k, v]) => <SwatchGroup key={k} title={k} path={`colors.${k}`} tokens={v} />)}</View>;"
+          ]
+        },
+        "foundations-colors--component": {
+          "id": "foundations-colors--component",
+          "name": "Component",
+          "snippet": "const Component = () => <View>{Object.entries(componentTokens).map(([k, v]) => { const c = colorOnly(v as Record<string, unknown>); return Object.keys(c).length ? <SwatchGroup key={k} title={k} path={`componentTokens.${k}`} tokens={c} /> : null; })}</View>;",
+          "template": [
+            "const Component = () => <View>{Object.entries(componentTokens).map(([k, v]) => { const c = colorOnly(v as Record<string, unknown>); return Object.keys(c).length ? <SwatchGroup key={k} title={k} path={`componentTokens.${k}`} tokens={c} /> : null; })}</View>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

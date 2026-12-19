@@ -1,0 +1,15 @@
+import{n as e,o as t}from"./rolldown-runtime-CRPlNszT.js";import{It as n,Lt as r,Rt as i,w as a}from"./iframe-DJWm_V9f.js";import{a as o,i as s,n as c,r as l,t as u}from"./Showcase-Co7HmXDs.js";import{n as d,t as f}from"./SubPageHeader-4foTWkIF.js";var p,m,h,g,_,v;function y(){return(y=e((()=>{r(),n(),d(),o(),p=a(),i(),{fn:m}=__STORYBOOK_MODULE_TEST__,h={title:`Components/Navigation/SubPageHeader`,component:f,decorators:[e=>p.jsx(c,{children:p.jsx(e,{})})],parameters:{design:{type:`figma`,url:`https://www.figma.com/design/7mnDEkJxliYQyZPZDOIWXc/N45-Design-System?node-id=237-7663`},docs:{description:{component:'Header for pushed screens and flow steps: back and close on a top bar, with a large title below. Hide close when there is nothing to dismiss. Pass `inset` to get the standard 20pt side padding.\n\n```tsx\n<SubPageHeader title="Select wallet" onBack={goBack} onClose={exitFlow} inset />\n```'}}},args:{title:`Select wallet`,showBack:!0,showClose:!0,onBack:m(),onClose:m()},argTypes:{backIcon:{control:`text`},closeIcon:{control:`text`},inset:{control:`boolean`}}},g={},_={parameters:{controls:{disable:!0}},render:()=>p.jsxs(l,{children:[p.jsxs(u,{title:`Buttons`,direction:`column`,gap:32,children:[p.jsx(s,{label:`Back and close`,style:{alignItems:`stretch`},children:p.jsx(f,{title:`Send Bitcoin`})}),p.jsx(s,{label:`Back only`,style:{alignItems:`stretch`},children:p.jsx(f,{title:`Security`,showClose:!1})}),p.jsx(s,{label:`Close only`,style:{alignItems:`stretch`},children:p.jsx(f,{title:`Recovery phrase`,showBack:!1})})]}),p.jsx(u,{title:`Padding`,direction:`column`,gap:32,children:p.jsx(s,{label:`inset (20pt sides)`,style:{alignItems:`stretch`},children:p.jsx(f,{title:`Send Bitcoin`,inset:!0})})})]})},v=[`Playground`,`Overview`],g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`{}`,...g.parameters?.docs?.source}}},_.parameters={..._.parameters,docs:{..._.parameters?.docs,source:{originalSource:`{
+  parameters: { controls: { disable: true } },
+  render: () => (
+    <Showcase>
+      <Group title="Buttons" direction="column" gap={32}>
+        <Specimen label="Back and close" style={{ alignItems: 'stretch' }}><SubPageHeader title="Send Bitcoin" /></Specimen>
+        <Specimen label="Back only" style={{ alignItems: 'stretch' }}><SubPageHeader title="Security" showClose={false} /></Specimen>
+        <Specimen label="Close only" style={{ alignItems: 'stretch' }}><SubPageHeader title="Recovery phrase" showBack={false} /></Specimen>
+      </Group>
+      <Group title="Padding" direction="column" gap={32}>
+        <Specimen label="inset (20pt sides)" style={{ alignItems: 'stretch' }}><SubPageHeader title="Send Bitcoin" inset /></Specimen>
+      </Group>
+    </Showcase>
+  ),
+}`,..._.parameters?.docs?.source}}}})))()}y();export{_ as Overview,g as Playground,v as __namedExportsOrder,h as default};

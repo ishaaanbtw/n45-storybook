@@ -1,0 +1,78 @@
+{
+  "components": {
+    "components-selection-radio": {
+      "id": "components-selection-radio",
+      "name": "Radio",
+      "path": "./src/components/Radio/Radio.stories.tsx",
+      "import": "import { Group, Phone, Radio, Showcase, Specimen, Text } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-selection-radio--playground": {
+          "id": "components-selection-radio--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Radio\n    onChange={fn()}\n    accessibilityLabel=\"I understand the risk\"\n    allowUncheck\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <Radio",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"I understand the risk\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "allowUncheck",
+              "text": "\n    allowUncheck",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "accessibilityLabel",
+                "allowUncheck"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-selection-radio--overview": {
+          "id": "components-selection-radio--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Unselected\"><Radio checked={false} accessibilityLabel=\"Unselected\" /></Specimen>\n      <Specimen label=\"Selected\"><Radio checked accessibilityLabel=\"Selected\" /></Specimen>\n      <Specimen label=\"Disabled\"><Radio checked disabled accessibilityLabel=\"Disabled\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Unselected\"><Radio checked={false} accessibilityLabel=\"Unselected\" /></Specimen>\n      <Specimen label=\"Selected\"><Radio checked accessibilityLabel=\"Selected\" /></Specimen>\n      <Specimen label=\"Disabled\"><Radio checked disabled accessibilityLabel=\"Disabled\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-selection-radio--single-choice": {
+          "id": "components-selection-radio--single-choice",
+          "name": "Single Choice",
+          "snippet": "const SingleChoice = () => {\n  const [network, setNetwork] = useState('Ethereum');\n  return (\n    <Phone>\n      {['Ethereum', 'Arbitrum', 'Base'].map((n) => (\n        <View key={n} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 14 }}>\n          <Text variant=\"bodySmMedium\">{n}</Text>\n          <Radio checked={network === n} onChange={() => setNetwork(n)} accessibilityLabel={n} />\n        </View>\n      ))}\n    </Phone>\n  );\n};",
+          "template": [
+            "const SingleChoice = () => {\n  const [network, setNetwork] = useState('Ethereum');\n  return (\n    <Phone>\n      {['Ethereum', 'Arbitrum', 'Base'].map((n) => (\n        <View key={n} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 14 }}>\n          <Text variant=\"bodySmMedium\">{n}</Text>\n          <Radio checked={network === n} onChange={() => setNetwork(n)} accessibilityLabel={n} />\n        </View>\n      ))}\n    </Phone>\n  );\n};"
+          ],
+          "description": "One choice from a group. Selecting one clears the others."
+        },
+        "components-selection-radio--acknowledge": {
+          "id": "components-selection-radio--acknowledge",
+          "name": "Acknowledge",
+          "snippet": "const Acknowledge = () => (\n  <Phone>\n    {['I understand this address is new to my wallet', 'I have checked the address on my X0'].map((t) => (\n      <View key={t} style={{ flexDirection: 'row', alignItems: 'center', gap: 16, paddingVertical: 14 }}>\n        <Radio allowUncheck accessibilityLabel={t} />\n        <Text variant=\"bodySmRegular\" style={{ flex: 1 }}>{t}</Text>\n      </View>\n    ))}\n  </Phone>\n);",
+          "template": [
+            "const Acknowledge = () => (\n  <Phone>\n    {['I understand this address is new to my wallet', 'I have checked the address on my X0'].map((t) => (\n      <View key={t} style={{ flexDirection: 'row', alignItems: 'center', gap: 16, paddingVertical: 14 }}>\n        <Radio allowUncheck accessibilityLabel={t} />\n        <Text variant=\"bodySmRegular\" style={{ flex: 1 }}>{t}</Text>\n      </View>\n    ))}\n  </Phone>\n);"
+          ],
+          "description": "Acknowledgement rows: a second tap clears the radio."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

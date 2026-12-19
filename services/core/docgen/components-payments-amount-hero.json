@@ -1,0 +1,361 @@
+{
+  "components": {
+    "components-payments-amount-hero": {
+      "id": "components-payments-amount-hero",
+      "path": "./src/components/AmountHero/AmountHero.stories.tsx",
+      "name": "AmountHero",
+      "description": "Large amount block at the top of confirm and transaction detail screens. Status adds the result pill and type tag.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AmountHero",
+        "exportName": "AmountHero",
+        "filePath": "src/components/AmountHero/AmountHero.tsx",
+        "props": {
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"amount\" | \"status\"",
+              "value": [
+                {
+                  "value": "\"amount\""
+                },
+                {
+                  "value": "\"status\""
+                }
+              ]
+            },
+            "description": "`status` adds a result pill and a type tag.",
+            "defaultValue": {
+              "value": "'amount'"
+            },
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Small caption above the amount, e.g. `Total balance`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          },
+          "amount": {
+            "name": "amount",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Crypto amount.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          },
+          "fiatValue": {
+            "name": "fiatValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Fiat value under the amount.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Result pill text.",
+            "defaultValue": {
+              "value": "'Completed'"
+            },
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          },
+          "statusTone": {
+            "name": "statusTone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"success\" | \"warning\" | \"danger\"",
+              "value": [
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"danger\""
+                }
+              ]
+            },
+            "description": "Pill colour.",
+            "defaultValue": {
+              "value": "'success'"
+            },
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          },
+          "typeTag": {
+            "name": "typeTag",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Tag under the amount, e.g. `Sent`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          },
+          "padded": {
+            "name": "padded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Keep the 20pt outer padding. Set false to sit flush in a padded container.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AmountHeroProps",
+              "fileName": "src/components/AmountHero/AmountHero.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AmountHeroProps",
+                "fileName": "src/components/AmountHero/AmountHero.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "type": {
+          "name": "type",
+          "description": "`status` adds a result pill and a type tag.",
+          "type": {
+            "required": false,
+            "raw": "\"amount\" | \"status\"",
+            "name": "enum",
+            "value": [
+              "amount",
+              "status"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"amount\" | \"status\""
+            },
+            "defaultValue": {
+              "summary": "'amount'"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Small caption above the amount, e.g. `Total balance`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "amount": {
+          "name": "amount",
+          "description": "Crypto amount.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "fiatValue": {
+          "name": "fiatValue",
+          "description": "Fiat value under the amount.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Result pill text.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Completed'"
+            }
+          }
+        },
+        "statusTone": {
+          "name": "statusTone",
+          "description": "Pill colour.",
+          "type": {
+            "required": false,
+            "raw": "\"success\" | \"warning\" | \"danger\"",
+            "name": "enum",
+            "value": [
+              "success",
+              "warning",
+              "danger"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"success\" | \"warning\" | \"danger\""
+            },
+            "defaultValue": {
+              "summary": "'success'"
+            }
+          }
+        },
+        "typeTag": {
+          "name": "typeTag",
+          "description": "Tag under the amount, e.g. `Sent`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "padded": {
+          "name": "padded",
+          "description": "Keep the 20pt outer padding. Set false to sit flush in a padded container.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

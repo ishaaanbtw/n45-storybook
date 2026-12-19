@@ -1,0 +1,804 @@
+{
+  "components": {
+    "components-overlays-bottomsheet": {
+      "id": "components-overlays-bottomsheet",
+      "name": "BottomSheet",
+      "path": "./src/components/BottomSheet/BottomSheet.stories.tsx",
+      "import": "import {\n  Alert,\n  BottomSheet,\n  Button,\n  CardVisualization,\n  CyLockCardAttempts,\n  FilterChip,\n  Group,\n  Icon,\n  ListGroup,\n  ListRow,\n  Phone,\n  Showcase,\n  Specimen,\n  SubPageHeader,\n  Text,\n  TextField,\n} from '@n45/design-system';\nimport { Pressable, ScrollView, View } from 'react-native';\nimport { fn } from 'storybook/test';\nimport { componentTokens as ct } from '../../tokens';",
+      "stories": {
+        "components-overlays-bottomsheet--playground": {
+          "id": "components-overlays-bottomsheet--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Phone>\n  <BottomSheet\n    visible\n    onClose={fn()}\n    dismissOnScrimPress\n    icon=\"key_2\"\n    align=\"center\"\n    showHandle={false}\n    showClose\n    title=\"Remember your PIN\"\n    description=\"If forgotten, access to your wallet will be permanently lost.\"\n    presentation=\"inline\"\n  ><DialogBody /></BottomSheet>\n</Phone>;",
+          "template": [
+            "const Playground = () => <Phone>\n  <BottomSheet",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n    visible",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n    dismissOnScrimPress",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"key_2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n    align=\"center\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n    showHandle={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n    showClose",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Remember your PIN\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"If forgotten, access to your wallet will be permanently lost.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "presentation",
+              "text": "\n    presentation=\"inline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description",
+                "presentation",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><DialogBody /></BottomSheet>\n</Phone>;"
+          ],
+          "description": "The panel in place, with every control live."
+        },
+        "components-overlays-bottomsheet--overview": {
+          "id": "components-overlays-bottomsheet--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Messages\" gap={48}>\n      <Sheet label=\"Dialog\"><BottomSheet presentation=\"inline\" visible {...typeArgs.dialog}><DialogBody /></BottomSheet></Sheet>\n      <Sheet label=\"Info\"><BottomSheet presentation=\"inline\" visible {...typeArgs.info}><InfoBody /></BottomSheet></Sheet>\n      <Sheet label=\"With CTA\"><BottomSheet presentation=\"inline\" visible {...typeArgs.withCTA}><WithCTABody /></BottomSheet></Sheet>\n    </Group>\n    <Group title=\"Confirmations\" gap={48}>\n      <Sheet label=\"Caution\"><BottomSheet presentation=\"inline\" visible {...typeArgs.caution}><CautionBody initiallyChecked /></BottomSheet></Sheet>\n      <Sheet label=\"Tap to approve\"><BottomSheet presentation=\"inline\" visible {...typeArgs.tapToApprove}><TapToApproveBody /></BottomSheet></Sheet>\n      <Sheet label=\"PIN entry\"><BottomSheet presentation=\"inline\" visible {...typeArgs.pinEntry}><PinEntryBody /></BottomSheet></Sheet>\n    </Group>\n    <Group title=\"Pickers\" gap={48}>\n      <Sheet label=\"Collapsable\"><BottomSheet presentation=\"inline\" visible {...typeArgs.collapsable}><CollapsableBody listHeight={380} /></BottomSheet></Sheet>\n      <Sheet label=\"Filter\"><BottomSheet presentation=\"inline\" visible {...typeArgs.filter}><FilterBody /></BottomSheet></Sheet>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Messages\" gap={48}>\n      <Sheet label=\"Dialog\"><BottomSheet presentation=\"inline\" visible {...typeArgs.dialog}><DialogBody /></BottomSheet></Sheet>\n      <Sheet label=\"Info\"><BottomSheet presentation=\"inline\" visible {...typeArgs.info}><InfoBody /></BottomSheet></Sheet>\n      <Sheet label=\"With CTA\"><BottomSheet presentation=\"inline\" visible {...typeArgs.withCTA}><WithCTABody /></BottomSheet></Sheet>\n    </Group>\n    <Group title=\"Confirmations\" gap={48}>\n      <Sheet label=\"Caution\"><BottomSheet presentation=\"inline\" visible {...typeArgs.caution}><CautionBody initiallyChecked /></BottomSheet></Sheet>\n      <Sheet label=\"Tap to approve\"><BottomSheet presentation=\"inline\" visible {...typeArgs.tapToApprove}><TapToApproveBody /></BottomSheet></Sheet>\n      <Sheet label=\"PIN entry\"><BottomSheet presentation=\"inline\" visible {...typeArgs.pinEntry}><PinEntryBody /></BottomSheet></Sheet>\n    </Group>\n    <Group title=\"Pickers\" gap={48}>\n      <Sheet label=\"Collapsable\"><BottomSheet presentation=\"inline\" visible {...typeArgs.collapsable}><CollapsableBody listHeight={380} /></BottomSheet></Sheet>\n      <Sheet label=\"Filter\"><BottomSheet presentation=\"inline\" visible {...typeArgs.filter}><FilterBody /></BottomSheet></Sheet>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-overlays-bottomsheet--dialog": {
+          "id": "components-overlays-bottomsheet--dialog",
+          "name": "Dialog",
+          "snippet": "const Dialog = () => <WithTrigger\n  visible={false}\n  onClose={fn()}\n  dismissOnScrimPress\n  icon=\"key_2\"\n  align=\"center\"\n  showHandle={false}\n  showClose\n  title=\"Remember your PIN\"\n  description=\"If forgotten, access to your wallet will be permanently lost.\"\n  trigger=\"Open dialog\"\n  body={(close) => <DialogBody onClose={close} />}\n/>;",
+          "template": [
+            "const Dialog = () => <WithTrigger",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n  visible={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n  dismissOnScrimPress",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon=\"key_2\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n  showHandle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n  showClose",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Remember your PIN\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"If forgotten, access to your wallet will be permanently lost.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "body",
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Open dialog\"\n  body={(close) => <DialogBody onClose={close} />}\n/>;"
+          ]
+        },
+        "components-overlays-bottomsheet--info": {
+          "id": "components-overlays-bottomsheet--info",
+          "name": "Info",
+          "snippet": "const Info = () => <WithTrigger\n  visible={false}\n  onClose={fn()}\n  dismissOnScrimPress\n  icon=\"safety_certificate\"\n  align=\"center\"\n  showHandle={false}\n  showClose\n  title=\"Screenshots are off\"\n  description=\"Screenshots sync to the cloud, which could expose your seed phrase if your account is ever compromised.\"\n  trigger=\"Take screenshot\"\n  body={(close) => <InfoBody onClose={close} />}\n/>;",
+          "template": [
+            "const Info = () => <WithTrigger",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n  visible={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n  dismissOnScrimPress",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon=\"safety_certificate\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n  showHandle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n  showClose",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Screenshots are off\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Screenshots sync to the cloud, which could expose your seed phrase if your account is ever compromised.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "body",
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Take screenshot\"\n  body={(close) => <InfoBody onClose={close} />}\n/>;"
+          ]
+        },
+        "components-overlays-bottomsheet--with-cta": {
+          "id": "components-overlays-bottomsheet--with-cta",
+          "name": "With CTA",
+          "snippet": "const WithCTA = () => <WithTrigger\n  visible={false}\n  onClose={fn()}\n  dismissOnScrimPress\n  icon={undefined}\n  align=\"left\"\n  showHandle\n  showClose={false}\n  title=\"Add your first wallet\"\n  description=\"Your X0 cards create and secure up to 4 wallets. Get X0 to add your first wallet.\"\n  trigger=\"Add wallet\"\n  body={(close) => <WithCTABody onClose={close} />}\n/>;",
+          "template": [
+            "const WithCTA = () => <WithTrigger",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n  visible={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n  dismissOnScrimPress",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"left\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n  showHandle",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n  showClose={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Add your first wallet\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Your X0 cards create and secure up to 4 wallets. Get X0 to add your first wallet.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "body",
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Add wallet\"\n  body={(close) => <WithCTABody onClose={close} />}\n/>;"
+          ]
+        },
+        "components-overlays-bottomsheet--caution": {
+          "id": "components-overlays-bottomsheet--caution",
+          "name": "Caution",
+          "snippet": "const Caution = () => <WithTrigger\n  visible={false}\n  onClose={fn()}\n  dismissOnScrimPress\n  icon=\"safety_certificate\"\n  align=\"center\"\n  showHandle={false}\n  showClose\n  title=\"Delete this wallet?\"\n  description=\"You will not be able to restore the current wallet or use this card to recover the selected wallet\"\n  trigger=\"Delete wallet\"\n  body={(close) => <CautionBody onClose={close} />}\n/>;",
+          "template": [
+            "const Caution = () => <WithTrigger",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n  visible={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n  dismissOnScrimPress",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon=\"safety_certificate\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n  showHandle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n  showClose",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Delete this wallet?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"You will not be able to restore the current wallet or use this card to recover the selected wallet\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "body",
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Delete wallet\"\n  body={(close) => <CautionBody onClose={close} />}\n/>;"
+          ],
+          "description": "Every acknowledgement must be ticked before the destructive action."
+        },
+        "components-overlays-bottomsheet--tap-to-approve": {
+          "id": "components-overlays-bottomsheet--tap-to-approve",
+          "name": "Tap To Approve",
+          "snippet": "const TapToApprove = () => <WithTrigger\n  visible={false}\n  onClose={fn()}\n  dismissOnScrimPress\n  icon={undefined}\n  align=\"center\"\n  showHandle={false}\n  showClose\n  title=\"Tap your X0 card\"\n  description=\"Tap the card as shown above and hold until the end of the operation\"\n  descriptionVariant=\"bodyMdRegular\"\n  trigger=\"Approve\"\n  body={() => <TapToApproveBody />}\n/>;",
+          "template": [
+            "const TapToApprove = () => <WithTrigger",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n  visible={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n  dismissOnScrimPress",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n  showHandle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n  showClose",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Tap your X0 card\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description=\"Tap the card as shown above and hold until the end of the operation\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "descriptionVariant",
+              "text": "\n  descriptionVariant=\"bodyMdRegular\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "body",
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description",
+                "descriptionVariant"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Approve\"\n  body={() => <TapToApproveBody />}\n/>;"
+          ]
+        },
+        "components-overlays-bottomsheet--pin-entry": {
+          "id": "components-overlays-bottomsheet--pin-entry",
+          "name": "PIN Entry",
+          "snippet": "const PinEntry = () => <WithTrigger\n  visible={false}\n  onClose={fn()}\n  dismissOnScrimPress\n  icon={undefined}\n  align=\"center\"\n  showHandle\n  showClose={false}\n  title={undefined}\n  description={undefined}\n  trigger=\"Send\"\n  body={(close) => <PinEntryBody onClose={close} />}\n/>;",
+          "template": [
+            "const PinEntry = () => <WithTrigger",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n  visible={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n  dismissOnScrimPress",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n  showHandle",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n  showClose={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "body",
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Send\"\n  body={(close) => <PinEntryBody onClose={close} />}\n/>;"
+          ]
+        },
+        "components-overlays-bottomsheet--collapsable": {
+          "id": "components-overlays-bottomsheet--collapsable",
+          "name": "Collapsable",
+          "snippet": "const Collapsable = () => <WithTrigger\n  visible={false}\n  onClose={fn()}\n  dismissOnScrimPress\n  icon={undefined}\n  align=\"center\"\n  showHandle={false}\n  showClose={false}\n  title={undefined}\n  description={undefined}\n  style={{ paddingBottom: 0 }}\n  trigger=\"Receive\"\n  body={(close) => <CollapsableBody onClose={close} listHeight={360} />}\n/>;",
+          "template": [
+            "const Collapsable = () => <WithTrigger",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n  visible={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n  dismissOnScrimPress",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n  showHandle={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n  showClose={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n  style={{ paddingBottom: 0 }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "body",
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description",
+                "style"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Receive\"\n  body={(close) => <CollapsableBody onClose={close} listHeight={360} />}\n/>;"
+          ]
+        },
+        "components-overlays-bottomsheet--filter": {
+          "id": "components-overlays-bottomsheet--filter",
+          "name": "Filter",
+          "snippet": "const Filter = () => <WithTrigger\n  visible={false}\n  onClose={fn()}\n  dismissOnScrimPress\n  icon={undefined}\n  align=\"center\"\n  showHandle\n  showClose\n  title=\"Filter activity\"\n  description={undefined}\n  headerLayout=\"inline\"\n  style={{ backgroundColor: ct.card.background, paddingBottom: 36 }}\n  trigger=\"Filter\"\n  body={(close) => <FilterBody onClose={close} />}\n/>;",
+          "template": [
+            "const Filter = () => <WithTrigger",
+            {
+              "kind": "attr",
+              "arg": "visible",
+              "text": "\n  visible={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={fn()}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissOnScrimPress",
+              "text": "\n  dismissOnScrimPress",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n  icon={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n  align=\"center\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showHandle",
+              "text": "\n  showHandle",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "showClose",
+              "text": "\n  showClose",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Filter activity\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n  description={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "headerLayout",
+              "text": "\n  headerLayout=\"inline\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n  style={{ backgroundColor: ct.card.background, paddingBottom: 36 }}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "body",
+                "visible",
+                "onClose",
+                "dismissOnScrimPress",
+                "icon",
+                "align",
+                "showHandle",
+                "showClose",
+                "title",
+                "description",
+                "headerLayout",
+                "style"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Filter\"\n  body={(close) => <FilterBody onClose={close} />}\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,81 @@
+{
+  "components": {
+    "components-actions-split-action-card": {
+      "id": "components-actions-split-action-card",
+      "name": "SplitActionCard",
+      "path": "./src/components/SplitActionCard/SplitActionCard.stories.tsx",
+      "import": "import { Group, Phone, Showcase, Specimen, SplitActionCard } from '@n45/design-system';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-actions-split-action-card--playground": {
+          "id": "components-actions-split-action-card--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <SplitActionCard\n    leftTitle=\"+ Add Wallet\"\n    leftSubtitle=\"Create or add wallet\"\n    rightTitle=\"↻ Recover Wallet\"\n    rightSubtitle=\"Fetch existing wallets\"\n    onPressLeft={fn()}\n    onPressRight={fn()}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <SplitActionCard",
+            {
+              "kind": "attr",
+              "arg": "leftTitle",
+              "text": "\n    leftTitle=\"+ Add Wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leftSubtitle",
+              "text": "\n    leftSubtitle=\"Create or add wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightTitle",
+              "text": "\n    rightTitle=\"↻ Recover Wallet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rightSubtitle",
+              "text": "\n    rightSubtitle=\"Fetch existing wallets\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPressLeft",
+              "text": "\n    onPressLeft={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPressRight",
+              "text": "\n    onPressRight={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "leftTitle",
+                "leftSubtitle",
+                "rightTitle",
+                "rightSubtitle",
+                "onPressLeft",
+                "onPressRight"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-actions-split-action-card--overview": {
+          "id": "components-actions-split-action-card--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\" direction=\"column\" gap={24}>\n      <Specimen label=\"Default\" style={{ alignItems: 'stretch' }}><SplitActionCard /></Specimen>\n      <Specimen label=\"Hover\" style={{ alignItems: 'stretch' }}><SplitActionCard forceState=\"hover\" /></Specimen>\n      <Specimen label=\"Pressed\" style={{ alignItems: 'stretch' }}><SplitActionCard forceState=\"pressed\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\" direction=\"column\" gap={24}>\n      <Specimen label=\"Default\" style={{ alignItems: 'stretch' }}><SplitActionCard /></Specimen>\n      <Specimen label=\"Hover\" style={{ alignItems: 'stretch' }}><SplitActionCard forceState=\"hover\" /></Specimen>\n      <Specimen label=\"Pressed\" style={{ alignItems: 'stretch' }}><SplitActionCard forceState=\"pressed\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

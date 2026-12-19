@@ -1,0 +1,60 @@
+{
+  "components": {
+    "components-cylock-card-attempt": {
+      "id": "components-cylock-card-attempt",
+      "name": "CyLockCardAttempt",
+      "path": "./src/components/CyLockCardAttempt/CyLockCardAttempt.stories.tsx",
+      "import": "import { CyLockCardAttempt, Group, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-cylock-card-attempt--playground": {
+          "id": "components-cylock-card-attempt--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <CyLockCardAttempt cardNumber={1} attempts={2} highlight={false} />\n);",
+          "template": [
+            "const Playground = () => (\n  <CyLockCardAttempt",
+            {
+              "kind": "attr",
+              "arg": "cardNumber",
+              "text": " cardNumber={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "attempts",
+              "text": " attempts={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "highlight",
+              "text": " highlight={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "cardNumber",
+                "attempts",
+                "highlight"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-cylock-card-attempt--overview": {
+          "id": "components-cylock-card-attempt--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Attempts left\" gap={16}>\n      <Specimen label=\"All three\"><CyLockCardAttempt attempts={3} /></Specimen>\n      <Specimen label=\"Two\"><CyLockCardAttempt attempts={2} /></Specimen>\n      <Specimen label=\"One\"><CyLockCardAttempt attempts={1} /></Specimen>\n      <Specimen label=\"None\"><CyLockCardAttempt attempts={0} /></Specimen>\n    </Group>\n    <Group title=\"Highlight\" gap={16}>\n      <Specimen label=\"Low card\"><CyLockCardAttempt cardNumber={2} attempts={1} highlight /></Specimen>\n      <Specimen label=\"Locked out\"><CyLockCardAttempt cardNumber={3} attempts={0} highlight /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Attempts left\" gap={16}>\n      <Specimen label=\"All three\"><CyLockCardAttempt attempts={3} /></Specimen>\n      <Specimen label=\"Two\"><CyLockCardAttempt attempts={2} /></Specimen>\n      <Specimen label=\"One\"><CyLockCardAttempt attempts={1} /></Specimen>\n      <Specimen label=\"None\"><CyLockCardAttempt attempts={0} /></Specimen>\n    </Group>\n    <Group title=\"Highlight\" gap={16}>\n      <Specimen label=\"Low card\"><CyLockCardAttempt cardNumber={2} attempts={1} highlight /></Specimen>\n      <Specimen label=\"Locked out\"><CyLockCardAttempt cardNumber={3} attempts={0} highlight /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

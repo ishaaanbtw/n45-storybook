@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-utilities-statusbar": {
+      "id": "components-utilities-statusbar",
+      "name": "StatusBar",
+      "path": "./src/components/StatusBar/StatusBar.stories.tsx",
+      "import": "import { Phone, StatusBar } from '@n45/design-system';",
+      "stories": {
+        "components-utilities-statusbar--playground": {
+          "id": "components-utilities-statusbar--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <StatusBar time=\"9:41\" />;",
+          "template": [
+            "const Playground = () => <StatusBar",
+            {
+              "kind": "attr",
+              "arg": "time",
+              "text": " time=\"9:41\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "time"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

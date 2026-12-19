@@ -1,0 +1,62 @@
+{
+  "components": {
+    "components-selection-toggle": {
+      "id": "components-selection-toggle",
+      "name": "Toggle",
+      "path": "./src/components/Toggle/Toggle.stories.tsx",
+      "import": "import { Group, Phone, Showcase, Specimen, Text, Toggle } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-selection-toggle--playground": {
+          "id": "components-selection-toggle--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Toggle onChange={fn()} accessibilityLabel=\"App Lock\" />\n);",
+          "template": [
+            "const Playground = () => (\n  <Toggle",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": " accessibilityLabel=\"App Lock\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "accessibilityLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-selection-toggle--overview": {
+          "id": "components-selection-toggle--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Off\"><Toggle value={false} accessibilityLabel=\"Off\" /></Specimen>\n      <Specimen label=\"On\"><Toggle value accessibilityLabel=\"On\" /></Specimen>\n      <Specimen label=\"Disabled\"><Toggle value disabled accessibilityLabel=\"Disabled\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Off\"><Toggle value={false} accessibilityLabel=\"Off\" /></Specimen>\n      <Specimen label=\"On\"><Toggle value accessibilityLabel=\"On\" /></Specimen>\n      <Specimen label=\"Disabled\"><Toggle value disabled accessibilityLabel=\"Disabled\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-selection-toggle--in-settings": {
+          "id": "components-selection-toggle--in-settings",
+          "name": "In Settings",
+          "snippet": "const InSettings = () => (\n  <Phone>\n    <Row label=\"App Lock\" hint=\"Ask for your passcode when the app opens\" defaultValue />\n    <Row label=\"Biometrics\" hint=\"Unlock with Face ID\" />\n    <Row label=\"Hide balances\" hint=\"Blur amounts on the home screen\" />\n  </Phone>\n);",
+          "template": [
+            "const InSettings = () => (\n  <Phone>\n    <Row label=\"App Lock\" hint=\"Ask for your passcode when the app opens\" defaultValue />\n    <Row label=\"Biometrics\" hint=\"Unlock with Face ID\" />\n    <Row label=\"Hide balances\" hint=\"Blur amounts on the home screen\" />\n  </Phone>\n);"
+          ],
+          "description": "In settings rows, labelled by the row text. Tap to switch."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

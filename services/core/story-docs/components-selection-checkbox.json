@@ -1,0 +1,62 @@
+{
+  "components": {
+    "components-selection-checkbox": {
+      "id": "components-selection-checkbox",
+      "name": "Checkbox",
+      "path": "./src/components/Checkbox/Checkbox.stories.tsx",
+      "import": "import { Checkbox, Group, Phone, Showcase, Specimen, Text } from '@n45/design-system';\nimport { View } from 'react-native';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-selection-checkbox--playground": {
+          "id": "components-selection-checkbox--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Checkbox onChange={fn()} accessibilityLabel=\"Ethereum 1\" />\n);",
+          "template": [
+            "const Playground = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": " accessibilityLabel=\"Ethereum 1\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "accessibilityLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "components-selection-checkbox--overview": {
+          "id": "components-selection-checkbox--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Unchecked\"><Checkbox checked={false} accessibilityLabel=\"Unchecked\" /></Specimen>\n      <Specimen label=\"Checked\"><Checkbox checked accessibilityLabel=\"Checked\" /></Specimen>\n      <Specimen label=\"Disabled\"><Checkbox checked disabled accessibilityLabel=\"Disabled\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"States\">\n      <Specimen label=\"Unchecked\"><Checkbox checked={false} accessibilityLabel=\"Unchecked\" /></Specimen>\n      <Specimen label=\"Checked\"><Checkbox checked accessibilityLabel=\"Checked\" /></Specimen>\n      <Specimen label=\"Disabled\"><Checkbox checked disabled accessibilityLabel=\"Disabled\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        },
+        "components-selection-checkbox--account-list": {
+          "id": "components-selection-checkbox--account-list",
+          "name": "Account List",
+          "snippet": "const AccountList = () => (\n  <Phone>\n    <Account name=\"Ethereum 1\" balance=\"1.204 ETH\" defaultChecked />\n    <Account name=\"Ethereum 2\" balance=\"0.031 ETH\" defaultChecked />\n    <Account name=\"Bitcoin 1\" balance=\"0.0821 BTC\" />\n  </Phone>\n);",
+          "template": [
+            "const AccountList = () => (\n  <Phone>\n    <Account name=\"Ethereum 1\" balance=\"1.204 ETH\" defaultChecked />\n    <Account name=\"Ethereum 2\" balance=\"0.031 ETH\" defaultChecked />\n    <Account name=\"Bitcoin 1\" balance=\"0.0821 BTC\" />\n  </Phone>\n);"
+          ],
+          "description": "Choosing which accounts to import. Tap to select several."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

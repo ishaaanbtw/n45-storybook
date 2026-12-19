@@ -1,0 +1,665 @@
+{
+  "v": 1,
+  "components": {
+    "foundations-colors": {
+      "id": "foundations-colors",
+      "name": "Colors",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-colors.json#/components/foundations-colors"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-colors.json#/components/foundations-colors"
+      }
+    },
+    "foundations-typography": {
+      "id": "foundations-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-typography.json#/components/foundations-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-typography.json#/components/foundations-typography"
+      }
+    },
+    "foundations-spacing-radius-sizes": {
+      "id": "foundations-spacing-radius-sizes",
+      "name": "Spacing,Radius&Sizes",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-spacing-radius-sizes.json#/components/foundations-spacing-radius-sizes"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-spacing-radius-sizes.json#/components/foundations-spacing-radius-sizes"
+      }
+    },
+    "components-actions-button": {
+      "id": "components-actions-button",
+      "name": "Button",
+      "description": "The main call to action. Three types (Primary, Secondary, Tertiary), two shapes and two sizes,\nwith an optional leading icon and trailing arrow.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-actions-button.json#/components/components-actions-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-actions-button.json#/components/components-actions-button"
+      }
+    },
+    "components-actions-liquid-glass-small": {
+      "id": "components-actions-liquid-glass-small",
+      "name": "LiquidGlassSmall",
+      "description": "The 48px iOS-style \"liquid glass\" circle used behind icon buttons in X0 (Light / Primary).\nReal glass refraction/blur needs a native blur library (e.g. expo-blur); this version\napproximates it with a tinted fill, a light rim and a soft shadow.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-actions-liquid-glass-small.json#/components/components-actions-liquid-glass-small"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-actions-liquid-glass-small.json#/components/components-actions-liquid-glass-small"
+      }
+    },
+    "components-actions-split-action-card": {
+      "id": "components-actions-split-action-card",
+      "name": "SplitActionCard",
+      "description": "Two side-by-side actions in one dashed card, split by a vertical divider.\nUsed for \"Add Wallet / Recover Wallet\" on Manage Wallets.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-actions-split-action-card.json#/components/components-actions-split-action-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-actions-split-action-card.json#/components/components-actions-split-action-card"
+      }
+    },
+    "components-inputs-account-dropdown": {
+      "id": "components-inputs-account-dropdown",
+      "name": "AccountDropdown",
+      "description": "Pick one account of a coin: a trigger with heading/subheading, and a list of rows with logo, name,\naddress, coin balance and fiat value.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-inputs-account-dropdown.json#/components/components-inputs-account-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-inputs-account-dropdown.json#/components/components-inputs-account-dropdown"
+      }
+    },
+    "components-inputs-dropdown": {
+      "id": "components-inputs-dropdown",
+      "name": "Dropdown",
+      "description": "Select one option from a short list. The trigger shows the current choice with a numbered visual;\nopening it reveals a menu of DropdownMenuItem rows, an optional header and a footer action.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-inputs-dropdown.json#/components/components-inputs-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-inputs-dropdown.json#/components/components-inputs-dropdown"
+      }
+    },
+    "components-inputs-dropdown-menu-item": {
+      "id": "components-inputs-dropdown-menu-item",
+      "name": "DropdownMenuItem",
+      "description": "One option row in a Dropdown menu: numbered badge, label, supporting text and a trailing value.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-inputs-dropdown-menu-item.json#/components/components-inputs-dropdown-menu-item"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-inputs-dropdown-menu-item.json#/components/components-inputs-dropdown-menu-item"
+      }
+    },
+    "components-inputs-text-field": {
+      "id": "components-inputs-text-field",
+      "name": "TextField",
+      "description": "Text input with label, placeholder, helper text, unit, leading/trailing icons, password reveal and an\noptional Apply CTA. Also comes as a Search Bar and a multi-line Text Area. Use for any free-text entry.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-inputs-text-field.json#/components/components-inputs-text-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-inputs-text-field.json#/components/components-inputs-text-field"
+      }
+    },
+    "components-selection-checkbox": {
+      "id": "components-selection-checkbox",
+      "name": "Checkbox",
+      "description": "Square 24px checkbox for multi-select lists (e.g. choosing accounts to import).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-selection-checkbox.json#/components/components-selection-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-selection-checkbox.json#/components/components-selection-checkbox"
+      }
+    },
+    "components-selection-radio": {
+      "id": "components-selection-radio",
+      "name": "Radio",
+      "description": "Round single-select / acknowledgement control. Checked shows the filled blue check.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-selection-radio.json#/components/components-selection-radio"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-selection-radio.json#/components/components-selection-radio"
+      }
+    },
+    "components-selection-segment": {
+      "id": "components-selection-segment",
+      "name": "Segment",
+      "description": "A single option inside a Segmented Control. Usually rendered for you by SegmentedControl.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-selection-segment.json#/components/components-selection-segment"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-selection-segment.json#/components/components-selection-segment"
+      }
+    },
+    "components-selection-segmented-control": {
+      "id": "components-selection-segmented-control",
+      "name": "SegmentedControl",
+      "description": "Switch between 2–4 views of the same list (e.g. Tokens / Trending / Watchlist). Segments share the width equally.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-selection-segmented-control.json#/components/components-selection-segmented-control"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-selection-segmented-control.json#/components/components-selection-segmented-control"
+      }
+    },
+    "components-selection-toggle": {
+      "id": "components-selection-toggle",
+      "name": "Toggle",
+      "description": "44×24 on/off switch for settings rows (App Lock, Biometrics). On: light track, dark knob.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-selection-toggle.json#/components/components-selection-toggle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-selection-toggle.json#/components/components-selection-toggle"
+      }
+    },
+    "components-chips-badges-badge": {
+      "id": "components-chips-badges-badge",
+      "name": "Badge",
+      "description": "Small non-interactive label pill: price change, wallet status or a count.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-chips-badges-badge.json#/components/components-chips-badges-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-chips-badges-badge.json#/components/components-chips-badges-badge"
+      }
+    },
+    "components-chips-badges-filter-chip": {
+      "id": "components-chips-badges-filter-chip",
+      "name": "FilterChip",
+      "description": "Pill that toggles a filter on a list (e.g. Watchlist). Active chips turn light.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-chips-badges-filter-chip.json#/components/components-chips-badges-filter-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-chips-badges-filter-chip.json#/components/components-chips-badges-filter-chip"
+      }
+    },
+    "components-lists-list-group": {
+      "id": "components-lists-list-group",
+      "name": "ListGroup",
+      "description": "A parent row with child rows in an inset panel. Tapping the parent opens and closes it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-lists-list-group.json#/components/components-lists-list-group"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-lists-list-group.json#/components/components-lists-list-group"
+      }
+    },
+    "components-lists-list-row": {
+      "id": "components-lists-list-row",
+      "name": "ListRow",
+      "description": "One row for every list in the app: assets, accounts, wallets, transactions, options, details and settings.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-lists-list-row.json#/components/components-lists-list-row"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-lists-list-row.json#/components/components-lists-list-row"
+      }
+    },
+    "components-lists-settings-group": {
+      "id": "components-lists-settings-group",
+      "name": "SettingsGroup",
+      "description": "A rounded card of settings rows, separated by dividers.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-lists-settings-group.json#/components/components-lists-settings-group"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-lists-settings-group.json#/components/components-lists-settings-group"
+      }
+    },
+    "components-content-bullet-list": {
+      "id": "components-content-bullet-list",
+      "name": "BulletList",
+      "description": "A short list with an optional heading.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-content-bullet-list.json#/components/components-content-bullet-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-bullet-list.json#/components/components-content-bullet-list"
+      }
+    },
+    "components-content-bullet-list-item": {
+      "id": "components-content-bullet-list-item",
+      "name": "BulletListItem",
+      "description": "One row of a Bullet List: a marker (dot, number or check) plus wrapping text.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-content-bullet-list-item.json#/components/components-content-bullet-list-item"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-bullet-list-item.json#/components/components-content-bullet-list-item"
+      }
+    },
+    "components-content-detail-card": {
+      "id": "components-content-detail-card",
+      "name": "DetailCard",
+      "description": "A card of transaction details with an optional personal note.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-content-detail-card.json#/components/components-content-detail-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-detail-card.json#/components/components-content-detail-card"
+      }
+    },
+    "components-content-divider": {
+      "id": "components-content-divider",
+      "name": "Divider",
+      "description": "1px separator between list rows and inside split cards. Stretches to the container.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-content-divider.json#/components/components-content-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-divider.json#/components/components-content-divider"
+      }
+    },
+    "components-content-instruction-step": {
+      "id": "components-content-instruction-step",
+      "name": "InstructionStep",
+      "description": "Numbered step with optional icon tile, title and description. Stack several to explain a flow.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-content-instruction-step.json#/components/components-content-instruction-step"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-instruction-step.json#/components/components-content-instruction-step"
+      }
+    },
+    "components-content-section-header": {
+      "id": "components-content-section-header",
+      "name": "SectionHeader",
+      "description": "Header above a list section, with an optional trailing link, sort pill, filter button or count.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-content-section-header.json#/components/components-content-section-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-content-section-header.json#/components/components-content-section-header"
+      }
+    },
+    "components-navigation-navigationbar": {
+      "id": "components-navigation-navigationbar",
+      "name": "NavigationBar",
+      "description": "Primary bottom navigation: a floating glass pill with 3–5 tabs. The active tab gets a pill\nhighlight and a filled icon. Works controlled (`activeIndex` + `onChange`) or uncontrolled.\nThe bar fills its container's width (up to 375pt) and shares it equally between the tabs.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-navigation-navigationbar.json#/components/components-navigation-navigationbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-navigation-navigationbar.json#/components/components-navigation-navigationbar"
+      }
+    },
+    "components-navigation-pageheader": {
+      "id": "components-navigation-pageheader",
+      "name": "PageHeader",
+      "description": "Top-level screen header: a centered title between two optional icon buttons\n(e.g. scan on the left, notifications on the right).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-navigation-pageheader.json#/components/components-navigation-pageheader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-navigation-pageheader.json#/components/components-navigation-pageheader"
+      }
+    },
+    "components-navigation-subpageheader": {
+      "id": "components-navigation-subpageheader",
+      "name": "SubPageHeader",
+      "description": "Header for drill-down screens and flows: a top bar with back and close buttons,\nand a large left-aligned title below it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-navigation-subpageheader.json#/components/components-navigation-subpageheader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-navigation-subpageheader.json#/components/components-navigation-subpageheader"
+      }
+    },
+    "components-feedback-alert": {
+      "id": "components-feedback-alert",
+      "name": "Alert",
+      "description": "Callout that explains something the user should know on this screen: a tip, a warning\nbefore an irreversible step, or a success/error note. Static (does not dismiss); for\ntransient messages use Snackbar.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-feedback-alert.json#/components/components-feedback-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-feedback-alert.json#/components/components-feedback-alert"
+      }
+    },
+    "components-feedback-emptystate": {
+      "id": "components-feedback-emptystate",
+      "name": "EmptyState",
+      "description": "Empty-state card shown when a list has nothing in it yet: Portfolio with no assets,\nor Home with no wallets. Illustration, headline, short explanation and one action.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-feedback-emptystate.json#/components/components-feedback-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-feedback-emptystate.json#/components/components-feedback-emptystate"
+      }
+    },
+    "components-feedback-progressbar": {
+      "id": "components-feedback-progressbar",
+      "name": "ProgressBar",
+      "description": "Thin progress indicator. Two modes: a segmented step indicator for multi-step flows\n(`steps` + `currentStep`, as in Figma), or a continuous bar (`value` 0–1).\nCompleted steps are dark blue, the current step bright blue, or red in the error state.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-feedback-progressbar.json#/components/components-feedback-progressbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-feedback-progressbar.json#/components/components-feedback-progressbar"
+      }
+    },
+    "components-feedback-snackbar": {
+      "id": "components-feedback-snackbar",
+      "name": "Snackbar",
+      "description": "Brief, non-blocking message at the bottom of the screen, e.g. \"Address copied\".\nColoured types add a left accent bar. Optional action button and close button; can auto-dismiss.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-feedback-snackbar.json#/components/components-feedback-snackbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-feedback-snackbar.json#/components/components-feedback-snackbar"
+      }
+    },
+    "components-overlays-actionfooter": {
+      "id": "components-overlays-actionfooter",
+      "name": "ActionFooter",
+      "description": "Sticky bottom action area that sits above the home indicator: 20px side padding and one\nfull-width pill Button (optionally a second, low-emphasis action under it).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-overlays-actionfooter.json#/components/components-overlays-actionfooter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-overlays-actionfooter.json#/components/components-overlays-actionfooter"
+      }
+    },
+    "components-overlays-bottomsheet": {
+      "id": "components-overlays-bottomsheet",
+      "name": "BottomSheet",
+      "description": "Modal panel that slides up from the bottom over a dimmed scrim. Use it for confirmations,\nshort choices and pickers that keep the user in context.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-overlays-bottomsheet.json#/components/components-overlays-bottomsheet"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-overlays-bottomsheet.json#/components/components-overlays-bottomsheet"
+      }
+    },
+    "components-payments-address-field": {
+      "id": "components-payments-address-field",
+      "name": "AddressField",
+      "description": "Shows a receive address with a copy button that briefly confirms \"Copied\".\nUse it under a `QRCode` on Receive screens, or anywhere a user must copy an address.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-payments-address-field.json#/components/components-payments-address-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-payments-address-field.json#/components/components-payments-address-field"
+      }
+    },
+    "components-payments-amount-hero": {
+      "id": "components-payments-amount-hero",
+      "name": "AmountHero",
+      "description": "Large amount block at the top of confirm and transaction detail screens. Status adds the result pill and type tag.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-payments-amount-hero.json#/components/components-payments-amount-hero"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-payments-amount-hero.json#/components/components-payments-amount-hero"
+      }
+    },
+    "components-payments-fee-selector": {
+      "id": "components-payments-fee-selector",
+      "name": "FeeSelector",
+      "description": "Network fee picker: presets, a slider and the estimated cost. Controlled.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-payments-fee-selector.json#/components/components-payments-fee-selector"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-payments-fee-selector.json#/components/components-payments-fee-selector"
+      }
+    },
+    "components-payments-qr-code": {
+      "id": "components-payments-qr-code",
+      "name": "QRCode",
+      "description": "A scannable QR code drawn as a single SVG path, inside a rounded light plate with a quiet zone.\nUse it on Receive screens to share an address or payment request; pair with `AddressField`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-payments-qr-code.json#/components/components-payments-qr-code"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-payments-qr-code.json#/components/components-payments-qr-code"
+      }
+    },
+    "components-payments-slide-to-pay": {
+      "id": "components-payments-slide-to-pay",
+      "name": "SlideToPay",
+      "description": "A slide-to-confirm control for payments and other irreversible actions. The user drags the thumb\nto the end of the track; releasing past the threshold fires `onComplete`, otherwise it springs back.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-payments-slide-to-pay.json#/components/components-payments-slide-to-pay"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-payments-slide-to-pay.json#/components/components-payments-slide-to-pay"
+      }
+    },
+    "components-hardware-card-art-chip": {
+      "id": "components-hardware-card-art-chip",
+      "name": "CardArtChip",
+      "description": "EMV chip artwork for X0 card illustrations. Sits on a light card face.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-hardware-card-art-chip.json#/components/components-hardware-card-art-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-hardware-card-art-chip.json#/components/components-hardware-card-art-chip"
+      }
+    },
+    "components-hardware-card-art-contactless": {
+      "id": "components-hardware-card-art-contactless",
+      "name": "CardArtContactless",
+      "description": "Contactless (PayPass) symbol for X0 card illustrations (32 × 32).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-hardware-card-art-contactless.json#/components/components-hardware-card-art-contactless"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-hardware-card-art-contactless.json#/components/components-hardware-card-art-contactless"
+      }
+    },
+    "components-hardware-card-visualization": {
+      "id": "components-hardware-card-visualization",
+      "name": "CardVisualization",
+      "description": "The card-tap illustration: an X0 card with a status halo. Shown while the app waits for,\nreads, fails to read, or has finished reading an X0 card.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-hardware-card-visualization.json#/components/components-hardware-card-visualization"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-hardware-card-visualization.json#/components/components-hardware-card-visualization"
+      }
+    },
+    "components-hardware-device-indicator": {
+      "id": "components-hardware-device-indicator",
+      "name": "DeviceIndicator",
+      "description": "Connection status of a Cypherock device (X1 Vault or X0 card stack) in a small glass pill.\nShown in the device picker and headers.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-hardware-device-indicator.json#/components/components-hardware-device-indicator"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-hardware-device-indicator.json#/components/components-hardware-device-indicator"
+      }
+    },
+    "components-hardware-device-switch": {
+      "id": "components-hardware-device-switch",
+      "name": "DeviceSwitch",
+      "description": "Device glyph button in the onboarding device picker: X1 Vault or X0 cards in a glass pill.\nFor a connection status use DeviceIndicator instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-hardware-device-switch.json#/components/components-hardware-device-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-hardware-device-switch.json#/components/components-hardware-device-switch"
+      }
+    },
+    "components-hardware-x0-card": {
+      "id": "components-hardware-x0-card",
+      "name": "X0Card",
+      "description": "One Cypherock X0 card, drawn at its true proportions with its number. Used in card-tap,\nbackup and verification flows to show which card is filled, pending, correct or wrong.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-hardware-x0-card.json#/components/components-hardware-x0-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-hardware-x0-card.json#/components/components-hardware-x0-card"
+      }
+    },
+    "components-cylock-card-attempt": {
+      "id": "components-cylock-card-attempt",
+      "name": "CyLockCardAttempt",
+      "description": "One card in the \"Attempts on your cards\" strip: card art, attempts-left dots and label.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-card-attempt.json#/components/components-cylock-card-attempt"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-card-attempt.json#/components/components-cylock-card-attempt"
+      }
+    },
+    "components-cylock-card-attempts": {
+      "id": "components-cylock-card-attempts",
+      "name": "CyLockCardAttempts",
+      "description": "\"Attempts on your cards\" strip for the PIN sheet. Show it only when the phone knows a card is low,\nor right after a wrong PIN. Built from four CyLock Card Attempt tiles.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-card-attempts.json#/components/components-cylock-card-attempts"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-card-attempts.json#/components/components-cylock-card-attempts"
+      }
+    },
+    "components-cylock-card-identity": {
+      "id": "components-cylock-card-identity",
+      "name": "CyLockCardIdentity",
+      "description": "The card being asked for in CyLock flows: X0 card art, lock, card label and guidance.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-card-identity.json#/components/components-cylock-card-identity"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-card-identity.json#/components/components-cylock-card-identity"
+      }
+    },
+    "components-cylock-card-row": {
+      "id": "components-cylock-card-row",
+      "name": "CyLockCardRow",
+      "description": "Which card unlocks the wallet, on a glass row: landscape X0 card thumb, label, guidance,\nPIN attempt dots and a trailing lock. Used on Lock Details (replaces Card Identity there).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-card-row.json#/components/components-cylock-card-row"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-card-row.json#/components/components-cylock-card-row"
+      }
+    },
+    "components-cylock-flow-example": {
+      "id": "components-cylock-flow-example",
+      "name": "FlowExample",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-flow-example.json#/components/components-cylock-flow-example"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-flow-example.json#/components/components-cylock-flow-example"
+      }
+    },
+    "components-cylock-illustration": {
+      "id": "components-cylock-illustration",
+      "name": "CyLockIllustration",
+      "description": "CyLock illustrations in the silver glass X0 style: Locked, Waiting, Ready, Unlocked and a 40px Mini glyph.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-illustration.json#/components/components-cylock-illustration"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-illustration.json#/components/components-cylock-illustration"
+      }
+    },
+    "components-cylock-pin-core": {
+      "id": "components-cylock-pin-core",
+      "name": "CyLockPinCore",
+      "description": "The PIN entry block used in CyLock flows: numbered step heading, secure PIN field(s) with a reveal toggle,\nand an attempts-left warning. Digits only; calls `onComplete` when the PIN reaches `maxLength`\n(and, in Confirm, when both entries match).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-pin-core.json#/components/components-cylock-pin-core"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-pin-core.json#/components/components-cylock-pin-core"
+      }
+    },
+    "components-cylock-silver-card": {
+      "id": "components-cylock-silver-card",
+      "name": "CyLockSilverCard",
+      "description": "The real silver X0 card art (front), used everywhere CyLock shows a card.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-silver-card.json#/components/components-cylock-silver-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-silver-card.json#/components/components-cylock-silver-card"
+      }
+    },
+    "components-cylock-wait-progress": {
+      "id": "components-cylock-wait-progress",
+      "name": "CyLockWaitProgress",
+      "description": "Lockout countdown card: next attempt time, a progress bar and percent complete.\nPass `readyAt` + `startedAt` for a live countdown, or set `readyEstimate` / `progress` yourself.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-wait-progress.json#/components/components-cylock-wait-progress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-wait-progress.json#/components/components-cylock-wait-progress"
+      }
+    },
+    "components-cylock-wait-readout": {
+      "id": "components-cylock-wait-readout",
+      "name": "CyLockWaitReadout",
+      "description": "Big wait readout for Wallet Locked and Lock Details: label, large time, detail, and a three-step\njourney (Locked → Security wait → Try PIN).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-cylock-wait-readout.json#/components/components-cylock-wait-readout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-cylock-wait-readout.json#/components/components-cylock-wait-readout"
+      }
+    },
+    "components-marketing-website-story-illustration": {
+      "id": "components-marketing-website-story-illustration",
+      "name": "WebsiteStoryIllustration",
+      "description": "The five website story illustrations explaining how X0 protects a key, from splitting it to a signed transaction.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-marketing-website-story-illustration.json#/components/components-marketing-website-story-illustration"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-marketing-website-story-illustration.json#/components/components-marketing-website-story-illustration"
+      }
+    },
+    "components-utilities-homeindicator": {
+      "id": "components-utilities-homeindicator",
+      "name": "HomeIndicator",
+      "description": "iOS home indicator (393×34): a 144×5 bar over a dark fade.\nFor mockups and Storybook screens; on device the OS draws it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-utilities-homeindicator.json#/components/components-utilities-homeindicator"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-utilities-homeindicator.json#/components/components-utilities-homeindicator"
+      }
+    },
+    "components-utilities-statusbar": {
+      "id": "components-utilities-statusbar",
+      "name": "StatusBar",
+      "description": "iOS status bar (time, cellular, Wi-Fi, battery) for mockups and Storybook screens.\nNot for production apps: the OS draws the real one.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-utilities-statusbar.json#/components/components-utilities-statusbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-utilities-statusbar.json#/components/components-utilities-statusbar"
+      }
+    },
+    "icons-gallery": {
+      "id": "icons-gallery",
+      "name": "Gallery",
+      "description": "An icon from the N45 icon library (751 icons, fill and unfilled).",
+      "docgen": {
+        "$ref": "../services/core/docgen/icons-gallery.json#/components/icons-gallery"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/icons-gallery.json#/components/icons-gallery"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

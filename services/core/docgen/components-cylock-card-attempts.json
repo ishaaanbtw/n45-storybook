@@ -1,0 +1,169 @@
+{
+  "components": {
+    "components-cylock-card-attempts": {
+      "id": "components-cylock-card-attempts",
+      "path": "./src/components/CyLockCardAttempts/CyLockCardAttempts.stories.tsx",
+      "name": "CyLockCardAttempts",
+      "description": "\"Attempts on your cards\" strip for the PIN sheet. Show it only when the phone knows a card is low,\nor right after a wrong PIN. Built from four CyLock Card Attempt tiles.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CyLockCardAttempts",
+        "exportName": "CyLockCardAttempts",
+        "filePath": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx",
+        "props": {
+          "heading": {
+            "name": "heading",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Heading above the strip.",
+            "defaultValue": {
+              "value": "'Attempts on your cards'"
+            },
+            "parent": {
+              "name": "CyLockCardAttemptsProps",
+              "fileName": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptsProps",
+                "fileName": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx"
+              }
+            ]
+          },
+          "cards": {
+            "name": "cards",
+            "required": false,
+            "type": {
+              "name": "CyLockCardAttemptsItem[]",
+              "element": {
+                "name": "CyLockCardAttemptsItem"
+              }
+            },
+            "description": "One entry per card, in order Card 1-4.",
+            "defaultValue": {
+              "value": "[\n  { attempts: 1, highlight: true }, { attempts: 3 }, { attempts: 3 }, { attempts: 3 },\n]"
+            },
+            "parent": {
+              "name": "CyLockCardAttemptsProps",
+              "fileName": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptsProps",
+                "fileName": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx"
+              }
+            ]
+          },
+          "onCardPress": {
+            "name": "onCardPress",
+            "required": false,
+            "type": {
+              "name": "(cardNumber: CyLockCardNumber) => void"
+            },
+            "description": "Called with the card number when a tile is tapped.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardAttemptsProps",
+              "fileName": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptsProps",
+                "fileName": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleProp<ViewStyle> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CyLockCardAttemptsProps",
+              "fileName": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CyLockCardAttemptsProps",
+                "fileName": "src/components/CyLockCardAttempts/CyLockCardAttempts.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "heading": {
+          "name": "heading",
+          "description": "Heading above the strip.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Attempts on your cards'"
+            }
+          }
+        },
+        "cards": {
+          "name": "cards",
+          "description": "One entry per card, in order Card 1-4.",
+          "type": {
+            "required": false,
+            "raw": "CyLockCardAttemptsItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "CyLockCardAttemptsItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CyLockCardAttemptsItem[]"
+            },
+            "defaultValue": {
+              "summary": "array",
+              "detail": "[\n  {\n    attempts: 1,\n    highlight: true\n  },\n  { attempts: 3 },\n  { attempts: 3 },\n  { attempts: 3 }\n]"
+            }
+          }
+        },
+        "onCardPress": {
+          "name": "onCardPress",
+          "description": "Called with the card number when a tile is tapped.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(cardNumber: CyLockCardNumber) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(cardNumber: CyLockCardNumber) => void"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleProp<ViewStyle> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleProp<ViewStyle> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

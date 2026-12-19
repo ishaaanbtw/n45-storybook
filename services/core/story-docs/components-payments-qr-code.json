@@ -1,0 +1,67 @@
+{
+  "components": {
+    "components-payments-qr-code": {
+      "id": "components-payments-qr-code",
+      "name": "QRCode",
+      "path": "./src/components/QRCode/QRCode.stories.tsx",
+      "import": "import { Group, QRCode, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-payments-qr-code--playground": {
+          "id": "components-payments-qr-code--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <QRCode\n    value=\"bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh\"\n    size={200}\n    errorCorrection=\"M\"\n    accessibilityLabel=\"Bitcoin receive address\"\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <QRCode",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorCorrection",
+              "text": "\n    errorCorrection=\"M\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Bitcoin receive address\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "size",
+                "errorCorrection",
+                "accessibilityLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-payments-qr-code--overview": {
+          "id": "components-payments-qr-code--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Content\">\n      <Specimen label=\"Address\"><QRCode value={address} /></Specimen>\n      <Specimen label=\"Payment URI\"><QRCode value={`bitcoin:${address}?amount=0.0021`} /></Specimen>\n      <Specimen label=\"With logo (H)\"><QRCode value={address} errorCorrection=\"H\" logo={sampleCoins.bitcoin} /></Specimen>\n    </Group>\n    <Group title=\"Sizes\">\n      <Specimen label=\"120\"><QRCode value={address} size={120} /></Specimen>\n      <Specimen label=\"160\"><QRCode value={address} size={160} /></Specimen>\n      <Specimen label=\"240\"><QRCode value={address} size={240} /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Content\">\n      <Specimen label=\"Address\"><QRCode value={address} /></Specimen>\n      <Specimen label=\"Payment URI\"><QRCode value={`bitcoin:${address}?amount=0.0021`} /></Specimen>\n      <Specimen label=\"With logo (H)\"><QRCode value={address} errorCorrection=\"H\" logo={sampleCoins.bitcoin} /></Specimen>\n    </Group>\n    <Group title=\"Sizes\">\n      <Specimen label=\"120\"><QRCode value={address} size={120} /></Specimen>\n      <Specimen label=\"160\"><QRCode value={address} size={160} /></Specimen>\n      <Specimen label=\"240\"><QRCode value={address} size={240} /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

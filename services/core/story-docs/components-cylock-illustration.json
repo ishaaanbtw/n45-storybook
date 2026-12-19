@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-cylock-illustration": {
+      "id": "components-cylock-illustration",
+      "name": "CyLockIllustration",
+      "path": "./src/components/CyLockIllustration/CyLockIllustration.stories.tsx",
+      "import": "import { CyLockIllustration, Group, Showcase, Specimen } from '@n45/design-system';",
+      "stories": {
+        "components-cylock-illustration--playground": {
+          "id": "components-cylock-illustration--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <CyLockIllustration state=\"locked\" />;",
+          "template": [
+            "const Playground = () => <CyLockIllustration",
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"locked\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "state"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-cylock-illustration--overview": {
+          "id": "components-cylock-illustration--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => (\n  <Showcase>\n    <Group title=\"Journey\" gap={24}>\n      <Specimen label=\"Locked\"><CyLockIllustration state=\"locked\" width={280} /></Specimen>\n      <Specimen label=\"Security wait\"><CyLockIllustration state=\"waiting\" width={280} /></Specimen>\n    </Group>\n    <Group gap={24}>\n      <Specimen label=\"Ready to try\"><CyLockIllustration state=\"ready\" width={280} /></Specimen>\n      <Specimen label=\"Unlocked\"><CyLockIllustration state=\"unlocked\" width={280} /></Specimen>\n    </Group>\n    <Group title=\"Glyph\">\n      <Specimen label=\"Mini\"><CyLockIllustration state=\"mini\" /></Specimen>\n    </Group>\n  </Showcase>\n);",
+          "template": [
+            "const Overview = () => (\n  <Showcase>\n    <Group title=\"Journey\" gap={24}>\n      <Specimen label=\"Locked\"><CyLockIllustration state=\"locked\" width={280} /></Specimen>\n      <Specimen label=\"Security wait\"><CyLockIllustration state=\"waiting\" width={280} /></Specimen>\n    </Group>\n    <Group gap={24}>\n      <Specimen label=\"Ready to try\"><CyLockIllustration state=\"ready\" width={280} /></Specimen>\n      <Specimen label=\"Unlocked\"><CyLockIllustration state=\"unlocked\" width={280} /></Specimen>\n    </Group>\n    <Group title=\"Glyph\">\n      <Specimen label=\"Mini\"><CyLockIllustration state=\"mini\" /></Specimen>\n    </Group>\n  </Showcase>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
